@@ -1992,7 +1992,7 @@ form.addEventListener('submit', function(ev){
   var data = {
     source: CONFIG.PROTOTYPE ? 'daywell-preview' : 'daywell-site',
     plan: p.id, days: p.days, amount: planPrice(p),
-    start: oState.start, dates: ds.map(isoD), slot: oState.slot, kcal: +$('f-kcal').value,
+    start: oState.start, dates: ds.map(isoD), slot: slotLabel(oState.slot) || oState.slot, kcal: +$('f-kcal').value,
     name: $('f-name').value.trim(), phone: normPhone($('f-phone').value),
     district: $('f-district').value, address: $('f-addr').value.trim(),
     allergies: $('f-allergy').value.trim(), heard: $('f-heard').value,
