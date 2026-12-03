@@ -808,11 +808,11 @@ fieldset.fs:first-of-type legend{margin-top:0}
 /* ---------- Тохиргоо ---------- */
 var CONFIG = {
   PROTOTYPE: false,         // true = урьдчилсан хувилбар (тууз, жишээ захиалга)
-  ORDERS_OPEN: false,       // false = маягт нуугдаж «удахгүй нээгдэнэ» гарна. ORDER_URL, BANK бэлэн болмогц true
+  ORDERS_OPEN: true,        // false = маягт нуугдаж «удахгүй нээгдэнэ» гарна
   SHOW_MENU: true,          // цэс, жор, тэмдэглэл харагдана (MENU_VERIFIED=false үед «ноорог» тэмдэгтэй)
   MENU_VERIFIED: false,     // диетологи цэс, калорийг баталсны дараа true
   PHONE: '',                // жишээ: '99112233'
-  ORDER_URL: '',            // ERP-ийн захиалга хүлээн авах хаяг. Хоосон = захиалга хаашаа ч явахгүй
+  ORDER_URL: 'https://n8n.nomaadcamp.com/db/rest/v1/rpc/submit_daywell_order',   // ERP (db/daywell_orders.sql); дүнг сервер бодно
   META_PIXEL_ID: '1213535210999215',   // «Daywell» pixel (Чимун ХХК-ийн бизнес, 2026-12-03)        // Meta Pixel ID (зөвхөн тоо). Хоосон = ачаалахгүй
   GA4_ID: 'G-78Q6LEDXHL',   // «Daywell» GA4 property (2026-12-03)               // GA4, жишээ: 'G-XXXXXXX'. Хоосон = ачаалахгүй
   FACEBOOK: 'https://www.facebook.com/daywell.mn',
