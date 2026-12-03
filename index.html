@@ -817,7 +817,7 @@ var CONFIG = {
   GA4_ID: 'G-78Q6LEDXHL',   // «Daywell» GA4 property (2026-12-03)               // GA4, жишээ: 'G-XXXXXXX'. Хоосон = ачаалахгүй
   FACEBOOK: 'https://www.facebook.com/daywell.mn',
   CHAT: 'https://m.me/daywell.mn', // хуудасны чат («удахгүй» карт); challenge бүлэг биш
-  COMPANY: '',              // хөлд гарах хуулийн этгээд (CEO шийднэ)
+  COMPANY: 'Чимун ХХК',              // хөлд гарах хуулийн этгээд (CEO шийднэ)
   MESSENGER: '',            // challenge бүлгийн холбоос, жишээ: https://m.me/... (CEO тохируулна)
   PRICE_DAY: 48000,
   PLANS: [
@@ -835,7 +835,7 @@ var CONFIG = {
     { id: 'am2', label: 'Өглөө 08:30-10:00' }
   ],
   DISTRICTS: ['Баянгол', 'Баянзүрх', 'Сонгинохайрхан', 'Сүхбаатар', 'Хан-Уул', 'Чингэлтэй'],
-  BANK: { bank: '', account: '', iban: '', holder: '' },   // хоосон = дансыг утсаар өгнө
+  BANK: { bank: 'Голомт банк', account: '3635161180', iban: 'MN24 0015 00 3635161180', holder: 'Чимун ХХК' },   // хоосон = дансыг утсаар өгнө
   TARGET_KCAL: 1500,        // өдрийн ойролцоо зорилт, диетологи баталгаажуулна
   DAY_PHOTOS: false         // true бол өдөр бүрийн хоолд тусгай зураг (img/d2-m3.jpg) хайна. Үгүй бол 5 хоолны зураг л (img/meal-1.jpg ...)
 };
@@ -1952,7 +1952,9 @@ function payRow(box, label, value, copyLabel){
 }
 
 var BANK = CONFIG.BANK || {}, hasBank = !!(BANK.bank && BANK.account && BANK.holder);
-$('bankline').textContent = hasBank
+$('bankline').textContent = !CONFIG.ORDERS_OPEN && !CONFIG.PROTOTYPE
+  ? 'Захиалга нээгдэхэд төлбөрийн мэдээлэл энд гарна. Одоохондоо мөнгө бүү шилжүүлээрэй.'
+  : hasBank
   ? 'Данс: ' + BANK.bank + ', ' + BANK.account + ', ' + BANK.holder + '. Гүйлгээний утгад захиалгын дугаар, утсаа заавал бичээрэй.'
   : 'Дансны мэдээлэл захиалга илгээсний дараа гарна.';
 
