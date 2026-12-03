@@ -374,18 +374,18 @@ fieldset.fs:first-of-type legend{margin-top:0}
 .soon p{margin:8px 0 0;color:var(--muted)}
 .copied{font-size:13.5px;color:var(--green);margin:4px 0 0;min-height:1.3em}
 /* ===== Дүр төрх: «AI загвар» биш, хоолны сэтгүүл маягийн (2026-12-03) ===== */
-@font-face{font-family:"Lora";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/lora-cyr.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
-@font-face{font-family:"Lora";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/lora-cyr-ext.woff2) format("woff2");unicode-range:U+0460-052F,U+1C80-1C88,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
-@font-face{font-family:"Lora";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/lora-lat.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-:root{--bg:#f6f1e7;--card:#fffdf8;--line:#ddd4c3;--r:6px;--shadow:none;--serif:"Lora",Georgia,"Times New Roman",serif}
-body{background:var(--bg)}
-h1,h2,.hero h1,.price .amt,.big,.total b,.rc-total,.done h3,.soon h3,.panel h3{font-family:var(--serif);font-weight:600;letter-spacing:-.01em}
-h2{font-size:clamp(28px,5.6vw,42px);margin-bottom:10px}
+@font-face{font-family:"Golos";font-style:normal;font-weight:400 900;font-display:swap;src:url(fonts/golos-cyr.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Golos";font-style:normal;font-weight:400 900;font-display:swap;src:url(fonts/golos-cyr-ext.woff2) format("woff2");unicode-range:U+0460-052F,U+1C80-1C88,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
+@font-face{font-family:"Golos";font-style:normal;font-weight:400 900;font-display:swap;src:url(fonts/golos-lat.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{--bg:#f6f1e7;--card:#fffdf8;--line:#ddd4c3;--r:6px;--shadow:none;--serif:"Golos",system-ui,sans-serif}
+body{background:var(--bg);font-family:"Golos",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+h1,h2,.hero h1,.price .amt,.big,.total b,.rc-total,.done h3,.soon h3,.panel h3{font-family:var(--serif);font-weight:700;letter-spacing:-.02em}
+h2{font-size:clamp(24px,4.6vw,32px);margin-bottom:8px}
 section{padding:64px 0;border-top:1px solid var(--line)}
 section[style*="background:#fff"]{background:var(--card)!important}
 .hero{background:none;padding:36px 0 56px;border-top:0}
 .hero .wrap{align-items:start}
-.hero h1{font-size:clamp(46px,11vw,84px);line-height:1;font-weight:600;letter-spacing:-.025em}
+.hero h1{font-size:clamp(34px,7.6vw,52px);line-height:1.08;font-weight:700;letter-spacing:-.03em}
 .eyebrow{background:none;padding:0 0 0 34px;border-radius:0;position:relative;color:var(--green-dk);font-weight:600;letter-spacing:.02em;margin-bottom:18px}
 .eyebrow::before{content:"";position:absolute;left:0;top:50%;width:24px;height:1px;background:currentColor}
 .btn{border-radius:4px;font-weight:600}
@@ -396,7 +396,7 @@ section[style*="background:#fff"]{background:var(--card)!important}
 /* алхам: дугуй тэмдэг биш, том тоо, дээд зураас */
 .steps{gap:0 28px}
 .step{background:none;border:0;border-top:2px solid var(--green-dk);border-radius:0;padding:16px 0 8px}
-.step .n{width:auto;height:auto;border-radius:0;background:none;color:var(--sun);font:600 30px/1 var(--serif);justify-content:flex-start;margin-bottom:10px}
+.step .n{width:auto;height:auto;border-radius:0;background:none;color:var(--sun);font:700 15px/1 var(--serif);letter-spacing:.06em;justify-content:flex-start;margin-bottom:10px}
 .step h3{font-size:19px}
 /* жагсаалтын улбар шар бөөрөнхий цэг → нимгэн зураас */
 .points li::before{top:20px;width:14px;height:2px;border-radius:0;background:var(--green)}
@@ -413,7 +413,7 @@ section[style*="background:#fff"]{background:var(--card)!important}
 /* үнэ */
 .price.hl{border:1px solid var(--green-dk);box-shadow:inset 0 4px 0 var(--green-dk)}
 .price .tag{border-radius:3px;background:var(--green-dk);color:#fff;font-weight:700}
-.price .amt{font-size:44px;font-weight:600}
+.price .amt{font-size:34px;font-weight:700;letter-spacing:-.02em}
 /* асуулт: хайрцаг биш, зураасаар тусгаарласан */
 #faq details{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;margin:0}
 #faq summary{padding:18px 0;font-size:17px;font-weight:600}
@@ -431,7 +431,7 @@ footer{border-top:0}
 .hero-meals span{display:block;font-size:12.5px;color:var(--muted);margin-top:6px;line-height:1.3}
 @media (max-width:859px){.hero-meals{display:none}}
 </style>
-<link rel="preload" href="fonts/lora-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/golos-cyr.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
 
