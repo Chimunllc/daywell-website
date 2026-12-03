@@ -815,7 +815,8 @@ var CONFIG = {
   ORDER_URL: '',            // ERP-ийн захиалга хүлээн авах хаяг. Хоосон = захиалга хаашаа ч явахгүй
   META_PIXEL_ID: '1213535210999215',   // «Daywell» pixel (Чимун ХХК-ийн бизнес, 2026-12-03)        // Meta Pixel ID (зөвхөн тоо). Хоосон = ачаалахгүй
   GA4_ID: 'G-78Q6LEDXHL',   // «Daywell» GA4 property (2026-12-03)               // GA4, жишээ: 'G-XXXXXXX'. Хоосон = ачаалахгүй
-  FACEBOOK: '',             // жишээ: 'https://facebook.com/daywell.mn'
+  FACEBOOK: 'https://www.facebook.com/daywell.mn',
+  CHAT: 'https://m.me/daywell.mn', // хуудасны чат («удахгүй» карт); challenge бүлэг биш
   COMPANY: '',              // хөлд гарах хуулийн этгээд (CEO шийднэ)
   MESSENGER: '',            // challenge бүлгийн холбоос, жишээ: https://m.me/... (CEO тохируулна)
   PRICE_DAY: 48000,
@@ -2037,8 +2038,8 @@ if (!CONFIG.ORDERS_OPEN && !CONFIG.PROTOTYPE) {
   $('soon-t').textContent = 'Эхний хүргэлт ' + longDate(fd0) + '-нд эхэлнэ. Захиалга авч эхлэхэд энд нээгдэнэ.';
   var sc = $('soon-c'), links = [];
   if (phone) { var a1 = el('a', '', phone); a1.href = 'tel:+976' + phone; links.push(a1); }
-  if (/^https:\/\//.test(CONFIG.MESSENGER)) { var a2 = el('a', '', 'Messenger'); a2.href = CONFIG.MESSENGER; a2.target = '_blank'; a2.rel = 'noopener'; links.push(a2); }
-  else if (/^https:\/\//.test(CONFIG.FACEBOOK)) { var a3 = el('a', '', 'Facebook'); a3.href = CONFIG.FACEBOOK; a3.target = '_blank'; a3.rel = 'noopener'; links.push(a3); }
+  if (/^https:\/\//.test(CONFIG.CHAT)) { var a2 = el('a', '', 'Messenger'); a2.href = CONFIG.CHAT; a2.target = '_blank'; a2.rel = 'noopener'; links.push(a2); }
+  if (/^https:\/\//.test(CONFIG.FACEBOOK)) { var a3 = el('a', '', 'Facebook'); a3.href = CONFIG.FACEBOOK; a3.target = '_blank'; a3.rel = 'noopener'; links.push(a3); }
   if (links.length) { sc.appendChild(document.createTextNode('Одоохондоо чатаар бүртгүүлээрэй: ')); links.forEach(function(a, i){ if (i) sc.appendChild(document.createTextNode(' · ')); sc.appendChild(a); }); }
   else sc.hidden = true;
 }
