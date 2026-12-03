@@ -1,0 +1,2060 @@
+<!doctype html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Daywell · Өдөрт 5 хоол хүргэнэ · Улаанбаатар</title>
+<meta name="description" content="Daywell: Улаанбаатарт өдөрт 5 хоол бэлэн хүргэнэ. 3 хоногийн туршилт 144,000₮, хүргэлт үнэд багтсан.">
+<link rel="canonical" href="https://daywell.mn/">
+<meta property="og:url" content="https://daywell.mn/">
+<meta name="theme-color" content="#1F6F5C">
+<meta property="og:title" content="Daywell · Өдөр бүр сайн.">
+<meta property="og:description" content="Өдөрт 5 хоол бэлэн хүргэнэ. 3 хоногоор туршиж үзээрэй.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>:root{color-scheme:light;box-sizing:border-box}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<style>
+:root{
+  --green:#1f6f5c; --green-dk:#15352d; --green-soft:#e6f3ee; --leaf:#5fae8f; --sun:#f28c28; --sun-soft:#fdeed9; --water:#3a8fd0;
+  --ink:#1c1c1c; --muted:#5b6b66; --line:#e3e0d8; --bg:#fbfaf7; --card:#fff; --bad:#b42318; --warn:#fff4e0; --warn-line:#e8c97a;
+  --r:20px; --shadow:0 1px 2px rgba(21,53,45,.06),0 8px 24px rgba(21,53,45,.06);
+}
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+html{scroll-behavior:smooth;scroll-padding-top:72px;color-scheme:light}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:40;background:var(--bg)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.55;-webkit-text-size-adjust:100%}
+img,svg{max-width:100%}
+a{color:var(--green)}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section{padding:52px 0}
+h1,h2,h3{line-height:1.2;margin:0}
+h2{font-size:clamp(24px,5vw,34px);color:var(--green-dk);margin-bottom:8px}
+.lead{color:var(--muted);font-size:17px;margin:0 0 24px;max-width:640px}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--green);background:var(--green-soft);padding:4px 12px;border-radius:999px;margin-bottom:14px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+
+/* товч */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:12px;border:2px solid var(--green);background:var(--green);color:#fff;font:700 16px/1.2 inherit;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--green-dk);border-color:var(--green-dk)}
+.btn.ghost{background:transparent;color:var(--green)}
+.btn.ghost:hover{background:var(--green-soft)}
+.btn.sm{min-height:40px;padding:8px 16px;font-size:15px}
+.btn[disabled]{opacity:.6;cursor:wait}
+
+/* баннер */
+.proto{background:var(--green-dk);color:#fff;font-size:13px;text-align:center;padding:6px max(12px,env(safe-area-inset-right,0px)) 6px max(12px,env(safe-area-inset-left,0px))}
+
+/* толгой */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(251,250,247,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.top .logo svg{height:32px;width:auto;display:block}
+.top nav{display:none;gap:22px}
+.top nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.top nav a:hover{color:var(--green)}
+.top .acts{display:flex;gap:8px;align-items:center}
+.tel{color:var(--green-dk);font-weight:700;text-decoration:none;font-size:15px;white-space:nowrap}
+@media (min-width:900px){.top nav{display:flex}}
+@media (max-width:420px){.tel{display:none}}
+
+/* hero */
+.hero{padding:40px 0 48px;background:radial-gradient(900px 420px at 85% -10%,var(--sun-soft),transparent 60%),radial-gradient(700px 400px at -10% 20%,var(--green-soft),transparent 60%)}
+.hero .wrap{display:grid;gap:28px;align-items:center}
+.hero h1{font-size:clamp(38px,9vw,64px);color:var(--green-dk);letter-spacing:-.02em}
+.hero p.sub{font-size:clamp(17px,3.6vw,20px);color:#34453f;margin:14px 0 24px;max-width:520px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:10px}
+.hero .cta .btn{flex:1 1 200px;text-align:center}
+@media (min-width:860px){.hero .cta .btn{flex:0 0 auto}}
+.hero .fine{margin:14px 0 0;color:var(--muted);font-size:14px}
+.ring{position:relative;width:min(300px,72vw);margin:0 auto}
+.ring svg{width:100%;height:auto;display:block}
+.ring .mid{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.ring .mid b{font-size:64px;line-height:1;color:var(--green-dk)}
+.ring .mid span{font-size:15px;color:var(--muted)}
+.meals{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+.meals span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600;color:var(--green-dk)}
+@media (min-width:860px){.hero .wrap{grid-template-columns:1.2fr .8fr}}
+
+/* алхам */
+.steps{display:grid;gap:14px;grid-template-columns:1fr}
+@media (min-width:700px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:var(--shadow)}
+.step .n{width:34px;height:34px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:10px}
+.step h3{font-size:18px;margin-bottom:6px;color:var(--green-dk)}
+.step p{margin:0;color:var(--muted);font-size:15px}
+
+/* карт, форм */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:var(--shadow)}
+label{display:block;font-size:14px;color:var(--muted);margin:12px 0 4px;font-weight:600}
+input,select,textarea{width:100%;min-height:48px;padding:10px 12px;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid #cfcac0;border-radius:10px}
+textarea{min-height:84px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--green)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:15px;font-weight:400;color:var(--ink);margin:10px 0;line-height:1.4}
+.chk input{width:22px;min-height:22px;height:22px;margin-top:2px;flex:none}
+.err{color:var(--bad);font-size:13.5px;margin:4px 0 0;min-height:0}
+.err:empty{display:none}
+input[aria-invalid=true],select[aria-invalid=true],textarea[aria-invalid=true]{border-color:var(--bad)}
+
+/* тооцоолуур */
+.calc{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:860px){.calc{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}}
+.res{display:none}
+.res.on{display:block}
+@media (min-width:860px){.res{display:block}}
+.big{font-size:34px;font-weight:800;color:var(--green);line-height:1.1}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.kv div{background:var(--green-soft);border-radius:10px;padding:8px 10px;font-size:13.5px;color:var(--muted)}
+.kv b{display:block;font-size:17px;color:var(--ink)}
+.warn{background:var(--warn);border:1px solid var(--warn-line);border-radius:10px;padding:10px 12px;font-size:14.5px;margin:10px 0}
+.sub{font-size:13px;color:var(--muted);margin:6px 0}
+#calc-next{margin-top:12px;width:100%;text-align:center}
+.whatif{margin:16px 0;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--sun-soft)}
+.whatif h4{margin:0 0 4px;font-size:16px;color:var(--green-dk)}
+.whatif label{margin:10px 0 2px}
+.whatif input[type=range]{padding:0;min-height:32px;border:0;background:transparent;accent-color:var(--sun)}
+.wi-ends{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+.wi-kc{font-size:18px;font-weight:800;color:var(--ink);margin-top:6px}
+.wi-big{font-size:26px;font-weight:800;color:var(--green);line-height:1.15;margin-top:4px}
+.mxp{margin:14px 0 4px;padding:12px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.mxp h4{margin:0 0 2px;font-size:15px;color:var(--green-dk)}
+.mxwide{grid-column:1/-1}
+.mxsub{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+.mxbar{display:flex;height:12px;border-radius:999px;overflow:hidden;margin:6px 0 6px;background:var(--line)}
+.mxbar i{display:block;height:100%}
+.mxbar .p{background:var(--water)}.mxbar .f{background:var(--sun)}.mxbar .c{background:var(--leaf)}
+.mxleg{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:12.5px;color:var(--muted)}
+.mxleg span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
+.mxleg .p::before{background:var(--water)}.mxleg .f::before{background:var(--sun)}.mxleg .c::before{background:var(--leaf)}
+
+/* хоолны тэмдэглэл */
+progress{-webkit-appearance:none;appearance:none;display:block;width:100%;height:12px;border:0;border-radius:999px;background:#efe9dc;overflow:hidden;margin:8px 0}
+progress::-webkit-progress-bar{background:#efe9dc;border-radius:999px}
+progress::-webkit-progress-value{background:var(--sun);border-radius:999px}
+progress::-moz-progress-bar{background:var(--sun);border-radius:999px}
+progress.over::-webkit-progress-value{background:var(--bad)}
+progress.over::-moz-progress-bar{background:var(--bad)}
+.lg-slot{margin-top:14px}
+.lg-slot h4{display:flex;justify-content:space-between;gap:8px;margin:0 0 2px;font-size:15px;color:var(--green-dk)}
+.lg-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:15px}
+.lg-row .nm{min-width:0;overflow-wrap:anywhere}
+.lg-row .nm small{display:block;color:var(--muted);font-size:12px}
+.lg-row .kc{font-weight:700;white-space:nowrap}
+.lg-row button{min-width:40px;min-height:40px;border:0;background:transparent;color:var(--muted);font-size:18px;cursor:pointer;border-radius:8px}
+.lg-empty{color:var(--muted);font-size:14px;margin:10px 0 0}
+.lg-cats{display:flex;gap:6px;overflow-x:auto;padding:8px 0}
+.lg-cats button{flex:none;min-height:36px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);font-family:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.lg-cats button.on{background:var(--green);border-color:var(--green);color:#fff}
+.lg-results{max-height:240px;overflow-y:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
+.lg-results button{display:flex;justify-content:space-between;gap:8px;width:100%;min-height:44px;padding:8px 12px;border:0;border-bottom:1px solid var(--line);background:#fff;text-align:left;font:inherit;font-size:15px;color:var(--ink);cursor:pointer}
+.lg-results button:last-child{border-bottom:0}
+.lg-results button span{min-width:0;overflow-wrap:anywhere}
+.lg-results button small{color:var(--muted);font-size:12.5px;white-space:nowrap;align-self:center}
+.lg-results .lg-empty{padding:10px 12px;margin:0}
+.lg-pick{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 12px;border-radius:12px;background:var(--green-soft);margin-top:12px}
+.lg-pick b{min-width:0;overflow-wrap:anywhere}
+.lg-pick button{flex:none;min-height:36px;padding:0 6px;border:0;background:transparent;color:var(--green);font-family:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.lg-link{min-height:36px;padding:8px 0;border:0;background:none;color:var(--green);font-family:inherit;font-size:14px;font-weight:600;text-decoration:underline;cursor:pointer}
+#lg-clear{margin-top:14px;width:100%}
+
+/* жор */
+.rc-meal{border:1px solid var(--line);border-radius:14px;padding:0 12px;margin-top:10px;background:#fff}
+.rc-meal summary{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:48px;cursor:pointer;font-size:15px;font-weight:600;list-style:none}
+.rc-meal summary::-webkit-details-marker{display:none}
+.rc-meal summary span{min-width:0;overflow-wrap:anywhere}
+.rc-meal summary b{white-space:nowrap;color:var(--green)}
+.rc-meal h5{margin:8px 0 4px;font-size:13px;color:var(--muted)}
+.rc-meal ul,.rc-meal ol{margin:0 0 10px;padding-left:20px;font-size:15px}
+.rc-meal li{margin:2px 0}
+.rc-total{font-size:18px;font-weight:800;color:var(--green-dk);margin-top:14px}
+.rc-grp h4{margin:14px 0 2px;font-size:15px;color:var(--green-dk)}
+.rc-it{display:flex;align-items:center;gap:10px;margin:0;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px;font-weight:400;color:var(--ink);cursor:pointer}
+.rc-it input{flex:none;width:22px;min-height:22px;height:22px;padding:0;margin:0}
+.rc-it span{flex:1;min-width:0}
+.rc-it b{white-space:nowrap}
+.rc-it.done span{text-decoration:line-through;color:var(--muted)}
+.rc-ta{position:fixed;left:-9999px;top:0;opacity:0}
+/* цагираг */
+.steps.s3{grid-template-columns:1fr}
+@media (min-width:700px){.steps.s3{grid-template-columns:repeat(3,1fr)}}
+.rg-viz{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:16px;align-items:center;margin:8px 0}
+@media (max-width:480px){.rg-viz{grid-template-columns:minmax(0,1fr)}}
+.rg-viz svg{display:block;width:100%;max-width:190px;margin:0 auto}
+.rg-row{display:grid;grid-template-columns:12px minmax(0,1fr) auto auto auto;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:15px}
+.rg-row .d{width:12px;height:12px;border-radius:50%}
+.rg-row .d-meal{background:var(--sun)}
+.rg-row .d-water{background:var(--water)}
+.rg-row .d-move{background:var(--green)}
+.rg-row .vl{font-weight:700;white-space:nowrap}
+.rg-b{min-width:40px;min-height:40px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font-family:inherit;font-size:20px;font-weight:700;cursor:pointer}
+.rg-done{background:var(--green-soft);border-radius:12px;padding:10px 12px;margin:10px 0;font-weight:600;color:var(--green-dk)}
+.rg-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.rg-acts .btn{flex:1 1 140px;text-align:center}
+#rg-img{display:block;width:100%;max-width:300px;margin:12px auto 0;border-radius:12px;border:1px solid var(--line)}
+.rg-week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:10px 0}
+.rg-week div{text-align:center;padding:8px 0;border-radius:10px;background:#f3f0e8;font-size:12px;color:var(--muted)}
+.rg-week div b{display:block;font-size:16px;color:var(--ink)}
+.rg-week .on{background:var(--green);color:#fff}
+.rg-week .on b{color:#fff}
+.rg-week .today{outline:2px solid var(--sun)}
+#rg-join{margin-top:12px;width:100%;text-align:center}
+
+/* цэс */
+.draft{background:#fdeceb;border:1px solid #f0b8b3;color:#7a1f17;border-radius:10px;padding:8px 12px;font-size:14px;margin-bottom:14px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:12px}
+.tabs button{flex:none;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);font:600 15px/1 inherit;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.day{display:grid;gap:10px}
+.meal{display:grid;grid-template-columns:110px 1fr auto;gap:10px;align-items:baseline;padding:12px 14px;background:#fff;border:1px solid var(--line);border-radius:12px}
+.meal .k{font-size:13px;font-weight:700;color:var(--green)}
+.meal .kc{font-size:14px;color:var(--muted);white-space:nowrap}
+.daysum{display:flex;justify-content:space-between;font-weight:700;padding:10px 14px;background:var(--green-soft);border-radius:12px}
+@media (max-width:520px){.meal{grid-template-columns:1fr auto}.meal .k{grid-column:1/-1}}
+.note{font-size:14px;color:var(--muted);margin-top:12px}
+
+/* үнэ */
+.prices{display:grid;gap:14px}
+@media (min-width:700px){.prices{grid-template-columns:1fr 1fr}}
+.price{position:relative}
+.price.hl{border:2px solid var(--green)}
+.price .tag{position:absolute;top:-12px;left:16px;background:var(--sun);color:var(--green-dk);font-size:12.5px;font-weight:800;padding:3px 10px;border-radius:999px}
+.price .amt{font-size:38px;font-weight:800;color:var(--green-dk);line-height:1.1;margin:6px 0}
+.price .amt small{font-size:16px;font-weight:600;color:var(--muted)}
+.price ul{margin:12px 0 16px;padding-left:20px;color:var(--ink)}
+.price li{margin:4px 0}
+
+/* асуулт */
+details{background:#fff;border:1px solid var(--line);border-radius:12px;margin:8px 0}
+summary{cursor:pointer;padding:14px 16px;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;line-height:1;color:var(--green)}
+details[open] summary::after{content:"−"}
+details p{margin:0;padding:0 16px 14px;color:var(--muted)}
+
+/* бүртгэл */
+.signup{background:linear-gradient(180deg,var(--green-soft),transparent)}
+.signup .grid{display:grid;gap:24px}
+@media (min-width:860px){.signup .grid{grid-template-columns:.9fr 1.1fr;align-items:start}}
+.points{list-style:none;padding:0;margin:16px 0 0}
+.points li{padding:8px 0 8px 30px;position:relative;color:#34453f}
+.points li::before{content:"";position:absolute;left:0;top:13px;width:16px;height:16px;border-radius:50%;background:var(--sun)}
+.status{margin-top:10px;font-size:14.5px}
+.done{display:none;text-align:left}
+.done.on{display:block}
+.done h3{font-size:24px;color:var(--green-dk);margin-bottom:8px}
+.done dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:14px 0;font-size:15px}
+.done dt{color:var(--muted)}
+.done dd{margin:0;font-weight:600}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+/* хөл */
+footer{background:var(--green-dk);color:#cfe3db;padding:36px 0 96px}
+footer .logo svg{height:30px;width:auto;display:block;margin-bottom:12px}
+footer p{margin:6px 0;font-size:14px;max-width:640px}
+footer .credits{font-size:12px;opacity:.85;max-width:none}
+footer a{color:#fff}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:10px;padding:10px max(12px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px));background:rgba(255,255,255,.96);border-top:1px solid var(--line)}
+.mbar a{flex:1}
+@media (min-width:860px){.mbar{display:none}footer{padding-bottom:36px}}
+noscript .wrap{padding:16px;background:var(--warn)}
+
+/* ===== Хөтөлбөрийн урьдчилан харалт (апп маягийн) ===== */
+:root{--plan:#f28c28;--plan2:#f7a95a;--c-carb:#f28c28;--c-prot:#5fae8f;--c-fat:#3d9bd6}
+.phone{background:var(--bg);border:9px solid #24343a;border-radius:42px;overflow:hidden;box-shadow:0 24px 60px rgba(21,53,45,.22);max-width:390px;margin:0 auto}
+@media (max-width:859px){.phone{border-width:0;border-radius:24px;max-width:none;box-shadow:var(--shadow)}}
+.ph-head{background:radial-gradient(260px 120px at 85% 0%,rgba(255,255,255,.28),transparent 70%),linear-gradient(160deg,var(--plan2),var(--plan));color:#fff;padding:16px 12px 14px}
+.ph-top{display:flex;justify-content:space-between;align-items:baseline;margin:0 4px 12px}
+.ph-top b{font-size:18px}
+.ph-top small{font-size:12.5px;opacity:.92}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+.days button{min-height:58px;padding:6px 0;border-radius:14px;border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.16);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:700 12.5px/1.1 inherit;cursor:pointer}
+.days button span{font-size:16px}
+.days button[aria-pressed=true]{background:#fff4e6;border-color:#fff4e6;color:#7a3d00}
+.ph-body{padding:14px;display:grid;gap:12px;max-height:600px;overflow:auto;overscroll-behavior:contain}
+@media (max-width:859px){.ph-body{max-height:none;overflow:visible}}
+.sumcard{background:#fff;border-radius:18px;box-shadow:var(--shadow);padding:14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center}
+.sumcard>div{min-width:0}
+.sumcard h3{font-size:16px;margin:0 0 2px;color:var(--green-dk)}
+.sumcard .tgt{font-size:12.5px;color:var(--muted);margin:0 0 8px}
+.macros{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.macros div{font-size:12px;font-weight:700;color:var(--ink);min-width:0;white-space:nowrap}
+.macros i{display:block;height:5px;border-radius:3px;margin:5px 0 3px;opacity:.35}
+.macros .m1 i{background:var(--c-carb)}.macros .m2 i{background:var(--c-prot)}.macros .m3 i{background:var(--c-fat)}
+.macros em{font-style:normal;font-weight:400;color:var(--muted)}
+.mnote{font-size:12px;color:var(--muted);margin:8px 0 0;grid-column:1/-1}
+.ringw{position:relative;width:112px;height:112px}
+.ringw svg{width:100%;height:100%;display:block;transform:rotate(-90deg)}
+.ringw .rc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1.15}
+.ringw .rc b{font-size:24px;color:var(--green-dk)}
+.ringw .rc span{font-size:11.5px;color:var(--muted)}
+.slot-title{font-size:16px;margin:2px 2px 0;color:var(--green-dk)}
+.mcards{display:grid;gap:14px}
+.mcard{display:block;text-align:left;width:100%;background:#fff;border:1px solid var(--line);border-radius:20px;padding:0;overflow:hidden;cursor:pointer;font:inherit;color:inherit;box-shadow:var(--shadow)}
+.mcard .mimg{position:relative;height:168px;line-height:0;background:var(--green-soft)}
+.mcard .mimg svg,.mcard .mimg img{width:100%;height:100%;display:block;object-fit:cover}
+.mcard .mimg .chip{position:absolute;left:10px;top:10px;line-height:1.4;background:rgba(255,255,255,.94)}
+.mcard .mtext{padding:12px 14px 14px}
+.chip{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;border:1px solid var(--leaf);color:var(--green);background:var(--green-soft)}
+.chip.sun{border-color:var(--sun);color:#8a4a00;background:var(--sun-soft)}
+.mcard b{display:block;font-size:16px;line-height:1.3;margin:0 0 6px}
+.mcard .kc{display:inline-block;font-size:13.5px;font-weight:700;color:var(--green-dk);background:var(--sun-soft);border-radius:999px;padding:2px 10px}
+.mcard .kd{font-size:12.5px;color:var(--muted);margin-left:8px}
+.plan-note{font-size:13px;color:var(--muted);margin:12px 4px 0;text-align:center}
+.sheet{position:fixed;inset:0;z-index:60;background:rgba(21,53,45,.55);display:flex;align-items:flex-end;justify-content:center}
+.sheet .panel{background:var(--bg);width:min(520px,100%);max-height:92vh;overflow:auto;border-radius:24px 24px 0 0;padding-bottom:max(16px,env(safe-area-inset-bottom,0px))}
+@media (min-width:700px){.sheet{align-items:center}.sheet .panel{border-radius:24px}}
+.panel .pimg svg,.panel .pimg img{width:100%;height:auto;display:block;max-height:46vh;object-fit:cover}
+.panel .pb{padding:16px;display:grid;gap:12px}
+.panel h3{font-size:22px;color:var(--green-dk);line-height:1.25}
+.panel .chips{display:flex;gap:8px;flex-wrap:wrap}
+.panel .nv{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center}
+.panel .nv h4{margin:0 0 6px;font-size:15px;color:var(--green-dk)}
+.fx{display:flex;gap:8px;flex-wrap:wrap}
+.hero .wrap{grid-template-columns:minmax(0,1fr)}
+.hero .wrap>div{min-width:0}
+@media (min-width:860px){.hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}}
+
+/* ===== Захиалга, төлбөр (2026-12) ===== */
+.price .per{margin:0;color:var(--muted);font-size:14.5px}
+.signup .grid{grid-template-columns:minmax(0,1fr)}
+@media (min-width:860px){.signup .grid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}}
+#signup .card>label:first-child{margin-top:0}
+fieldset.fs{border:0;margin:0 0 4px;padding:0;min-width:0}
+fieldset.fs legend{display:block;font-size:15px;font-weight:700;color:var(--green-dk);margin:16px 0 8px;padding:0}
+fieldset.fs:first-of-type legend{margin-top:0}
+#signup form>label{font-size:15px;font-weight:700;color:var(--green-dk);margin:16px 0 6px}
+#signup form>label.chk{font-weight:400;color:var(--ink);font-size:15px}
+.plans{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.plan{position:relative;display:block;margin:0;border:2px solid var(--line);border-radius:14px;padding:12px;cursor:pointer;background:#fff}
+.plan input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;pointer-events:none}
+.plan b{display:block;font-size:15.5px;color:var(--ink);line-height:1.25}
+.plan span{display:block;font-size:13.5px;font-weight:500;color:var(--muted);margin-top:2px}
+.plan em{display:block;font-style:normal;font-weight:800;font-size:18px;color:var(--green-dk);margin-top:6px}
+.plan.on{border-color:var(--green);background:var(--green-soft)}
+.plan:has(input:focus-visible){outline:3px solid var(--sun);outline-offset:2px}
+.dates{display:grid;grid-auto-flow:column;grid-auto-columns:60px;gap:8px;overflow-x:auto;padding:2px 2px 8px;overscroll-behavior-x:contain}
+.dates button{min-height:68px;border:1px solid #cfcac0;border-radius:12px;background:#fff;color:var(--ink);font-family:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:4px 0}
+.dates button small{font-size:11.5px;color:var(--muted);line-height:1.2}
+.dates button b{font-size:20px;line-height:1.15}
+.dates button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.dates button[aria-pressed=true] small{color:#d6ece3}
+.dates.bad button{border-color:var(--bad)}
+.dsum{margin:6px 0 0;font-size:14.5px;color:var(--green-dk);background:var(--green-soft);border-radius:10px;padding:9px 12px}
+.slots{display:grid;gap:8px}
+.slot{display:flex;align-items:center;gap:10px;margin:0;border:1px solid #cfcac0;border-radius:10px;padding:10px 12px;min-height:50px;cursor:pointer;background:#fff;font-size:15.5px;font-weight:600;color:var(--ink)}
+.slot input{width:20px;height:20px;min-height:0;margin:0;flex:none;accent-color:var(--green)}
+.slot span{min-width:0}
+.slot small{display:block;font-weight:400;font-size:13px;color:var(--muted)}
+.slot:has(input:checked){border-color:var(--green);background:var(--green-soft)}
+#kcal-hint{margin:6px 0 0}
+.two-r{display:grid;gap:0 12px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:480px){.two-r{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.two-r label{font-size:15px;font-weight:700;color:var(--green-dk);margin:16px 0 6px}
+.total{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:18px 0 12px;padding-top:14px;border-top:1px solid var(--line)}
+.total span{color:var(--muted);font-size:15px;min-width:0}
+.total b{font-size:26px;color:var(--green-dk);white-space:nowrap}
+#f-send{width:100%}
+#f-status{color:var(--bad)}
+#f-status:empty{display:none}
+.done .num{display:inline-block;font-size:15px;font-weight:800;color:var(--green-dk);background:var(--green-soft);border-radius:999px;padding:3px 12px;margin-bottom:10px}
+.demo-note{background:var(--warn);border:1px solid var(--warn-line);border-radius:10px;padding:9px 12px;font-size:14px;color:#5c3d00;margin:0 0 10px}
+.paybox{border:2px solid var(--green);border-radius:16px;padding:12px 14px;margin:14px 0 16px}
+.paybox h4{margin:0 0 4px;font-size:17px;color:var(--green-dk)}
+.prow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.prow:first-child{border-top:0}
+.prow>div{min-width:0}
+.prow small{display:block;font-size:13px;color:var(--muted)}
+.prow b{font-size:16px;overflow-wrap:anywhere}
+.prow button{flex:none;min-height:40px;padding:6px 12px;border-radius:10px;border:1px solid var(--green);background:#fff;color:var(--green);font:700 14px/1 inherit;font-family:inherit;cursor:pointer}
+.mbar.off{display:none}
+.soon h3{font-size:22px;color:var(--green-dk);margin-bottom:8px}
+.soon p{margin:8px 0 0;color:var(--muted)}
+.copied{font-size:13.5px;color:var(--green);margin:4px 0 0;min-height:1.3em}
+</style>
+</head>
+<body>
+
+<div class="proto" id="proto" hidden>Урьдчилсан хувилбар. Цэс, үнэ, данс ноорог, захиалга хаашаа ч илгээгдэхгүй.</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Daywell"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -185 952 255" role="img" aria-label="Daywell"><g fill="none" stroke-width="24" stroke-linecap="round"><path d="M116.48 -150.17A83 83 0 0 1 151.61 -130.7" stroke="#F28C28"/><path d="M174.37 -94.27A83 83 0 0 1 163.54 -23.19" stroke="#3F9E7C"/><path d="M130.95 4.81A83 83 0 0 1 59.05 4.81" stroke="#3F9E7C"/><path d="M26.46 -23.19A83 83 0 0 1 12.51 -60.84" stroke="#3F9E7C"/><path d="M18.98 -103.32A83 83 0 0 1 73.52 -150.17" stroke="#3F9E7C"/></g><g transform="translate(228 0)"><g fill="none" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" stroke="#1F6F5C"><circle cx="50" cy="-50" r="39"/><path d="M89 -154V-11"/><circle cx="164" cy="-50" r="39"/><path d="M203 -89V-11"/><path d="M235 -89L282 -10M313 -89L263 39"/></g><g fill="none" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" stroke="#3F9E7C"><path d="M351 -89L383 -11L415 -72L447 -11L479 -89"/><path d="M511 -50H589A39 39 0 1 0 579.88 -24.93"/><path d="M625 -154V-11"/><path d="M673 -154V-11"/></g></g></svg></a>
+    <nav aria-label="Үндсэн цэс">
+      <a href="#how">Хэрхэн ажилладаг</a>
+      <a href="#calc">Тооцоолуур</a>
+      <a href="#log" id="nav-log">Хоолны тэмдэглэл</a>
+      <a href="#challenge">Challenge</a>
+      <a href="#plan" id="nav-menu">Цэс</a>
+      <a href="#price">Үнэ</a>
+      <a href="#faq">Асуулт</a>
+    </nav>
+    <div class="acts">
+      <a class="tel" id="h-phone" href="#" hidden></a>
+      <a class="btn sm" href="#signup">Захиалах</a>
+    </div>
+  </div>
+</header>
+<noscript><div class="wrap">Энэ хуудас ажиллахын тулд JavaScript шаардлагатай.</div></noscript>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Улаанбаатар · хүргэлттэй хоолны хөтөлбөр</span>
+      <h1>Өдөр бүр сайн.</h1>
+      <p class="sub">Өдөрт 5 хоол бэлэн ирнэ. Юу идэхээ бодох шаардлагагүй. Хоолоо бид шийднэ, та зөвхөн идэнэ.</p>
+      <div class="cta">
+        <a class="btn" href="#signup" data-plan="trial">3 хоногийн туршилт</a>
+        <a class="btn ghost" href="#calc">Калори тооцоолох</a>
+      </div>
+      <p class="fine"><span id="hero-price"></span></p>
+    </div>
+    <div>
+      <div id="ring-wrap" hidden>
+        <div class="ring" role="img" aria-label="Нэг өдөр 5 хоолоос бүрдэнэ">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true"><path d="M59.9 15.4 A36 36 0 0 1 79.8 29.9" stroke="#f28c28" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M86.0 48.7 A36 36 0 0 1 78.4 72.2" stroke="#1f6f5c" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M62.3 83.8 A36 36 0 0 1 37.7 83.8" stroke="#1f6f5c" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M21.6 72.2 A36 36 0 0 1 14.0 48.7" stroke="#1f6f5c" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M20.2 29.9 A36 36 0 0 1 40.1 15.4" stroke="#1f6f5c" stroke-width="12" fill="none" stroke-linecap="round"/></svg>
+          <div class="mid"><b>5</b><span>хоол / өдөр</span></div>
+        </div>
+        <div class="meals" aria-hidden="true"><span>Смүүти</span><span>Өглөөний хоол</span><span>Үдийн хоол</span><span>Зууш</span><span>Оройн хоол</span></div>
+      </div>
+      <div id="plan-wrap">
+        <div class="phone" id="plan" role="region" aria-label="Өдрийн хөтөлбөрийн урьдчилан харалт">
+          <div class="ph-head">
+            <div class="ph-top"><b>Миний хөтөлбөр</b><small>Урьдчилан харах</small></div>
+            <div class="days" id="days" role="group" aria-label="Гараг"></div>
+          </div>
+          <div class="ph-body">
+            <div class="sumcard">
+              <div>
+                <h3>Өдрийн хураангуй</h3>
+                <p class="tgt" id="sc-target"></p>
+                <div class="macros" id="sc-macros"></div>
+              </div>
+              <div class="ringw"><svg viewBox="0 0 100 100" id="ring-svg" aria-hidden="true"></svg><div class="rc"><b id="ring-num"></b><span>ккал</span></div></div>
+              <p class="mnote">Нүүрс ус, уураг, өөхний хэмжээг диетологи баталсны дараа харуулна.</p>
+            </div>
+            <h3 class="slot-title">Өнөөдрийн 5 хоол</h3>
+            <div class="mcards" id="mealcards"></div>
+          </div>
+        </div>
+        <div class="draft" id="menu-draft" hidden style="margin-top:12px">Ноорог. Калорийн тоо ойролцоо, ширхэг бүрийн грамм диетологоор баталгаажаагүй. Зураг нь жишээ зураг.</div>
+        <p class="sub" id="rc-link" style="margin-top:10px"><a href="#recipes">Жор, худалдан авах жагсаалтыг үнэгүй үзэх →</a></p>
+        <p class="plan-note">Цэсэнд өндөг, сүү, самар, глютен орно. Бага калоритой хувилбарыг диетологи тогтооно.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2>Хэрхэн ажилладаг</h2>
+    <p class="lead">Дөрвөн энгийн алхам. Хурдан дэглэм биш, аажмаар тогтвортой хэвшил.</p>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Тооцоо</h3><p>Нас, өндөр, жин, зорилгоо тооцоолуурт оруулж өдрийн хэрэгцээгээ мэднэ. Мэдээлэл таны утсан дээр л байна.</p></div>
+      <div class="step"><div class="n">2</div><h3>Эхлэх</h3><p>3 хоногийн туршилтаар эхэлнэ. Захиалаад төлбөрөө урьдчилж шилжүүлнэ.</p></div>
+      <div class="step"><div class="n">3</div><h3>Өдөр бүр</h3><p>5 хоол бэлэн хүрнэ. Өмнөх орой маргаашийн цэс, хүргэлтийн цаг мессежээр очно.</p></div>
+      <div class="step"><div class="n">4</div><h3>Үргэлжлүүлэх</h3><p>Санал бодлоо хэлж, хүсвэл сараар үргэлжлүүлнэ.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="recipes">
+  <div class="wrap">
+    <h2>Үнэгүй 7 хоногийн цэс ба жор</h2>
+    <p class="lead">Өөрөө хийж идэхийг хүсвэл жор, грамм, худалдан авах жагсаалт үнэгүй. 4 хэмжээтэй. Хийх цаг байхгүй бол Daywell хүргэнэ.</p>
+    <div class="draft" id="rc-draft" hidden>Ноорог: калорийг USDA-тай тулгасан, диетологоор баталгаажаагүй.</div>
+    <div class="card rc-lvl">
+      <h3 style="color:var(--green-dk)">Өдрийн хэмжээ (ккал)</h3>
+      <div class="lg-cats" id="rc-levels" role="group" aria-label="Өдрийн калорийн хэмжээ"></div>
+      <p class="sub" id="rc-lvl-note" aria-live="polite"></p>
+      <p class="sub">Өөрт тохирох хэмжээг <a href="#calc">тооцоолуураас</a> олно. Хүн бүрд өөр байдаг.</p>
+    </div>
+    <div class="calc" style="margin-top:18px">
+      <div class="card">
+        <h3 style="color:var(--green-dk)">Өдрөөр</h3>
+        <div class="lg-cats" id="rc-days" role="group" aria-label="Гараг"></div>
+        <div id="rc-meals"></div>
+        <div class="rc-total" id="rc-total"></div>
+      </div>
+      <div class="card">
+        <h3 style="color:var(--green-dk)">Худалдан авах жагсаалт</h3>
+        <p class="sub">7 хоногт, 1 хүнд. Авсанаа тэмдэглэнэ. Давс, перец, усыг оруулаагүй.</p>
+        <div id="rc-shop"></div>
+        <div class="rg-acts">
+          <button class="btn" type="button" id="rc-copy">Жагсаалт хуулах</button>
+          <a class="btn ghost" id="rc-join" href="#" hidden>Messenger-ээр авах</a>
+        </div>
+        <p class="sub" id="rc-copymsg" aria-live="polite"></p>
+      </div>
+    </div>
+    <p class="note">Түүхий эд, бэлэн хоолны калорийг АНУ-ын USDA FoodData Central (SR Legacy, FNDDS)-тэй тулгасан. Монгол хоол USDA-д байхгүй тул манай жороор бодсон ойролцоо тоо. Хэмжээ ойролцоо, 1 хүнд. Тахиа, мах, өндгийг дотор нь бүрэн болтол чанаж, шарна. Харшил (самар, өндөг, сүү, глютен) байвал орлуулна уу. Эрүүл мэндийн асуудалтай, жирэмсэн, хөхүүл бол эмч, диетологтойгоо зөвлөлднө үү.</p>
+    <a class="btn" href="#signup" style="margin-top:6px">Хийх цаг алга уу? 3 хоногийн туршилт</a>
+  </div>
+</section>
+
+<section id="calc" style="background:#fff">
+  <div class="wrap">
+    <h2>Өдөрт хэдэн калори хэрэгтэй вэ?</h2>
+    <p class="lead">Ойролцоо тооцоо. Таны оруулсан мэдээлэл утсан дээрээ л боловсруулагдана, хадгалагдахгүй, хаашаа ч илгээгдэхгүй.</p>
+    <div class="calc">
+      <form class="card" id="calc-form" novalidate>
+        <div class="two">
+          <div><label for="c-sex">Хүйс</label><select id="c-sex"><option value="f">Эмэгтэй</option><option value="m">Эрэгтэй</option></select></div>
+          <div><label for="c-age">Нас</label><input id="c-age" type="number" inputmode="numeric" min="1" max="120" placeholder="жишээ: 32"></div>
+        </div>
+        <div class="two">
+          <div><label for="c-h">Өндөр (см)</label><input id="c-h" type="number" inputmode="decimal" placeholder="жишээ: 165"></div>
+          <div><label for="c-w">Жин (кг)</label><input id="c-w" type="number" inputmode="decimal" placeholder="жишээ: 78"></div>
+        </div>
+        <label for="c-tw">Зорилтот жин (кг), заавал биш</label>
+        <input id="c-tw" type="number" inputmode="decimal" placeholder="жишээ: 68">
+        <label for="c-act">Өдөр тутмын хөдөлгөөн</label>
+        <select id="c-act">
+          <option value="1.2">Бараг суугаа ажилтай, дасгалгүй</option>
+          <option value="1.375" selected>Бага зэрэг идэвхтэй (долоо хоногт 1 ээс 3 дасгал)</option>
+          <option value="1.55">Дундаж идэвхтэй (долоо хоногт 3 аас 5 дасгал)</option>
+          <option value="1.725">Маш идэвхтэй (өдөр бүр дасгал, биеийн хүнд ажил)</option>
+        </select>
+        <label for="c-rate">Жин хасах хурд</label>
+        <select id="c-rate">
+          <option value="0.25">Удаан (долоо хоногт ~0.25 кг)</option>
+          <option value="0.5" selected>Дунд (долоо хоногт ~0.5 кг)</option>
+          <option value="0.75">Хурдан (долоо хоногт ~0.75 кг)</option>
+        </select>
+        <label class="chk"><input type="checkbox" id="c-preg"><span>Жирэмсэн эсвэл хөхүүл байна</span></label>
+        <label class="chk"><input type="checkbox" id="c-med"><span>Чихрийн шижин, зүрх, бөөр, бамбай булчирхайн өвчинтэй, эсвэл эмчийн зөвлөсөн хоолны дэглэмтэй</span></label>
+        <label class="chk"><input type="checkbox" id="c-ed"><span>Хоол идэхгүй байх, хэтрүүлэн идэх, бөөлжих зэрэг хоолны хямрал тохиолдож байсан</span></label>
+        <button class="btn" type="submit" style="width:100%;margin-top:8px">Тооцоолох</button>
+      </form>
+      <div class="card res" id="c-res" aria-live="polite">
+        <h3 style="margin-bottom:8px;color:var(--green-dk)">Үр дүн</h3>
+        <div id="c-out"><p class="sub" style="font-size:15px">Мэдээллээ оруулаад «Тооцоолох» товчийг дарна уу. Үр дүн энд гарна.</p></div>
+        <a class="btn" id="calc-next" href="#signup" hidden>3 хоногийн туршилт захиалах</a>
+      </div>
+    </div>
+    <p class="note">Энэ хэрэгсэл ерөнхий мэдээллийн зорилготой, ойролцоо тооцоо гаргана. Эмч, диетологийн зөвлөгөөг орлохгүй. Эрүүл мэндийн асуудалтай бол эхлээд эмчтэйгээ зөвлөлдөнө үү.</p>
+  </div>
+</section>
+
+<section id="log">
+  <div class="wrap">
+    <h2>Өдрийн хоолоо тэмдэглэ</h2>
+    <p class="lead">Идсэн хоолоо сонгоход калори өөрөө нийлнэ. Тэмдэглэл зөвхөн таны утсан дээр, хөтөч дотор хадгалагдана. Хаашаа ч илгээгдэхгүй.</p>
+    <div class="draft" id="lg-draft" hidden>Ноорог: калорийг USDA-тай тулгасан, диетологоор баталгаажаагүй.</div>
+    <div class="calc">
+      <form class="card" id="lg-form" novalidate>
+        <label for="lg-slot">Хоолны цаг</label>
+        <select id="lg-slot">
+          <option>Өглөөний хоол</option><option>Үдийн хоол</option><option>Оройн хоол</option><option>Зууш</option>
+        </select>
+        <div id="lg-find">
+          <label for="lg-search">Хоол хайх</label>
+          <input id="lg-search" type="search" autocomplete="off" placeholder="жишээ: бууз, алим, цуйван">
+          <div class="lg-cats" id="lg-cats" role="group" aria-label="Ангилал"></div>
+          <div class="lg-results" id="lg-results" aria-label="Хоолны жагсаалт"></div>
+          <button class="lg-link" type="button" id="lg-own">Жагсаалтад байхгүй юу? Өөрөө оруулах</button>
+        </div>
+        <div id="lg-chosen" hidden>
+          <div class="lg-pick"><b id="lg-pickname"></b><button type="button" id="lg-unpick">Солих</button></div>
+          <div class="two" id="lg-custom" hidden>
+            <div><label for="lg-cname">Хоолны нэр</label><input id="lg-cname" type="text" maxlength="40" placeholder="жишээ: кофе"></div>
+            <div><label for="lg-ckcal">1 порцийн ккал</label><input id="lg-ckcal" type="number" inputmode="numeric" min="1" max="3000" placeholder="жишээ: 50"></div>
+          </div>
+          <div class="two">
+            <div><label for="lg-qty">Хэмжээ</label><input id="lg-qty" type="number" inputmode="decimal" step="0.5" min="0.5" max="3000" value="1"></div>
+            <div id="lg-unitbox"><label for="lg-unit">Нэгж</label><select id="lg-unit"></select></div>
+          </div>
+          <div class="sub" id="lg-hint" aria-live="polite"></div>
+          <button class="btn" type="submit" style="width:100%;margin-top:8px">Нэмэх</button>
+        </div>
+        <p class="err" id="lg-err" aria-live="polite"></p>
+      </form>
+      <div class="card" id="lg-day">
+        <h3 style="color:var(--green-dk)">Өнөөдөр · <span id="lg-date"></span></h3>
+        <div class="big" id="lg-total">0 ккал</div>
+        <label for="lg-target">Өдрийн зорилт (ккал)</label>
+        <input id="lg-target" type="number" inputmode="numeric" min="1200" max="4000" step="50" placeholder="жишээ: 1800">
+        <p class="err" id="lg-terr" aria-live="polite"></p>
+        <progress id="lg-bar" max="100" value="0" hidden aria-label="Өдрийн зорилтод хүрсэн хэмжээ"></progress>
+        <div class="sub" id="lg-left" aria-live="polite"></div>
+        <div id="lg-list"></div>
+        <button class="btn ghost" type="button" id="lg-clear" hidden>Өнөөдрийг цэвэрлэх</button>
+      </div>
+    </div>
+    <p class="note">Түүхий эд, бэлэн хоолны калорийг АНУ-ын USDA FoodData Central (SR Legacy, FNDDS)-тэй тулгасан. Монгол хоол USDA-д байхгүй тул манай жороор бодсон ойролцоо тоо. Хоолны хэмжээ хүн бүрд өөр. Энэ нь эмч, диетологийн зөвлөгөөг орлохгүй. Хоолны жагсаалт л утсан дээр хадгалагдана, жин болон эрүүл мэндийн мэдээлэл хадгалагдахгүй. Хуваалцсан төхөөрөмж бол «Өнөөдрийг цэвэрлэх» дарна уу. Калори тоолох нь зарим хүнд хоолны хямралыг төрүүлдэг. Хоолтой холбоотой түгшүүр, гэм буруугийн мэдрэмж төрвөл зогсоож, мэргэжлийн хүнтэй зөвлөлднө үү.</p>
+  </div>
+</section>
+
+<section id="challenge" style="background:#fff">
+  <div class="wrap">
+    <h2>Daywell 7 хоногийн challenge</h2>
+    <p class="lead">Өдөр бүр гурван жижиг зорилтоо дүүргээд, зургаа бүлэгтээ хуваалц. Жингээр өрсөлдөхгүй, зөвхөн дэглэмээ баримталсан өдрийн тоо.</p>
+    <div class="steps s3">
+      <div class="step"><div class="n">1</div><h3>Бүлэгт нэгд</h3><p>Messenger дээрх хаалттай бүлэгт орно. Зөвлөгч өдөр бүр хариу өгнө.</p></div>
+      <div class="step"><div class="n">2</div><h3>Цагираг дүүргэ</h3><p>Хоол, ус, хөдөлгөөн. Өөрийн цагныхаа цагирагийг ч ашиглаж болно.</p></div>
+      <div class="step"><div class="n">3</div><h3>Зургаа хуваалц</h3><p>Дүүргэсэн цагирагаа бүлэгт илгээнэ. Хэн нь хэдэн өдөр дүүргэснийг бүгд хардаг.</p></div>
+    </div>
+    <div class="calc" style="margin-top:22px">
+      <div class="card" id="rg-card">
+        <h3 style="color:var(--green-dk)">Миний өнөөдрийн цагираг</h3>
+        <div class="rg-viz">
+          <svg id="rg-svg" viewBox="0 0 200 200" role="img" aria-label="Өнөөдрийн гурван цагираг"></svg>
+          <div id="rg-rows"></div>
+        </div>
+        <div class="rg-done" id="rg-done" aria-live="polite" hidden>Өнөөдрийн цагираг дүүрлээ. Зургаа бүлэгтээ хуваалцаарай.</div>
+        <div class="rg-acts">
+          <button class="btn" type="button" id="rg-make">Зураг үүсгэх</button>
+          <button class="btn" type="button" id="rg-send" hidden>Бүлэгт илгээх</button>
+          <a class="btn ghost" id="rg-dl" download="daywell-challenge.png" hidden>Зураг хадгалах</a>
+        </div>
+        <img id="rg-img" alt="Өнөөдрийн цагирагийн зураг" hidden>
+        <p class="sub" id="rg-msg" aria-live="polite"></p>
+      </div>
+      <div class="card">
+        <h3 style="color:var(--green-dk)">Сүүлийн 7 хоног</h3>
+        <div class="rg-week" id="rg-week"></div>
+        <div class="big" id="rg-count">0 / 7</div>
+        <div class="sub">өдөр гурван цагираг дүүрсэн. Алдсан өдөр тоог тэглэхгүй.</div>
+        <p class="sub" style="margin-top:14px">Ухаалаг цагтай бол: Apple Watch-ын цагираг, Samsung, Garmin, Xiaomi-ийн өдрийн зорилтын дэлгэцийн зургийг мөн хуваалцаж болно. Цаггүй бол зүүн талын цагирагийг ашиглана.</p>
+        <a class="btn" id="rg-join" href="#" hidden>Messenger бүлэгт нэгдэх</a>
+        <p class="sub" id="rg-join-note" hidden>Туршилтын хувилбар: Messenger бүлгийн холбоос (CONFIG.MESSENGER) оруулаагүй байна.</p>
+      </div>
+    </div>
+    <p class="note">Тэмдэглэл зөвхөн таны утсан дээр хадгалагдана. Зураг утсан дээр үүсэх бөгөөд ямар ч хувийн мэдээлэл агуулахгүй, хаашаа ч илгээгдэхгүй. Хөдөлгөөний зорилт ерөнхий жишээ. Эрүүл мэндийн асуудалтай бол эмчтэйгээ зөвлөлдөнө үү.</p>
+  </div>
+</section>
+
+<section id="price" style="background:#fff">
+  <div class="wrap">
+    <h2>Үнэ</h2>
+    <p class="lead">Нэмэлт төлбөргүй, тодорхой үнэ. Төлбөрийг урьдчилж банкны шилжүүлгээр хийнэ.</p>
+    <div class="prices">
+      <div class="card price hl">
+        <span class="tag">Эхлэх</span>
+        <h3>3 хоногийн туршилт</h3>
+        <div class="amt"><span id="p-trial"></span></div>
+        <p class="per" id="p-trial-per"></p>
+        <ul><li>Өдөрт 5 хоол, 3 хоног</li><li>Хүргэлт үнэд багтсан</li><li>Хоол муу эсвэл хоцорсон бол тухайн өдрийн мөнгийг буцаана</li></ul>
+        <a class="btn" href="#signup" data-plan="trial">Туршилт захиалах</a>
+      </div>
+      <div class="card price">
+        <h3>Сарын багц</h3>
+        <div class="amt"><span id="p-month"></span></div>
+        <p class="per" id="p-month-per"></p>
+        <ul><li>Өдөрт 5 хоол</li><li id="p-month-days"></li><li>Хүргэлт үнэд багтсан</li></ul>
+        <a class="btn ghost" href="#signup" data-plan="month">Сараар захиалах</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pay">
+  <div class="wrap">
+    <h2>Төлбөр</h2>
+    <p class="lead">Одоогоор дансны шилжүүлгээр урьдчилж төлнө. Захиалга төлбөр төлөгдсөнөөр баталгаажна.</p>
+    <div class="steps s3">
+      <div class="step"><div class="n">1</div><h3>Захиална</h3><p>Захиалга илгээхэд DW-0001 гэх мэт дугаар, төлөх дүн, дансны мэдээлэл гарна.</p></div>
+      <div class="step"><div class="n">2</div><h3>Шилжүүлнэ</h3><p>Гүйлгээний утгад захиалгын дугаар, утсаа бичнэ.</p></div>
+      <div class="step"><div class="n">3</div><h3>Баталгаажна</h3><p>Төлбөр орсныг шалгаад бид утсаар холбогдож баталгаажуулна.</p></div>
+    </div>
+    <p class="note" id="bankline"></p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>Түгээмэл асуулт</h2>
+    <p class="lead">Хариулт олдохгүй бол бидэнтэй холбогдоорой.</p>
+    <details><summary>Хоол хэдэн цагт ирэх вэ?</summary><p id="faq-time"></p></details>
+    <details><summary>Хаана хүргэдэг вэ?</summary><p id="faq-area"></p></details>
+    <details><summary>Амралтын өдөр хүргэх үү?</summary><p id="faq-days"></p></details>
+    <details><summary>Хоолны харшилтай бол яах вэ?</summary><p>Захиалахдаа харшлаа бичнэ. Цэсэнд өндөг, сүү, самар, глютен орно. Хүчтэй харшилтай бол захиалахаас өмнө бидэнтэй холбогдоорой.</p></details>
+    <details><summary>Хоол муу эсвэл хоцорвол?</summary><p>Тухайн өдрийн мөнгийг буцаана.</p></details>
+    <details id="faq-kcal"><summary>Өдөрт хэдэн калори вэ?</summary><p>Цэс 4 хэмжээтэй: өдөрт 1,200, 1,500, 1,800, 2,100 ккал. Захиалахдаа хэмжээгээ сонгоно. Тохирох хэмжээг тооцоолуур санал болгоно.</p></details>
+    <details><summary>Хэнд тохирохгүй вэ?</summary><p>Жирэмсэн, хөхүүл, 18 аас доош насны, хоол идэхтэй холбоотой хямралтай, чихрийн шижин, зүрх, бөөрний өвчинтэй хүн эхлээд эмчтэйгээ зөвлөлдөнө үү.</p></details>
+    <details><summary>Хэдэн кг хасах вэ?</summary><p>Бид тодорхой кг амлахгүй. Хүн бүрд өөр байдаг. Урт хугацааны тогтвортой хэвшилд төвлөрнө.</p></details>
+    <details><summary>Миний мэдээллийг яаж хамгаалдаг вэ?</summary><p>Захиалгад жин, зорилгыг асуухгүй. Зөвхөн нэр, утас, хаяг, хоолны харшил. Тооцоолуур таны утсан дээр л ажиллана, хаашаа ч илгээхгүй.<span id="faq-track" hidden> Зар хэр ажилласныг мэдэхийн тулд сайт Facebook, Google-ийн хэмжилт ашигладаг: хэдэн хүн орж, аль товчийг дарсныг тоолно. Таны оруулсан жин, нас, хоолны тэмдэглэл тэдэнд очихгүй.</span></p></details>
+    <details><summary>Туршилтын дараа яах вэ?</summary><p>Санал бодлоо асууна. Таалагдвал сарын багцаар үргэлжлүүлнэ. Туршилт өөрөө сунгагдахгүй.</p></details>
+  </div>
+</section>
+
+<section class="signup" id="signup">
+  <div class="wrap grid">
+    <div>
+      <h2>Захиалга өгөх</h2>
+      <p class="lead">Захиалга илгээмэгц төлөх дүн, дансны мэдээлэл гарна. Захиалга төлбөр төлөгдсөнөөр баталгаажна.</p>
+      <ul class="points">
+        <li>Жин, зорилгоо асуухгүй</li>
+        <li>Төлбөр орсны дараа бид утсаар баталгаажуулна</li>
+        <li>Хоол муу бол тухайн өдрийн мөнгийг буцаана</li>
+      </ul>
+      <p class="sub" id="side-area"></p>
+    </div>
+    <div>
+      <div class="card soon" id="soon" hidden>
+        <h3>Захиалга удахгүй нээгдэнэ</h3>
+        <p id="soon-t"></p>
+        <p id="soon-c"></p>
+      </div>
+      <form class="card" id="form" novalidate>
+        <fieldset class="fs">
+          <legend>Багц</legend>
+          <div class="plans" id="plans"></div>
+        </fieldset>
+        <fieldset class="fs">
+          <legend id="dates-l">Эхлэх өдөр</legend>
+          <div class="dates" id="dates" role="group" aria-labelledby="dates-l" aria-describedby="e-date"></div>
+          <p class="dsum" id="dsum" aria-live="polite" hidden></p>
+          <p class="err" id="e-date"></p>
+        </fieldset>
+        <fieldset class="fs">
+          <legend>Хүргэлтийн цаг</legend>
+          <div class="slots" id="slots"></div>
+          <p class="err" id="e-slot"></p>
+        </fieldset>
+        <label for="f-kcal">Өдрийн хэмжээ</label>
+        <select id="f-kcal" name="kcal"></select>
+        <p class="sub" id="kcal-hint"></p>
+        <div class="two-r">
+          <div>
+            <label for="f-name">Нэр</label>
+            <input id="f-name" name="name" autocomplete="name" maxlength="80" aria-describedby="e-name">
+            <p class="err" id="e-name"></p>
+          </div>
+          <div>
+            <label for="f-phone">Утас</label>
+            <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="8 оронтой дугаар" aria-describedby="e-phone">
+            <p class="err" id="e-phone"></p>
+          </div>
+        </div>
+        <label for="f-district">Дүүрэг</label>
+        <select id="f-district" name="district" aria-describedby="e-district"></select>
+        <p class="err" id="e-district"></p>
+        <label for="f-addr">Хаяг (хороо, байр, орц, давхар, тоот, орцны код)</label>
+        <textarea id="f-addr" name="address" autocomplete="street-address" maxlength="300" aria-describedby="e-addr"></textarea>
+        <p class="err" id="e-addr"></p>
+        <label for="f-heard">Биднийг хаанаас сонссон бэ?</label>
+        <select id="f-heard" name="heard" aria-describedby="e-heard"><option value="">Сонгоно уу</option><option value="fb_ad">Facebook зар</option><option value="instagram">Instagram</option><option value="friend">Найз, танил</option><option value="work">Ажлын газар</option><option value="other">Бусад</option></select>
+        <p class="err" id="e-heard"></p>
+        <label for="f-allergy">Хоолны харшил, иддэггүй хоол (заавал биш)</label>
+        <textarea id="f-allergy" name="allergies" maxlength="300" placeholder="жишээ: самарт харшилтай, загас иддэггүй"></textarea>
+        <div class="hp" aria-hidden="true"><label for="f-web">Вэбсайт</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></div>
+        <label class="chk"><input type="checkbox" id="f-ok" aria-describedby="e-ok"><span>Миний нэр, утас, хаяг, хоолны харшлын мэдээллийг зөвхөн хоол бэлдэх, хүргэхэд ашиглахыг зөвшөөрч байна.</span></label>
+        <p class="err" id="e-ok"></p>
+        <div class="total"><span id="t-label">Төлөх дүн</span><b id="t-amt"></b></div>
+        <button class="btn" id="f-send" type="submit">Захиалах</button>
+        <p class="status" id="f-status" role="alert"></p>
+      </form>
+      <div class="card done" id="done" tabindex="-1">
+        <span class="num" id="d-num"></span>
+        <h3>Захиалга бүртгэгдлээ</h3>
+        <p class="demo-note" id="done-demo" hidden>Урьдчилсан хувилбар: захиалга хаашаа ч илгээгдээгүй. Дугаар, данс жишээ.</p>
+        <p style="margin:0;color:var(--muted)">Төлбөрөө шилжүүлсний дараа захиалга баталгаажна. Бид тантай утсаар холбогдоно.</p>
+        <dl id="done-sum"></dl>
+        <div class="paybox">
+          <h4>Төлбөр шилжүүлэх</h4>
+          <div id="d-pay"></div>
+          <p class="copied" id="d-copied" aria-live="polite"></p>
+        </div>
+        <button class="btn ghost sm" id="done-again" type="button">Шинэ захиалга</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -185 952 255" role="img" aria-label="Daywell"><g fill="none" stroke-width="24" stroke-linecap="round"><path d="M116.48 -150.17A83 83 0 0 1 151.61 -130.7" stroke="#F7A84F"/><path d="M174.37 -94.27A83 83 0 0 1 163.54 -23.19" stroke="#FFFFFF"/><path d="M130.95 4.81A83 83 0 0 1 59.05 4.81" stroke="#FFFFFF"/><path d="M26.46 -23.19A83 83 0 0 1 12.51 -60.84" stroke="#FFFFFF"/><path d="M18.98 -103.32A83 83 0 0 1 73.52 -150.17" stroke="#FFFFFF"/></g><g transform="translate(228 0)"><g fill="none" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" stroke="#FFFFFF"><circle cx="50" cy="-50" r="39"/><path d="M89 -154V-11"/><circle cx="164" cy="-50" r="39"/><path d="M203 -89V-11"/><path d="M235 -89L282 -10M313 -89L263 39"/></g><g fill="none" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" stroke="#BFE3D3"><path d="M351 -89L383 -11L415 -72L447 -11L479 -89"/><path d="M511 -50H589A39 39 0 1 0 579.88 -24.93"/><path d="M625 -154V-11"/><path d="M673 -154V-11"/></g></g></svg></div>
+    <p>Өдөр бүр сайн. Улаанбаатар хотод хүргэнэ.</p>
+    <p id="f-contact" hidden></p>
+    <p id="f-company" hidden></p>
+    <p>Тооцоолуур болон цэс нь ерөнхий мэдээллийн зорилготой. Эмч, диетологийн зөвлөгөөг орлохгүй.</p>
+    <p>© 2026 Daywell</p>
+    <p class="credits">Хоолны зураг нь жишээ, Daywell-ийн бодит хоол биш. Эх сурвалж (Wikimedia Commons): Смүүти: <a href="https://commons.wikimedia.org/wiki/File:Kiwi_Smoothie.jpg" target="_blank" rel="noopener">Kiwi Smoothie</a>, rawpixel.com (<a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a>); Өглөөний хоол: <a href="https://commons.wikimedia.org/wiki/File:Healthy_Breakfast_(Unsplash).jpg" target="_blank" rel="noopener">Healthy Breakfast (Unsplash)</a>, Federica Diliberto (<a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a>); Үдийн хоол: <a href="https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Grilled_chicken_with_rice_and_vegetables.jpg" target="_blank" rel="noopener">Liat Portal for Foodie Disorder - Grilled chicken with rice and vegetables</a>, HaJunkiyada (<a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>); Зууш: <a href="https://commons.wikimedia.org/wiki/File:Lancaster,_United_States_(Unsplash).jpg" target="_blank" rel="noopener">Lancaster, United States (Unsplash)</a>, Peter Hershey (<a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a>); Оройн хоол: <a href="https://commons.wikimedia.org/wiki/File:Leek_Soup.jpg" target="_blank" rel="noopener">Leek Soup</a>, Roundhere44 (<a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a>)</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn ghost" id="m-call" href="#" hidden>Залгах</a>
+  <a class="btn" href="#signup">Захиалах</a>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="sh-title">
+    <div class="pimg" id="sh-img"></div>
+    <div class="pb">
+      <div class="chips" id="sh-chips"></div>
+      <h3 id="sh-title"></h3>
+      <p style="margin:0;color:var(--muted)" id="sh-desc">Найрлага, аллергенийг сав бүр дээр хэвлэнэ.</p>
+      <div class="nv">
+        <div class="ringw"><svg viewBox="0 0 100 100" id="sh-ring" aria-hidden="true"></svg><div class="rc"><b id="sh-kc"></b><span>ккал</span></div></div>
+        <div><h4>Шим тэжээлийн хэмжээ</h4><div class="macros" id="sh-macros"></div><p class="mnote" style="margin-top:6px">Диетологи баталсны дараа харуулна. Цагираг нь өдрийн зорилтын хэдэн хувь болохыг харуулна.</p></div>
+      </div>
+      <button class="btn" id="sh-close" type="button">Хаах</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+'use strict';
+
+/* ---------- Тохиргоо ---------- */
+var CONFIG = {
+  PROTOTYPE: false,         // true = урьдчилсан хувилбар (тууз, жишээ захиалга)
+  ORDERS_OPEN: false,       // false = маягт нуугдаж «удахгүй нээгдэнэ» гарна. ORDER_URL, BANK бэлэн болмогц true
+  SHOW_MENU: true,          // цэс, жор, тэмдэглэл харагдана (MENU_VERIFIED=false үед «ноорог» тэмдэгтэй)
+  MENU_VERIFIED: false,     // диетологи цэс, калорийг баталсны дараа true
+  PHONE: '',                // жишээ: '99112233'
+  ORDER_URL: '',            // ERP-ийн захиалга хүлээн авах хаяг. Хоосон = захиалга хаашаа ч явахгүй
+  META_PIXEL_ID: '1213535210999215',   // «Daywell» pixel (Чимун ХХК-ийн бизнес, 2026-12-03)        // Meta Pixel ID (зөвхөн тоо). Хоосон = ачаалахгүй
+  GA4_ID: 'G-78Q6LEDXHL',   // «Daywell» GA4 property (2026-12-03)               // GA4, жишээ: 'G-XXXXXXX'. Хоосон = ачаалахгүй
+  FACEBOOK: '',             // жишээ: 'https://facebook.com/daywell.mn'
+  COMPANY: '',              // хөлд гарах хуулийн этгээд (CEO шийднэ)
+  MESSENGER: '',            // challenge бүлгийн холбоос, жишээ: https://m.me/... (CEO тохируулна)
+  PRICE_DAY: 48000,
+  PLANS: [
+    { id: 'trial', name: '3 хоногийн туршилт', days: 3 },
+    { id: 'month', name: 'Сарын багц', days: 20 }      // үнэ = PRICE_DAY × days (эсвэл price: тоо)
+  ],
+  FIRST_DAY: '2027-01-05',  // хамгийн эрт эхлэх өдөр
+  LEAD_DAYS: 2,             // захиалснаас хойш хамгийн багадаа хэдэн хоногийн дараа эхлэх
+  SHOW_DATES: 15,           // сонгож болох эхлэх өдрийн тоо
+  DELIVERY_WEEKDAYS: [1, 2, 3, 4, 5],   // 0 Ням ... 6 Бямба. Одоо Даваа-Баасан
+  CLOSED_DAYS: [],          // хүргэхгүй өдөр, жишээ: ['2027-02-08']
+  SLOTS: [
+    { id: 'eve', label: 'Өмнөх орой 20:00-22:00', hint: 'маргаашийн хоол орой ирнэ' },
+    { id: 'am1', label: 'Өглөө 07:00-08:30' },
+    { id: 'am2', label: 'Өглөө 08:30-10:00' }
+  ],
+  DISTRICTS: ['Баянгол', 'Баянзүрх', 'Сонгинохайрхан', 'Сүхбаатар', 'Хан-Уул', 'Чингэлтэй'],
+  BANK: { bank: '', account: '', iban: '', holder: '' },   // хоосон = дансыг утсаар өгнө
+  TARGET_KCAL: 1500,        // өдрийн ойролцоо зорилт, диетологи баталгаажуулна
+  DAY_PHOTOS: false         // true бол өдөр бүрийн хоолд тусгай зураг (img/d2-m3.jpg) хайна. Үгүй бол 5 хоолны зураг л (img/meal-1.jpg ...)
+};
+
+var DAYS = [
+ ['Даваа', [['Смүүти','Ногоон смүүти (өргөст хэмх, алим, ногоон ногоо)',130],['Өглөөний хоол','Овъёосны будаа, тараг, чацаргана',340],['Үдийн хоол','Тахианы цээж 130 г, бор будаа, хуурсан ногоо',450],['Зууш','Тараг, нарсны самар',170],['Оройн хоол','Хөнгөн тахианы шөл, ногоотой',350]]],
+ ['Мягмар', [['Смүүти','Лууван, алимны смүүти',140],['Өглөөний хоол','Ногоотой омлет (2 өндөг), хар талх',330],['Үдийн хоол','Үхрийн нарийн мах, ногоотой гоймон',480],['Зууш','Алим, хушга',170],['Оройн хоол','Ногоотой үхрийн шөл',340]]],
+ ['Лхагва', [['Смүүти','Ногоон смүүти',130],['Өглөөний хоол','Овъёосны будаа, чацаргана, самар',350],['Үдийн хоол','Тахианы цээж, чанасан төмс, байцаа, луувангийн салат',440],['Зууш','Тараг, жимс',160],['Оройн хоол','Хөнгөн бууз 4 ширхэг, салат',380]]],
+ ['Пүрэв', [['Смүүти','Лууван, алимны смүүти',140],['Өглөөний хоол','Ногоотой омлет, хар талх',330],['Үдийн хоол','Тахианы цээж, гречка, ногоо',450],['Зууш','Алим, самар',170],['Оройн хоол','Хөнгөн тахианы шөл, ногоотой',340]]],
+ ['Баасан', [['Смүүти','Ногоон смүүти',130],['Өглөөний хоол','Овъёосны будаа, тараг',340],['Үдийн хоол','Үхрийн нарийн мах, бор будаа, ногоо',480],['Зууш','Тараг, самар',170],['Оройн хоол','Ногоотой үхрийн шөл',340]]],
+ ['Бямба', [['Смүүти','Лууван, алимны смүүти',140],['Өглөөний хоол','Ногоотой омлет, хар талх',330],['Үдийн хоол','Тахиа, гоймон, ногоо',450],['Зууш','Жимс, самар',170],['Оройн хоол','Хөнгөн бууз 4 ширхэг, салат',380]]],
+ ['Ням', [['Смүүти','Ногоон смүүти',130],['Өглөөний хоол','Овъёосны будаа, чацаргана',340],['Үдийн хоол','Тахиа, төмс, салат',440],['Зууш','Тараг, жимс',160],['Оройн хоол','Хөнгөн тахианы шөл',350]]]
+];
+
+/* ---------- Жор: граммтай, 1 хүнд. НООРОГ: диетологоор баталгаажаагүй ----------
+   Цэсийн калори нь доорх жороос бодогдоно (5 ккал-д тоймлоно), тиймээс цэс ба жор хоёр үргэлж таарна.
+   ING: id: [нэр, 100 г-д ккал (түүхий), бүлэг, нэгж (заавал биш), нэг нэгжийн грамм] */
+var ING = {
+ chicken: ['Тахианы цээж', 120, 'Мах, өндөг'],
+ beef: ['Үхрийн нарийн мах', 140, 'Мах, өндөг'],
+ egg: ['Өндөг', 155, 'Мах, өндөг', 'ш', 50],
+ oats: ['Овъёосны будаа (хуурай)', 380, 'Үр тариа, талх'],
+ rice: ['Бор будаа (хуурай)', 360, 'Үр тариа, талх'],
+ buck: ['Гречка (хуурай)', 340, 'Үр тариа, талх'],
+ noodle: ['Гоймон (хуурай)', 350, 'Үр тариа, талх'],
+ flour: ['Гурил', 364, 'Үр тариа, талх'],
+ bread: ['Хар талх', 260, 'Үр тариа, талх', 'зүсэм', 40],
+ potato: ['Төмс', 77, 'Ногоо'],
+ carrot: ['Лууван', 41, 'Ногоо'],
+ cabbage: ['Байцаа', 25, 'Ногоо'],
+ onion: ['Сонгино', 40, 'Ногоо'],
+ tomato: ['Улаан лооль', 18, 'Ногоо'],
+ cucumber: ['Өргөст хэмх', 15, 'Ногоо'],
+ pepper: ['Болгар перец', 26, 'Ногоо'],
+ broccoli: ['Брокколи', 34, 'Ногоо'],
+ spinach: ['Бууцай', 23, 'Ногоо'],
+ apple: ['Алим', 52, 'Жимс'],
+ banana: ['Гадил', 89, 'Жимс'],
+ orange: ['Жүрж', 47, 'Жимс'],
+ seabuck: ['Чацаргана', 82, 'Жимс'],
+ yogurt: ['Тараг', 60, 'Сүү, самар, тос'],
+ walnut: ['Хушга', 654, 'Сүү, самар, тос'],
+ pine: ['Нарсны самар', 673, 'Сүү, самар, тос'],
+ honey: ['Зөгийн бал', 304, 'Сүү, самар, тос'],
+ oil: ['Ургамлын тос', 884, 'Сүү, самар, тос']
+};
+var REC = {
+ smG: { ing: [['cucumber',100],['apple',100],['spinach',40],['banana',60]],
+  steps: ['Өргөст хэмх, алимыг хэрчиж, бууцайг угаана.', 'Гадилтай нь хамт блэндэрт хийж 150 мл ус нэмнэ.', '1 минут нунтаглаад шууд ууна.'] },
+ smC: { ing: [['carrot',100],['apple',120],['banana',40]],
+  steps: ['Лууван, алимыг хальсалж жижиг хэрчинэ.', 'Гадилтай нь блэндэрт хийж 150 мл ус нэмнэ.', '1 минут нунтаглаад шууд ууна.'] },
+ oat1: { ing: [['oats',50],['yogurt',150],['seabuck',70]],
+  steps: ['Овъёосыг 150 мл усаар 5 минут чанана.', 'Бага зэрэг хөргөөд тараг, чацарганыг дээр нь тавина.'] },
+ oat2: { ing: [['oats',50],['seabuck',80],['walnut',15]],
+  steps: ['Овъёосыг 150 мл усаар 5 минут чанана.', 'Дээр нь чацаргана, жижиглэсэн хушга тавина.'] },
+ oat3: { ing: [['oats',60],['yogurt',180]],
+  steps: ['Овъёосыг 150 мл усаар 5 минут чанана.', 'Хөргөөд тарагтай хутгана.'] },
+ oat4: { ing: [['oats',60],['seabuck',100],['honey',10]],
+  steps: ['Овъёосыг 150 мл усаар 5 минут чанана.', 'Чацаргана, зөгийн балыг дээр нь тавина.'] },
+ omel: { ing: [['egg',100],['tomato',60],['pepper',40],['oil',5],['bread',40]],
+  steps: ['Өндөгийг давстай хутгана. Улаан лооль, перецийг жижиг хэрчинэ.', 'Тосыг халаагаад ногоог 2 минут хуурна.', 'Өндөгийг хийж, тагтай 4 минут шарна. Шингэн хэсэггүй болтол.', 'Хар талхтай хамт ууна.'] },
+ chRice: { ing: [['chicken',130],['rice',50],['carrot',60],['broccoli',80],['onion',30],['oil',6]],
+  steps: ['Бор будааг 25 минут чанаж болгоно.', 'Тахианы цээжийг жижиг хэрчиж давстай хутгана.', 'Тосыг халаагаад тахиаг 6-7 минут, дотор нь цайртал шарна.', 'Лууван, брокколи, сонгиныг нэмж 5 минут хуурна.', 'Будааны хамт ууна.'] },
+ beefNood: { ing: [['beef',100],['noodle',60],['cabbage',80],['carrot',50],['onion',30],['oil',6]],
+  steps: ['Гоймонг савны заавраар чанаж шүүнэ.', 'Махыг нимгэн зүсэж давстай хутгана.', 'Тосыг халаагаад махыг 4-5 минут шарна.', 'Байцаа, лууван, сонгиныг нэмж 5 минут хуурна.', 'Гоймонг нэмж 1-2 минут хутгаад ууна.'] },
+ chPot: { ing: [['chicken',130],['potato',200],['cabbage',80],['carrot',80],['oil',8]],
+  steps: ['Төмсийг хальсалж 20 минут чанана.', 'Тахианы цээжийг 12-15 минут чанаж, дотор нь цайртал болгоно.', 'Байцаа, луувангаа нарийн хэрчиж тосоор хутгаж салат хийнэ.', 'Бүгдийг хамт тавьж ууна.'] },
+ chBuck: { ing: [['chicken',130],['buck',60],['tomato',80],['cucumber',80],['onion',30],['oil',6]],
+  steps: ['Гречкийг 2 хэмжээ усаар 15 минут чанана.', 'Тахиаг хэрчиж тосоор 6-7 минут, дотор нь цайртал шарна.', 'Лооль, өргөст хэмх, сонгиныг хэрчиж салат хийнэ.', 'Бүгдийг хамт ууна.'] },
+ beefRice: { ing: [['beef',100],['rice',55],['carrot',60],['broccoli',80],['onion',30],['oil',7]],
+  steps: ['Бор будааг 25 минут чанаж болгоно.', 'Махыг нимгэн зүсэж давстай хутгана.', 'Тосоор махыг 4-5 минут шарна.', 'Лууван, брокколи, сонгиныг нэмж 5 минут хуурна.', 'Будааны хамт ууна.'] },
+ chNood: { ing: [['chicken',120],['noodle',60],['pepper',60],['cabbage',70],['onion',30],['oil',6]],
+  steps: ['Гоймонг чанаж шүүнэ.', 'Тахиаг хэрчиж тосоор 6-7 минут, дотор нь цайртал шарна.', 'Перец, байцаа, сонгиныг нэмж 4 минут хуурна.', 'Гоймонг нэмж хутгаад ууна.'] },
+ chPot2: { ing: [['chicken',130],['potato',230],['cucumber',80],['tomato',80],['onion',20],['oil',8]],
+  steps: ['Төмсийг хальсалж 20 минут чанана.', 'Тахианы цээжийг 12-15 минут чанаж, дотор нь цайртал болгоно.', 'Өргөст хэмх, лооль, сонгиныг хэрчиж тосоор хутгана.', 'Бүгдийг хамт ууна.'] },
+ snYogPine: { ing: [['yogurt',150],['pine',12]], steps: ['Тарагт нарсны самар нэмж хутгана.'] },
+ snAppleWal: { ing: [['apple',150],['walnut',14]], steps: ['Алимыг хэрчиж, хушгатай хамт ууна.'] },
+ snYogApple: { ing: [['yogurt',150],['apple',130]], steps: ['Алимыг хэрчиж, тарагт хийнэ.'] },
+ snYogWal: { ing: [['yogurt',150],['walnut',12]], steps: ['Тарагт жижиглэсэн хушга нэмнэ.'] },
+ snBanWal: { ing: [['banana',100],['walnut',12]], steps: ['Гадилыг зүсэж, хушгатай хамт ууна.'] },
+ snYogOrange: { ing: [['yogurt',150],['orange',150]], steps: ['Жүржийг хальсалж зүсэж, тарагтай хамт ууна.'] },
+ chSoup: { ing: [['chicken',120],['potato',120],['carrot',60],['onion',30],['cabbage',80],['oil',5]],
+  steps: ['500 мл усанд тахианы цээжийг хийж 15 минут чанаж, хөөсийг авна.', 'Төмс, лууван, сонгиныг хэрчиж хийнэ.', '10 минут чанаад байцаа, тос нэмнэ.', 'Тахиа дотроо цайрсныг шалгаад ууна.'] },
+ beefSoup: { ing: [['beef',100],['potato',120],['carrot',60],['cabbage',80],['onion',30],['oil',4]],
+  steps: ['500 мл усанд махыг жижиг хэрчиж 30-40 минут чанана.', 'Төмс, лууван, сонгиныг хэрчиж хийнэ.', '10 минут чанаад байцаа, тос нэмнэ.', 'Мах бүрэн болсныг шалгаад ууна.'] },
+ buuz: { ing: [['flour',45],['beef',80],['onion',30],['cabbage',70],['carrot',40],['oil',5]],
+  steps: ['Гурилд давс, 20 мл ус хийж зуурна. 15 минут амраана.', 'Махыг жижиг сүвэж, сонгино, давстай хутгаж 2 халбага ус нэмнэ.', 'Гурилыг 4 хуваан дугуй дэлгэж, мах хийж 4 бууз хийнэ.', 'Уураар 15-20 минут жигнэнэ.', 'Байцаа, луувангаа нарийн хэрчиж тосоор хутгаж, салат болгон хамт ууна.'] }
+};
+/* өдөр бүрийн 5 хоолны жор: Смүүти, Өглөөний хоол, Үдийн хоол, Зууш, Оройн хоол */
+var RMAP = [
+ ['smG','oat1','chRice','snYogPine','chSoup'],
+ ['smC','omel','beefNood','snAppleWal','beefSoup'],
+ ['smG','oat2','chPot','snYogApple','buuz'],
+ ['smC','omel','chBuck','snAppleWal','chSoup'],
+ ['smG','oat3','beefRice','snYogWal','beefSoup'],
+ ['smC','omel','chNood','snBanWal','buuz'],
+ ['smG','oat4','chPot2','snYogOrange','chSoup']
+];
+/* 4 хэмжээ: өдөр бүрийн граммыг (хэмжээ ÷ тэр өдрийн үндсэн ккал) харьцаагаар өөрчилж, хэрэглээний нэгжид тоймилно */
+var LEVELS = [1200, 1500, 1800, 2100], BASE_LEVEL = 1500;
+function recKcal(r){ var s = 0; r.ing.forEach(function(p){ s += ING[p[0]][1] * p[1] / 100; }); return s; }
+function roundAmt(id, g){
+  var i = ING[id];
+  if (i[3]) return Math.max(0.5, Math.round(g / i[4] * 2) / 2) * i[4];
+  if (g < 20) return Math.max(1, Math.round(g));
+  if (g < 200) return Math.round(g / 5) * 5;
+  return Math.round(g / 10) * 10;
+}
+function baseDayKcal(d){ var s = 0; RMAP[d].forEach(function(rid){ s += recKcal(REC[rid]); }); return s; }
+function mealAt(d, s, level){
+  var f = level / baseDayKcal(d);
+  var ing = REC[RMAP[d][s]].ing.map(function(p){ return [p[0], roundAmt(p[0], p[1] * f)]; });
+  return { ing: ing, kcal: recKcal({ ing: ing }) };
+}
+function nearestLevel(k){
+  var best = LEVELS[0];
+  LEVELS.forEach(function(L){ if (Math.abs(L - k) < Math.abs(best - k)) best = L; });
+  return best;
+}
+/* цэсийн урьдчилан харалт нь 1,500 ккал-ийн хэмжээтэй */
+DAYS.forEach(function(d, di){ d[1].forEach(function(m, si){ m[2] = Math.round(mealAt(di, si, BASE_LEVEL).kcal / 5) * 5; }); });
+
+function $(id){ return document.getElementById(id); }
+function fmt(n){ return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+function pad(n){ return (n < 10 ? '0' : '') + n; }
+function el(tag, cls, text){ var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+
+/* ---------- Тохиргоог хэрэглэх ---------- */
+$('proto').hidden = !CONFIG.PROTOTYPE;
+(function(){
+  var t = CONFIG.PLANS[0], m = CONFIG.PLANS[1], pt = t.price || CONFIG.PRICE_DAY * t.days, pm = m.price || CONFIG.PRICE_DAY * m.days;
+  var fd = CONFIG.FIRST_DAY.split('-'), first = new Date(+fd[0], +fd[1] - 1, +fd[2]), today = new Date();
+  $('hero-price').textContent = t.days + ' хоногийн туршилт ' + fmt(pt) + '₮, хүргэлт үнэд багтсан.' + (first > today ? ' Эхний хүргэлт ' + (first.getMonth() + 1) + '\u2011р сарын ' + first.getDate() + '\u2011нд.' : '');
+  $('p-trial').textContent = fmt(pt) + '₮';
+  $('p-trial-per').textContent = fmt(CONFIG.PRICE_DAY) + '₮ × ' + t.days + ' өдөр';
+  $('p-month').textContent = fmt(pm) + '₮';
+  $('p-month-per').textContent = fmt(CONFIG.PRICE_DAY) + '₮ × ' + m.days + ' өдөр';
+  $('p-month-days').textContent = m.days + ' хүргэлттэй өдөр, ойролцоогоор 4 долоо хоног';
+})();
+
+var phone = String(CONFIG.PHONE || '').replace(/\D/g, '');
+if (phone) {
+  ['h-phone','m-call'].forEach(function(id){ var a = $(id); a.hidden = false; a.href = 'tel:+976' + phone; });
+  $('h-phone').textContent = phone;
+  var fc = $('f-contact'); fc.hidden = false; fc.textContent = 'Утас: ' + phone;
+}
+if (/^https:\/\//.test(CONFIG.FACEBOOK)) {
+  var fcb = $('f-contact'); fcb.hidden = false;
+  if (fcb.textContent) fcb.appendChild(document.createTextNode(' · '));
+  var fa = el('a', '', 'Facebook'); fa.href = CONFIG.FACEBOOK; fa.target = '_blank'; fa.rel = 'noopener'; fcb.appendChild(fa);
+}
+if (CONFIG.COMPANY) { var fco = $('f-company'); fco.textContent = CONFIG.COMPANY; fco.hidden = false; }
+
+
+/* ---------- Хэмжилт (Meta Pixel, GA4). ID хоосон бол юу ч ачаалахгүй.
+   ⛔ Event-д хувийн мэдээлэл (жин, нас, нэр, утас, хаяг, калорийн тоо) ОРУУЛАХГҮЙ. Purchase-ыг сайтаас илгээхгүй (төлбөр дансаар). ---------- */
+var PX = /^\d{6,20}$/.test(String(CONFIG.META_PIXEL_ID || '')) ? String(CONFIG.META_PIXEL_ID) : '';
+var GA = /^G-[A-Z0-9]{4,20}$/.test(String(CONFIG.GA4_ID || '')) ? String(CONFIG.GA4_ID) : '';
+if (PX) {
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  window.fbq('init', PX); window.fbq('track', 'PageView');
+}
+if (GA) {
+  var gs = document.createElement('script'); gs.async = true; gs.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA); document.head.appendChild(gs);
+  window.dataLayer = window.dataLayer || []; window.gtag = function(){ window.dataLayer.push(arguments); };
+  window.gtag('js', new Date()); window.gtag('config', GA);
+}
+if (PX || GA) $('faq-track').hidden = false;
+var TRACKED = {};
+/* std: Meta-гийн стандарт event эсэх; once: нэг хуудсанд нэг удаа */
+function track(name, params, std, once){
+  var key = name + '|' + (params && params.content_name || '');
+  if (once && TRACKED[key]) return; TRACKED[key] = 1;
+  try {
+    if (window.fbq && PX) window.fbq(std ? 'track' : 'trackCustom', name, params || {});
+    if (window.gtag && GA) window.gtag('event', name, params || {});
+  } catch (e) { /* хэмжилт сайтыг унагаахгүй */ }
+}
+
+/* ---------- Хөтөлбөрийн урьдчилан харалт ---------- */
+var FOOD = [
+ /* смүүти */ '<svg viewBox="0 0 300 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="160" fill="#e3f1e7"/><circle cx="150" cy="84" r="66" fill="#fff"/><circle cx="150" cy="84" r="58" fill="#f1efe8"/><circle cx="150" cy="84" r="44" fill="#a8d5a2"/><path d="M118 80 q18 -14 36 0 t36 0" fill="none" stroke="#c4e5be" stroke-width="6" stroke-linecap="round"/><path d="M122 98 q16 -10 32 0 t32 0" fill="none" stroke="#8cc684" stroke-width="5" stroke-linecap="round"/><circle cx="174" cy="66" r="15" fill="#eef7d9" stroke="#9ccc65" stroke-width="3"/><circle cx="174" cy="66" r="8" fill="none" stroke="#c5e1a5" stroke-width="2"/><line x1="128" y1="44" x2="160" y2="104" stroke="#f28c28" stroke-width="6" stroke-linecap="round"/></svg>',
+ /* өглөөний хоол */ '<svg viewBox="0 0 300 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="160" fill="#fbeed8"/><circle cx="150" cy="84" r="66" fill="#fff"/><circle cx="150" cy="84" r="56" fill="#f3e2c4"/><circle cx="150" cy="84" r="46" fill="#fffaf0"/><path d="M122 84 q14 -16 28 0 t28 0" fill="none" stroke="#efe3cb" stroke-width="5" stroke-linecap="round"/><g fill="#f28c28"><circle cx="128" cy="68" r="6"/><circle cx="142" cy="60" r="6"/><circle cx="170" cy="68" r="6"/><circle cx="178" cy="90" r="6"/><circle cx="132" cy="102" r="6"/><circle cx="158" cy="106" r="6"/><circle cx="150" cy="76" r="5"/></g><g fill="#b9854a"><ellipse cx="120" cy="88" rx="7" ry="4" transform="rotate(-25 120 88)"/><ellipse cx="162" cy="86" rx="7" ry="4" transform="rotate(20 162 86)"/><ellipse cx="146" cy="96" rx="7" ry="4"/><ellipse cx="168" cy="106" rx="6" ry="3.5" transform="rotate(30 168 106)"/></g></svg>',
+ /* үдийн хоол */ '<svg viewBox="0 0 300 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="160" fill="#edf3ee"/><circle cx="150" cy="84" r="66" fill="#fff"/><circle cx="150" cy="84" r="58" fill="#f6f4ee"/><ellipse cx="120" cy="86" rx="24" ry="30" fill="#fff" stroke="#e3ded2" stroke-width="2"/><g fill="#d9d3c4"><circle cx="110" cy="76" r="2"/><circle cx="122" cy="72" r="2"/><circle cx="130" cy="84" r="2"/><circle cx="112" cy="92" r="2"/><circle cx="124" cy="98" r="2"/><circle cx="116" cy="106" r="2"/></g><g fill="#e8b98c" stroke="#cf9a68" stroke-width="2"><rect x="150" y="58" width="42" height="17" rx="8" transform="rotate(-10 171 66)"/><rect x="152" y="78" width="42" height="17" rx="8" transform="rotate(-4 173 86)"/><rect x="150" y="98" width="42" height="17" rx="8" transform="rotate(6 171 106)"/></g><g fill="#5fae8f"><circle cx="124" cy="50" r="9"/><circle cx="137" cy="46" r="8"/><circle cx="148" cy="52" r="7"/></g><g fill="#f28c28"><circle cx="128" cy="120" r="7"/><circle cx="143" cy="123" r="6"/></g></svg>',
+ /* зууш */ '<svg viewBox="0 0 300 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="160" fill="#e3eef6"/><circle cx="150" cy="84" r="66" fill="#fff"/><circle cx="150" cy="84" r="48" fill="#fff" stroke="#dfe7ec" stroke-width="4"/><circle cx="150" cy="84" r="38" fill="#fdfcf7"/><path d="M126 80 q12 -10 24 0 t24 0" fill="none" stroke="#f0ede2" stroke-width="5" stroke-linecap="round"/><g fill="#ead9a3"><ellipse cx="136" cy="70" rx="6" ry="3.5" transform="rotate(-20 136 70)"/><ellipse cx="160" cy="68" rx="6" ry="3.5" transform="rotate(25 160 68)"/><ellipse cx="146" cy="92" rx="6" ry="3.5"/><ellipse cx="168" cy="90" rx="6" ry="3.5" transform="rotate(-30 168 90)"/><ellipse cx="128" cy="92" rx="6" ry="3.5" transform="rotate(15 128 92)"/></g><g fill="#f28c28"><circle cx="152" cy="78" r="5"/><circle cx="140" cy="100" r="4.5"/></g><line x1="212" y1="118" x2="236" y2="62" stroke="#c9d3da" stroke-width="5" stroke-linecap="round"/><ellipse cx="238" cy="56" rx="8" ry="12" fill="#dbe3e8"/></svg>',
+ /* оройн хоол */ '<svg viewBox="0 0 300 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="160" fill="#fdeed9"/><circle cx="150" cy="84" r="66" fill="#fff"/><circle cx="150" cy="84" r="58" fill="#f3f0e8"/><circle cx="150" cy="84" r="46" fill="#f4c46d"/><path d="M118 84 q16 -12 32 0 t32 0" fill="none" stroke="#f8d78e" stroke-width="5" stroke-linecap="round"/><g fill="#f28c28"><rect x="124" y="64" width="11" height="11" rx="2" transform="rotate(15 129 69)"/><rect x="164" y="70" width="11" height="11" rx="2" transform="rotate(-10 169 75)"/><rect x="140" y="98" width="11" height="11" rx="2" transform="rotate(25 145 103)"/><rect x="172" y="96" width="10" height="10" rx="2"/></g><g fill="#f6dcb9" stroke="#e1b98a" stroke-width="2"><circle cx="150" cy="76" r="8"/><circle cx="130" cy="92" r="7"/><circle cx="162" cy="100" r="7"/></g><g fill="#5fae8f"><ellipse cx="140" cy="62" rx="6" ry="3" transform="rotate(-30 140 62)"/><ellipse cx="176" cy="84" rx="6" ry="3" transform="rotate(20 176 84)"/><ellipse cx="124" cy="104" rx="6" ry="3" transform="rotate(35 124 104)"/><ellipse cx="156" cy="112" rx="5" ry="2.6"/></g></svg>'
+];
+var MACRO_HTML = '<div class="m1"><span>Нүүрс ус</span><i></i></div><div class="m2"><span>Уураг</span><i></i></div><div class="m3"><span>Өөх</span><i></i></div>';
+var WD = ['Да','Мя','Лх','Пү','Ба','Бя','Ня'];
+
+function ringMarkup(frac){
+  var c = 2 * Math.PI * 40, f = Math.max(0, Math.min(1, frac));
+  return '<circle cx="50" cy="50" r="40" fill="none" stroke="#efe9dc" stroke-width="9"/><circle cx="50" cy="50" r="40" fill="none" stroke="#f28c28" stroke-width="9" stroke-linecap="round" stroke-dasharray="' + (c * f).toFixed(1) + ' ' + c.toFixed(1) + '"/>';
+}
+
+var showMenu = CONFIG.PROTOTYPE || CONFIG.MENU_VERIFIED || CONFIG.SHOW_MENU;
+$('recipes').hidden = !showMenu; $('rc-draft').hidden = !!CONFIG.MENU_VERIFIED; $('log').hidden = !showMenu; $('nav-log').hidden = !showMenu; $('lg-draft').hidden = !!CONFIG.MENU_VERIFIED;
+if (!showMenu) {
+  $('plan-wrap').hidden = true; $('ring-wrap').hidden = false; $('nav-menu').hidden = true; $('faq-kcal').hidden = true;
+} else {
+  $('menu-draft').hidden = !!CONFIG.MENU_VERIFIED;
+  $('sc-macros').innerHTML = MACRO_HTML;
+  $('sh-macros').innerHTML = MACRO_HTML;
+  var now = new Date(), jsDay = now.getDay(), toMon = jsDay === 0 ? -6 : 1 - jsDay;
+  var cur = jsDay === 0 ? 6 : jsDay - 1;
+  var daysBox = $('days'), cards = $('mealcards');
+
+  /* Жинхэнэ хоолны зураг: img/d{өдөр}-m{хоол}.jpg (өдөр тусгай) эсвэл img/meal-{хоол}.jpg (5 хоол). Байхгүй бол зурсан дүрс харагдана. */
+  var PHOTO = {};
+  function withPhoto(di, mi, cb){
+    var key = CONFIG.DAY_PHOTOS ? di + '-' + mi : 's' + mi;
+    if (PHOTO[key] === false) return;
+    if (PHOTO[key]) { cb(PHOTO[key]); return; }
+    var tries = ['img/meal-' + (mi + 1) + '.webp'];
+    if (CONFIG.DAY_PHOTOS) tries.unshift('img/d' + (di + 1) + '-m' + (mi + 1) + '.jpg');
+    (function next(k){
+      if (k >= tries.length) { PHOTO[key] = false; return; }
+      var im = new Image();
+      im.onload = function(){ PHOTO[key] = im.src; cb(im.src); };
+      im.onerror = function(){ next(k + 1); };
+      im.src = tries[k];
+    })(0);
+  }
+
+  function renderPlan(){
+    Array.prototype.forEach.call(daysBox.children, function(b, i){ b.setAttribute('aria-pressed', i === cur ? 'true' : 'false'); });
+    var sum = 0;
+    DAYS[cur][1].forEach(function(m){ sum += m[2]; });
+    $('sc-target').textContent = DAYS[cur][0] + ' · зорилт ~' + fmt(CONFIG.TARGET_KCAL) + ' ккал';
+    $('ring-num').textContent = fmt(sum);
+    $('ring-svg').innerHTML = ringMarkup(sum / CONFIG.TARGET_KCAL);
+    cards.textContent = '';
+    DAYS[cur][1].forEach(function(m, i){
+      var b = el('button', 'mcard'); b.type = 'button';
+      var img = el('div', 'mimg'); img.innerHTML = FOOD[i];
+      img.appendChild(el('span', 'chip', m[0]));
+      var tx = el('div', 'mtext');
+      tx.appendChild(el('b', '', m[1]));
+      tx.appendChild(el('span', 'kc', '~' + m[2] + ' ккал'));
+      b.appendChild(tx); b.insertBefore(img, tx);
+      b.addEventListener('click', function(){ openSheet(i); track('ViewContent', { content_name: 'meal', content_category: 'menu' }, true, true); });
+      cards.appendChild(b);
+      withPhoto(cur, i, function(src){
+        var im = new Image(); im.alt = m[1]; im.src = src;
+        var old = img.querySelector('svg'); if (old) img.replaceChild(im, old);
+      });
+    });
+  }
+  DAYS.forEach(function(d, i){
+    var dt = new Date(now.getFullYear(), now.getMonth(), now.getDate() + toMon + i);
+    var b = el('button', ''); b.type = 'button';
+    b.setAttribute('aria-label', d[0] + ' гараг, ' + (dt.getMonth() + 1) + ' сарын ' + dt.getDate());
+    b.appendChild(document.createTextNode(WD[i]));
+    b.appendChild(el('span', '', String(dt.getDate())));
+    b.addEventListener('click', function(){ cur = i; renderPlan(); track('ViewContent', { content_name: 'menu-day', content_category: 'menu' }, true, true); });
+    daysBox.appendChild(b);
+  });
+  renderPlan();
+
+  var sheet = $('sheet'), lastFocus = null;
+  function openSheet(i){
+    var m = DAYS[cur][1][i];
+    lastFocus = document.activeElement;
+    $('sh-img').innerHTML = FOOD[i];
+    withPhoto(cur, i, function(src){ var im = new Image(); im.alt = m[1]; im.src = src; $('sh-img').textContent = ''; $('sh-img').appendChild(im); });
+    var ch = $('sh-chips'); ch.textContent = '';
+    ch.appendChild(el('span', 'chip', m[0]));
+    if (!CONFIG.MENU_VERIFIED) ch.appendChild(el('span', 'chip sun', 'Ноорог'));
+    $('sh-title').textContent = m[1];
+    $('sh-kc').textContent = '~' + m[2];
+    $('sh-ring').innerHTML = ringMarkup(m[2] / CONFIG.TARGET_KCAL);
+    sheet.hidden = false;
+    $('sh-close').focus();
+  }
+  function closeSheet(){ sheet.hidden = true; if (lastFocus && lastFocus.focus) lastFocus.focus(); }
+  $('sh-close').addEventListener('click', closeSheet);
+  sheet.addEventListener('click', function(e){ if (e.target === sheet) closeSheet(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !sheet.hidden) closeSheet(); });
+}
+
+/* ---------- Калорийн тооцоолуур (утсан дээрээ л ажиллана) ---------- */
+function block(parent, cls, text){ var d = el('div', cls, text); parent.appendChild(d); return d; }
+function kvCell(kv, label, val){ var d = el('div', '', label); d.appendChild(el('b', '', val)); kv.appendChild(d); }
+
+/* ---------- Өдрийн макро хуваарь: уураг, өөх, нүүрс ус, эслэг ----------
+   Мэргэжлийн дараалал: калори -> уураг (кг-аар) -> өөх (калорийн %) -> эслэг (1000 ккал тутамд) -> үлдсэн нь нүүрс ус.
+   Уураг ~1.6 г/кг. ЖИ 30 аас дээш бол хэвийн жингийн дээд хязгаараар бодно, мөн калорийн 35% аас хэтрүүлэхгүй.
+   Өөх калорийн 27% (зөвшөөрөгдсөн 20-35%). Эслэг 1000 ккал тутамд 14 г. 4 ккал/г (уураг, нүүрс ус), 9 ккал/г (өөх). */
+function macroPlan(kcal, w, wHi, bmi){
+  var refW = bmi >= 30 ? wHi : w;
+  var p = Math.min(1.6 * refW, 0.35 * kcal / 4);
+  var fK = 0.27 * kcal, pK = p * 4, cK = kcal - pK - fK;
+  var pPct = Math.round(pK / kcal * 100), fPct = 27;
+  return { p: p, f: fK / 9, c: cK / 4, fib: kcal / 1000 * 14, pPct: pPct, fPct: fPct, cPct: 100 - pPct - fPct, perKg: p / refW, refW: refW };
+}
+function r5(n){ return Math.round(n / 5) * 5; }
+function renderMacros(box, kcal, c){
+  box.textContent = '';
+  var m = macroPlan(kcal, c.w, c.wHi, c.bmi);
+  box.appendChild(el('h4', '', 'Өдрийн хуваарь: ' + fmt(kcal) + ' ккал'));
+  var kv = el('div', 'kv');
+  kvCell(kv, 'Уураг', '~' + r5(m.p) + ' г');
+  kvCell(kv, 'Өөх', '~' + r5(m.f) + ' г');
+  kvCell(kv, 'Нүүрс ус', '~' + r5(m.c) + ' г');
+  var wide = kv.lastChild; wide.className = 'mxwide';
+  wide.appendChild(el('span', 'mxsub', 'үүнээс эслэг: дор хаяж ' + Math.round(m.fib) + ' г'));
+  box.appendChild(kv);
+  var bar = el('div', 'mxbar');
+  bar.setAttribute('role', 'img');
+  bar.setAttribute('aria-label', 'Калорийн хуваарь: уураг ' + m.pPct + '%, өөх ' + m.fPct + '%, нүүрс ус ' + m.cPct + '%');
+  [['p', m.pPct], ['f', m.fPct], ['c', m.cPct]].forEach(function(s){ var i = el('i', s[0]); i.style.width = s[1] + '%'; bar.appendChild(i); });
+  box.appendChild(bar);
+  var leg = el('div', 'mxleg');
+  leg.appendChild(el('span', 'p', 'Уураг ' + m.pPct + '%'));
+  leg.appendChild(el('span', 'f', 'Өөх ' + m.fPct + '%'));
+  leg.appendChild(el('span', 'c', 'Нүүрс ус ' + m.cPct + '%'));
+  box.appendChild(leg);
+  box.appendChild(el('p', 'sub', 'Ойролцоо хуваарь. Уураг ~' + m.perKg.toFixed(1) + ' г/кг' + (c.bmi >= 30 ? ' (ЖИ 30 аас дээш үед хэвийн жингийн дээд хязгаараар бодсон)' : '') + ', өөх ~27%, эслэг 1,000 ккал тутамд 14 г (нүүрс усны дотор орно), нүүрс ус нь үлдсэн калори. 2-3 долоо хоног ажиглаад жингийн өөрчлөлтөөр засна. Бөөр, элэгний өвчтэй бол энэ хуваарь тохирохгүй, эмчтэйгээ зөвлөлднө үү.'));
+}
+
+function whatIf(out, c){
+  var box = el('div', 'whatif');
+  box.appendChild(el('h4', '', 'Өдөрт хэдэн ккал идвэл?'));
+  box.appendChild(el('p', 'sub', c.inRange ? 'Таны жин хэвийн хүрээнд байна, жин хасах шаардлагагүй байж болно. Сонирхолд тооцоолж үзэж болно.' : 'Гулсуулж, өдөрт идэх калориа сонгоод сард хэдэн кг өөрчлөгдөхийг хараарай.'));
+  var lab = el('label', '', 'Өдөрт идэх калори'); lab.setAttribute('for', 'wi-kcal');
+  var inp = el('input'); inp.type = 'range'; inp.id = 'wi-kcal';
+  inp.min = c.lowK; inp.max = c.highK; inp.step = 50; inp.value = c.start;
+  var ends = el('div', 'wi-ends'); ends.appendChild(el('span', '', fmt(c.lowK))); ends.appendChild(el('span', '', fmt(c.highK)));
+  var kc = el('div', 'wi-kc'), big = el('div', 'wi-big'), small = el('div', 'sub'), mac = el('div', 'mxp');
+  big.setAttribute('aria-live', 'polite');
+  function upd(){
+    var k = +inp.value, def = c.tdee - k;
+    renderMacros(mac, k, c);
+    kc.textContent = fmt(k) + ' ккал / өдөр';
+    var perMonth = def * 30 / 7700, perWeek = def * 7 / 7700;
+    if (def < 100) { big.textContent = 'Жин хэвээр'; small.textContent = 'Энэ хэмжээгээр идвэл жингээ ойролцоогоор барина.'; return; }
+    if (c.w - perMonth < c.wLo) { big.textContent = 'Хэт бага'; small.textContent = 'Энэ хурдаар нэг сарын дараа жин хэвийн хүрээнээс (ЖИ 18.5) доош буурна. Илүү өндөр калори сонгоно уу.'; return; }
+    big.textContent = '~' + perMonth.toFixed(1) + ' кг / сар';
+    small.textContent = 'Долоо хоногт ~' + perWeek.toFixed(2) + ' кг.';
+  }
+  inp.addEventListener('input', function(){ upd(); setLogTarget(+inp.value); });
+  box.appendChild(lab); box.appendChild(inp); box.appendChild(ends); box.appendChild(kc); box.appendChild(big); box.appendChild(small); box.appendChild(mac);
+  box.appendChild(el('p', 'sub', 'Ойролцоо тооцоо, амлалт биш. 1 кг ≈ 7,700 ккал гэсэн энгийн дүрмээр бодсон. Жин буурах тусам биеийн зарцуулалт багасдаг тул хасалт хугацааны явцад удааширна. Эхний долоо хоногт усны жин нэмж буурч болно.'));
+  if (!$('log').hidden) { var lk = el('a', '', 'Идсэн хоолоо тэмдэглэх →'); lk.href = '#log'; var lp = el('p', 'sub'); lp.appendChild(lk); box.appendChild(lp); }
+  if (!$('recipes').hidden) {
+    var rl = el('a', ''), rp = el('p', 'sub'); rl.href = '#recipes';
+    var updRl = function(){ rl.textContent = 'Цэс, жорыг ' + fmt(nearestLevel(+inp.value)) + ' ккал-ээр үзэх →'; };
+    updRl(); inp.addEventListener('input', updRl);
+    rl.addEventListener('click', function(){ setRcLevel(nearestLevel(+inp.value)); });
+    rp.appendChild(rl); box.appendChild(rp);
+  }
+  out.appendChild(box);
+  upd();
+}
+
+function calc(ev){
+  ev.preventDefault();
+  var out = $('c-out'); out.textContent = '';
+  $('calc-next').hidden = true;
+  var res = $('c-res'); res.classList.add('on');
+  var sex = $('c-sex').value, age = +$('c-age').value, h = +$('c-h').value, w = +$('c-w').value, tw = +$('c-tw').value;
+  var act = +$('c-act').value, rate = +$('c-rate').value;
+
+  if (!age || !h || !w) { block(out, 'warn', 'Нас, өндөр, жингээ оруулна уу.'); return; }
+  if (h < 120 || h > 230 || w < 30 || w > 300) { block(out, 'warn', 'Оруулсан өндөр эсвэл жин боломжгүй байна. Дахин шалгана уу.'); return; }
+  if (age < 18) { block(out, 'warn', '18 аас доош насны хүнд жин хасах хоолны тооцоо гаргахгүй. Хүүхэд, өсвөр насныханд эмч, диетологи зөвлөнө.'); return; }
+  if (age > 70) { block(out, 'warn', '70 аас дээш насны хүнд тооцоо гаргахгүй. Эмч, диетологтой зөвлөлднө үү.'); return; }
+  if ($('c-preg').checked) { block(out, 'warn', 'Жирэмсэн, хөхүүл үед жин хасах хоолны тооцоо гаргахгүй. Эмчтэйгээ зөвлөлднө үү.'); return; }
+  if ($('c-ed').checked) { block(out, 'warn', 'Хоолны хямралын түүхтэй үед калори тоолох нь аюултай байж болно. Тооцоо гаргахгүй. Эмч, сэтгэл зүйчтэй зөвлөлднө үү.'); return; }
+  if ($('c-med').checked) { block(out, 'warn', 'Өвчтэй, эсвэл эмчийн хоолны дэглэмтэй үед тооцоог эмчийн зөвлөгөөгөөр хийнэ. Тооцоо гаргахгүй.'); return; }
+
+  var m2 = Math.pow(h / 100, 2);
+  var bmi = Math.round(w / m2 * 10) / 10;           // дэлгэц дээрх тоотой ижил (1 орон)
+  var bmiTxt = bmi < 18.5 ? 'жин дутуу' : bmi < 25 ? 'хэвийн' : bmi < 30 ? 'илүүдэл жин' : 'таргалалт';
+  var bmr = 10 * w + 6.25 * h - 5 * age + (sex === 'm' ? 5 : -161);
+  var tdee = bmr * act;
+  var wLo = 18.5 * m2, wHi = 24.9 * m2;             // ЖИ 18.5-24.9
+  var gapTxt = bmi > 24.9 ? (w - wHi).toFixed(1) + ' кг илүү' : bmi < 18.5 ? (wLo - w).toFixed(1) + ' кг дутуу' : 'зөрүүгүй';
+
+  var kv = el('div', 'kv');
+  kvCell(kv, 'Жингийн индекс (ЖИ)', bmi.toFixed(1) + ' · ' + bmiTxt);
+  kvCell(kv, 'Жинээ хэвээр барих калори', fmt(tdee) + ' ккал');
+  kvCell(kv, 'Хэвийн жингийн хүрээ', wLo.toFixed(1) + '-' + wHi.toFixed(1) + ' кг');
+  kvCell(kv, 'Хэвийн хүрээнээс', gapTxt);
+  out.appendChild(kv);
+  block(out, 'sub', 'ЖИ нь булчин, ястай хүнд бага зэрэг төөрөгдүүлж болох ерөнхий хэмжүүр.');
+
+  if (bmi < 18.5) { block(out, 'warn', 'Жин дутуу байна. Жин хасах зорилго тавихгүй. Эмч, диетологтой зөвлөлднө үү.'); return; }
+
+  // «Өдөрт X ккал идвэл сард хэдэн кг вэ?» (аюулгүй хүрээнд л)
+  var floor = sex === 'm' ? 1500 : 1200;
+  var lowK = Math.ceil(Math.max(floor, 0.75 * tdee) / 50) * 50;   // доод хязгаар ба хамгийн ихдээ 25% дутагдал
+  var highK = Math.floor(tdee / 50) * 50;
+  if (highK - lowK < 100) { block(out, 'warn', 'Таны хөдөлгөөн, биеийн хэмжээнд аюулгүй доод хязгаараас доош буулгах боломжгүй байна. Эмч, диетологтой зөвлөлднө үү.'); return; }
+  whatIf(out, { tdee: tdee, lowK: lowK, highK: highK, w: w, wLo: wLo, wHi: wHi, bmi: bmi, inRange: bmi <= 24.9,
+    start: Math.min(highK, Math.max(lowK, Math.round((tdee - 550) / 50) * 50)) });
+
+  if (!tw || tw >= w) {
+    block(out, 'sub', 'Зорилтот жингээ (одоогийн жингээс бага) оруулбал зорилтдоо хүрэх хугацааг мөн тооцно.');
+    $('calc-next').hidden = false; return;
+  }
+  var tbmi = tw / Math.pow(h / 100, 2);
+  if (tbmi < 18.5) { block(out, 'warn', 'Зорилтот жин нь жин дутуугийн хүрээнд орж байна. Илүү өндөр зорилт сонгоно уу (ЖИ 18.5 аас дээш).'); return; }
+
+  var deficit = rate * 1100;                       // 1 кг ~ 7700 ккал
+  var maxDef = 0.25 * tdee, capped = false, note = '';
+  if (deficit > maxDef) { deficit = maxDef; capped = true; }
+  var tgt = tdee - deficit;
+  if (tgt < lowK) { tgt = lowK; deficit = tdee - tgt; }   // гулсуулагчийн доод хязгаартай ижил тоо
+  if (tgt < floor) { tgt = floor; deficit = tdee - tgt; note = 'Аюулгүй доод хязгаар (' + fmt(floor) + ' ккал)-д хүрсэн тул хурдыг бууруулав.'; }
+  var realRate = deficit * 7 / 7700;
+  if (capped && !note && (rate - realRate) > 0.05) { note = 'Хэт хурдан хасахыг хязгаарлаж, хурдыг бууруулав.'; }
+  if (realRate <= 0.05) { block(out, 'warn', 'Таны хөдөлгөөн, биеийн хэмжээнд аюулгүй доод хязгаараас доош буулгах боломжгүй байна. Эмч, диетологтой зөвлөлднө үү.'); return; }
+  var weeks = Math.ceil((w - tw) / realRate);
+
+  var wiEl = $('wi-kcal');
+  if (wiEl) { wiEl.value = Math.min(+wiEl.max, Math.max(+wiEl.min, Math.round(tgt / 50) * 50)); wiEl.dispatchEvent(new Event('input')); }
+  setLogTarget(tgt);
+  if ($('f-kcal')) setOrderKcal(tgt);
+  var main = block(out, 'big', fmt(tgt) + ' ккал / өдөр');
+  main.style.marginTop = '14px';
+  block(out, 'sub', 'Жин хасах өдрийн зорилтот калори');
+  var kv2 = el('div', 'kv');
+  kvCell(kv2, 'Хурд', '~' + realRate.toFixed(2) + ' кг / долоо хоног');
+  kvCell(kv2, 'Зорилтдоо хүрэх хугацаа', '~' + weeks + ' долоо хоног');
+  out.appendChild(kv2);
+  if (note) block(out, 'warn', note);
+  block(out, 'sub', 'Эдгээр нь ойролцоо тооцоо. Хүн бүрд өөр байна. 6 долоо хоног ажиглаад жингийн өөрчлөлтөөр засна. Долоо хоногт 1 кг аас хурдан хасахыг зорьж болохгүй.');
+  $('calc-next').hidden = false;
+}
+$('calc-form').addEventListener('submit', calc);
+$('calc-form').addEventListener('submit', function(){ track('CalcUsed', {}, false, true); });   // тооцооны утга ОРОХГҮЙ
+
+/* ---------- Өдрийн хоолны тэмдэглэл (утсан дээрээ л хадгална) ---------- */
+/* Калорийн тоо ойролцоо, ноорог: нийтлэг дундаж утгууд, шалгагдаагүй. Диетологоор баталгаажуулж байж CONFIG.MENU_VERIFIED=true болгоно.
+   Мөр: [нэр, нэгж, нэг нэгжийн грамм, 100 г-д ноогдох ккал]. Ундааны мл = г гэж үзсэн. */
+var FOODS = [
+ ['Монгол хоол', [
+  ['Бууз','1 ширхэг',50,210],['Хуушуур','1 ширхэг',110,270],['Цуйван','1 порц',350,140],['Хуурга','1 порц',350,145],['Будаатай хуурга','1 порц',350,160],
+  ['Банштай шөл','1 аяга',300,85],['Хонины махтай шөл','1 аяга',300,65],['Гурилтай шөл','1 аяга',300,70],['Гоймонтой шөл','1 аяга',350,60],
+  ['Банш (жижиг)','1 ширхэг',15,200],['Мантуун боов','1 ширхэг',70,220],['Хорхог (хонины мах)','100 г',100,280],['Боодог','100 г',100,290],
+  ['Ааруул','1 ширхэг',20,350],['Борц (хатаасан мах)','30 г',30,400],['Өрөм','1 халбага',20,450],['Цөцгийн тос (шар тос)','1 халбага',14,717],
+  ['Айраг','1 аяга',250,45],['Сүүтэй цай','1 аяга',250,35],['Тараг','1 аяга',200,60],['Боорцог','1 ширхэг',25,450],['Сүүтэй будаа','1 аяга',250,100],
+  ['Гуляш','1 порц',400,105],['Шарсан будаа','1 порц',300,160],['Бифштекс','1 ширхэг',150,230],['Шарсан төмс','1 порц',200,190],['Төмсний нухаш','1 порц',200,110],
+  ['Оросын салат (оливье)','1 порц',150,170],['Манты','1 ширхэг',70,200],['Пельмень','1 ширхэг',15,250],['Шашлик (хонины)','100 г',100,260],['Элэг, чанасан','100 г',100,175],
+  ['Өөх','10 г',10,900],['Пирожок, шарсан','1 ширхэг',80,290],['Блин (нимгэн хуушуур)','1 ширхэг',50,230],['Сырники','1 ширхэг',60,220],
+  ['Хуурсан банш','1 ширхэг',30,250],['Үхрийн махтай шөл','1 аяга',300,60],['Цагаан будаатай шөл','1 аяга',300,55],['Сүүтэй цай, чихэртэй','1 аяга',250,55]]],
+ ['Мах, загас, өндөг', [
+  ['Хонины мах, чанасан','100 г',100,260],['Үхрийн мах, чанасан','100 г',100,250],['Адууны мах, чанасан','100 г',100,175],['Ямааны мах, чанасан','100 г',100,145],
+  ['Гахайн мах, чанасан','100 г',100,240],['Тахианы цээж, чанасан','100 г',100,165],['Тахианы гуя, арьстай','100 г',100,210],['Цацагт хяруулын мах','100 г',100,135],
+  ['Хиам (сосиска)','1 ширхэг',50,300],['Колбаса','1 зүсэм',20,260],['Гахайн утсан мах (бекон)','1 зүсэм',8,540],['Хулд загас, жигнэсэн','100 г',100,206],
+  ['Туна, лаазалсан','100 г',100,116],['Загас, шарсан','100 г',100,230],['Өндөг, чанасан','1 ширхэг',50,155],['Өндөг, шарсан','1 ширхэг',46,196],
+  ['Омлет (2 өндөгтэй)','1 порц',120,154],['Өндөгний цагаан','1 ширхэг',33,52],['Өндөгний шар','1 ширхэг',17,322],['Тахианы нагет','1 ширхэг',18,296],
+  ['Хонины хавирга, чанасан','100 г',100,300],['Туулайн мах','100 г',100,195],['Тахиа, бүхлээр нь шарсан','100 г',100,240],['Салями','1 зүсэм',10,420],
+  ['Сардин, лаазалсан','100 г',100,208],['Хавч','100 г',100,97],['Сам хорхой','100 г',100,120],['Цагаан загас, жигнэсэн','100 г',100,105]]],
+ ['Будаа, гурилан бүтээгдэхүүн', [
+  ['Цагаан будаа, чанасан','1 аяга',150,130],['Бор будаа, чанасан','1 аяга',150,112],['Гречка, чанасан','1 аяга',170,92],['Спагетти, чанасан','1 порц',200,158],
+  ['Гоймон, чанасан','1 порц',200,140],['Овъёосны будаа, хуурай','40 г',40,380],['Овъёосны будаа, чанасан','1 аяга',240,70],['Хар талх','1 зүсэм',30,260],
+  ['Цагаан талх','1 зүсэм',30,265],['Лаваш','1 ширхэг',80,275],['Гурил, хуурай','100 г',100,364],['Эрдэнэшиш, лаазалсан','1 аяга',160,67],['Мюсли','50 г',50,370],
+  ['Эрдэнэшишийн үрэл (corn flakes)','30 г',30,375],['Хлебцы (шахмал талх)','1 ширхэг',10,330],['Боов (жижиг талх)','1 ширхэг',60,310],
+  ['Хөх будаа (киноа), чанасан','1 аяга',185,120],['Тортилья','1 ширхэг',45,300],['Бүтэн ширхэгт талх','1 зүсэм',30,250],['Бублик','1 ширхэг',70,257]]],
+ ['Ногоо', [
+  ['Төмс, чанасан','1 дунд',150,87],['Лууван','1 дунд',70,41],['Байцаа','100 г',100,25],['Улаан лооль','1 дунд',120,18],['Өргөст хэмх','1 ширхэг',100,15],
+  ['Сонгино','1 дунд',110,40],['Сармис','1 шүд',3,149],['Улаан манжин (борщны)','1 дунд',80,43],['Бууцай','1 аяга',30,23],['Брокколи','1 аяга',90,34],
+  ['Цэцэгт байцаа','1 аяга',100,25],['Болгар перец','1 ширхэг',120,26],['Хулуу','100 г',100,26],['Ногоон вандуй','1 аяга',100,81],['Шош, чанасан','1 аяга',170,127],
+  ['Мөөг','100 г',100,22],['Ногоон салат (лооль, өргөст хэмх, тосгүй)','1 порц',150,16],['Авокадо','1/2 ширхэг',100,160],['Баклажан','100 г',100,25],
+  ['Цуккини','100 г',100,17],['Амтат төмс','1 дунд',130,86],['Эрдэнэшиш (шинэ)','1 ширхэг',100,86],['Селөдерей','100 г',100,14],['Кимчи','100 г',100,15],
+  ['Спаржа','100 г',100,20],['Төмс, шарсан','1 дунд',170,93],['Цезарь салат','1 порц',200,150],['Салат, ургамлын тостой','1 порц',150,70]]],
+ ['Жимс', [
+  ['Алим','1 дунд',180,52],['Лийр','1 дунд',180,57],['Гадил','1 дунд',118,89],['Жүрж','1 дунд',130,47],['Мандарин','1 ширхэг',90,53],['Усан үзэм','1 аяга',150,69],
+  ['Тарвас','1 зүсэм',280,30],['Амтат гуа','1 зүсэм',200,34],['Нэрс','1 аяга',100,57],['Гүзээлзгэн','1 аяга',150,32],['Бөөрөлзгөнө','1 аяга',120,52],['Чацаргана','100 г',100,82],
+  ['Тоор','1 дунд',150,39],['Чавга','1 ширхэг',65,46],['Гүйлс','1 ширхэг',35,48],['Хан боргоцой','1 зүсэм',80,50],['Киви','1 ширхэг',70,61],['Манго','1 дунд',200,60],
+  ['Анар','1 ширхэг',200,83],['Лимон','1 ширхэг',60,29],['Хатаасан үзэм','30 г',30,299],['Хатаасан чавга','30 г',30,240],['Хатаасан гүйлс','30 г',30,241],
+  ['Хатаасан инжир','1 ширхэг',19,249],['Жимсний салат','1 аяга',150,50],
+  ['Папайя','100 г',100,43],['Хатаасан манго','30 г',30,319],['Хатаасан жимс (холимог)','30 г',30,300],['Кокос (мах)','30 г',30,354],['Хурма','1 ширхэг',170,70]]],
+ ['Сүү, сүүн бүтээгдэхүүн', [
+  ['Сүү, 3.2%','1 аяга',250,61],['Сүү, тослог багатай','1 аяга',250,42],['Кефир','1 аяга',250,51],['Тараг, грек','1 аяга',170,97],['Тараг, жимстэй','1 аяга',125,100],
+  ['Бяслаг (хатуу)','1 зүсэм',20,400],['Моцарелла','30 г',30,280],['Нэрмэл бяслаг (творог)','100 г',100,98],['Зайрмаг','1 бөмбөлөг',60,207],
+  ['Цөцгий, 20%','1 халбага',15,205],['Сметана','1 халбага',20,200],
+  ['Ряженка','1 аяга',250,67],['Цөцгийн тос (хэрчим)','1 хэрчим',10,717],['Бяслаг, зөөлөн (брынза)','30 г',30,260]]],
+ ['Самар, үр', [
+  ['Холимог самар','30 г',30,600],['Хушга','30 г',30,654],['Бадам','30 г',30,579],['Нарсны самар','30 г',30,673],['Газрын самар','30 г',30,567],
+  ['Наранцэцгийн үр','30 г',30,584],['Чиа үр','1 халбага',15,486],['Самрын тос','1 халбага',16,588],
+  ['Фундук','30 г',30,628],['Кэшью','30 г',30,553],['Фисташк','30 г',30,562],['Сусамын үр','1 халбага',9,573],['Маалингын үр','1 халбага',10,534]]],
+ ['Зууш, чихэр', [
+  ['Шоколад, сүүн','1 хавтан',25,535],['Хар шоколад','1 хавтан',25,546],['Чихэр','1 ширхэг',8,390],['Мармелад','1 ширхэг',10,330],['Жигнэмэг','1 ширхэг',12,480],
+  ['Вафль','1 ширхэг',25,450],['Бялуу','1 зүсэм',100,350],['Пончик','1 ширхэг',60,420],['Круассан','1 ширхэг',60,406],['Чипс','30 г',30,536],
+  ['Попкорн','1 аяга',8,387],['Зөгийн бал','1 халбага',21,304],['Элсэн чихэр','1 халбага',12,387],['Протейн бар','1 ширхэг',60,350],
+  ['Жижиг боов (булочка)','1 ширхэг',70,300],['Чизкейк','1 зүсэм',100,320],['Эклер','1 ширхэг',80,290],['Гранола бар','1 ширхэг',40,470],['Брауни','1 ширхэг',60,405],['Зефир','1 ширхэг',30,326]]],
+ ['Ундаа', [
+  ['Цай, чихэргүй','1 аяга',250,1],['Кофе, хар (чихэргүй)','1 аяга',200,1],['Кофе 3-in-1','1 уут',18,440],['Какао, сүүтэй','1 аяга',250,77],['Кола','330 мл',330,42],
+  ['Хөнгөн ундаа (спрайт, фанта)','330 мл',330,40],['Жүүс, жүрж','1 аяга',250,45],['Жүүс, алим','1 аяга',250,46],['Пиво','500 мл',500,43],['Дарс, улаан','150 мл',150,85],
+  ['Архи','50 мл',50,231],['Энергийн ундаа','250 мл',250,45],['Смүүти (жимс, тараг)','300 мл',300,55],['Компот','1 аяга',250,45],['Улаан лоолийн шүүс','1 аяга',250,17],
+  ['Латте','1 аяга',300,45],['Капучино','1 аяга',200,27],['Цай, чихэртэй (1 халбага)','1 аяга',250,20],['Сүүний коктейль','1 аяга',250,110],['Хөнгөн пиво','500 мл',500,30],
+  ['Дарс, цагаан','150 мл',150,82],['Виски','50 мл',50,250],['Квас','1 аяга',250,27]]],
+ ['Түргэн хоол, бэлэн хоол', [
+  ['Пицца','1 зүсэм',107,266],['Чизбургер','1 ширхэг',120,250],['Хот дог','1 ширхэг',100,290],['Шаурма','1 ширхэг',300,180],['Шарсан тахиа (гуя)','1 ширхэг',120,275],
+  ['Френч фрай','1 порц',117,312],['Суши (ролл)','1 ширхэг',30,105],['Рамен','1 аяга',500,125],['Дошираг (шуурхай гоймон)','1 уут',85,450],
+  ['Макарон мах (флотский)','1 порц',300,150],['Борщ','1 аяга',300,50],['Тахианы шөл','1 аяга',250,40],['Сэндвич','1 ширхэг',150,250],
+  ['Шарсан гоймон (чау мейн)','1 порц',300,140],['Дим сам (жигнэсэн)','1 ширхэг',25,170],
+  ['Давхар бургер','1 ширхэг',250,280],['Тахианы бургер','1 ширхэг',180,280],['Макарон, бяслагтай','1 порц',250,160],['Лазанья','1 порц',250,135],
+  ['Спагетти болоньезе','1 порц',300,120],['Тахианы цээж, панировкатай','100 г',100,250],['Тахианы ролл','1 ширхэг',200,230],['Шуурхай шөл (уут)','1 аяга',250,35]]],
+ ['Тос, соус', [
+  ['Ургамлын тос','1 халбага',14,884],['Майонез','1 халбага',14,680],['Кетчуп','1 халбага',17,100],['Шар буурцгийн соус','1 халбага',16,53],['Горчиц','1 халбага',15,60],['Оливын тос','1 халбага',14,884]]]
+];
+var SLOTS = ['Өглөөний хоол', 'Үдийн хоол', 'Оройн хоол', 'Зууш'];
+var LOG_KEY = 'dw_log_v1', LOG_MAX = 60, FLAT = [], CATS = ['Бүгд'];
+var logState = { day: '', target: 0, items: [] };
+var pickState = { food: null, custom: false, cat: FOODS[0][0] };
+var WDF = ['Ням', 'Даваа', 'Мягмар', 'Лхагва', 'Пүрэв', 'Баасан', 'Бямба'];
+FOODS.forEach(function(g){
+  CATS.push(g[0]);
+  g[1].forEach(function(f){ FLAT.push({ name: f[0], cat: g[0], unit: f[1], g: f[2], k: f[3], per: Math.round(f[2] * f[3] / 100) }); });
+});
+
+function todayKey(){ var d = new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+function clampTarget(v){ return v > 0 ? Math.min(4000, Math.max(1200, Math.round(v))) : 0; }
+function validItem(it){ return it && typeof it.name === 'string' && SLOTS.indexOf(it.slot) >= 0 && isFinite(it.kcal) && it.kcal > 0 && it.kcal <= 60000; }
+function logLoad(){
+  try {
+    var o = JSON.parse(window.localStorage.getItem(LOG_KEY) || 'null');
+    if (o && typeof o === 'object') {
+      logState.target = clampTarget(+o.target);
+      if (o.day === todayKey() && Array.isArray(o.items)) {
+        logState.items = o.items.filter(validItem).slice(0, LOG_MAX).map(function(it){
+          return { slot: it.slot, name: it.name.slice(0, 40), kcal: Math.round(it.kcal), note: typeof it.note === 'string' ? it.note.slice(0, 40) : '' };
+        });
+      }
+    }
+  } catch (e) { /* хадгалалт ашиглах боломжгүй: санах ойд л ажиллана */ }
+  logState.day = todayKey();
+}
+function logSave(){ try { window.localStorage.setItem(LOG_KEY, JSON.stringify(logState)); } catch (e) { /* дараа нь хадгалагдахгүй */ } }
+
+function logRender(){
+  if (logState.day !== todayKey()) { logState.day = todayKey(); logState.items = []; logSave(); }
+  var d = new Date();
+  $('lg-date').textContent = (d.getMonth() + 1) + '-р сарын ' + d.getDate() + ', ' + WDF[d.getDay()];
+  var total = 0; logState.items.forEach(function(it){ total += it.kcal; });
+  $('lg-total').textContent = fmt(total) + ' ккал';
+  var bar = $('lg-bar'), left = $('lg-left'), t = logState.target;
+  if (t > 0) {
+    bar.hidden = false; bar.max = t; bar.value = Math.min(total, t);
+    bar.classList.toggle('over', total > t);
+    left.textContent = total <= t ? 'Үлдсэн ' + fmt(t - total) + ' ккал' : 'Зорилтоос ' + fmt(total - t) + ' ккал илүү';
+  } else {
+    bar.hidden = true;
+    left.textContent = 'Өдрийн зорилтоо оруулбал үлдэгдлийг харуулна. Зорилтоо дээрх тооцоолуураас авч болно.';
+  }
+  var list = $('lg-list'); list.textContent = '';
+  if (!logState.items.length) list.appendChild(el('p', 'lg-empty', 'Өнөөдөр хоол тэмдэглээгүй байна.'));
+  SLOTS.forEach(function(slot){
+    var rows = [], sum = 0;
+    logState.items.forEach(function(it, i){ if (it.slot === slot) { rows.push([it, i]); sum += it.kcal; } });
+    if (!rows.length) return;
+    var box = el('div', 'lg-slot'), h = el('h4');
+    h.appendChild(el('span', '', slot)); h.appendChild(el('span', '', fmt(sum) + ' ккал'));
+    box.appendChild(h);
+    rows.forEach(function(p){
+      var it = p[0], i = p[1], row = el('div', 'lg-row'), nm = el('div', 'nm', it.name);
+      if (it.note) nm.appendChild(el('small', '', it.note));
+      row.appendChild(nm); row.appendChild(el('div', 'kc', fmt(it.kcal) + ' ккал'));
+      var b = el('button', '', '✕'); b.type = 'button'; b.setAttribute('aria-label', it.name + ' устгах');
+      b.addEventListener('click', function(){ logState.items.splice(i, 1); logSave(); logRender(); });
+      row.appendChild(b); box.appendChild(row);
+    });
+    list.appendChild(box);
+  });
+  $('lg-clear').hidden = !logState.items.length;
+}
+
+function setLogTarget(k){
+  logState.target = clampTarget(k);
+  $('lg-target').value = logState.target || '';
+  logSave(); logRender();
+}
+
+/* --- Хоол хайх, сонгох --- */
+function foodMatches(){
+  var q = $('lg-search').value.trim().toLowerCase(), out = [];
+  FLAT.forEach(function(f){
+    if (q) { if (f.name.toLowerCase().indexOf(q) < 0) return; }
+    else if (pickState.cat !== 'Бүгд' && f.cat !== pickState.cat) return;
+    out.push(f);
+  });
+  if (q) out.sort(function(a, b){ return (a.name.toLowerCase().indexOf(q) === 0 ? 0 : 1) - (b.name.toLowerCase().indexOf(q) === 0 ? 0 : 1); });
+  return out;
+}
+function renderResults(){
+  var box = $('lg-results'); box.textContent = '';
+  var list = foodMatches();
+  if (!list.length) { box.appendChild(el('p', 'lg-empty', 'Олдсонгүй. Доорх «Өөрөө оруулах»-ыг ашиглана уу.')); return; }
+  list.forEach(function(f){
+    var b = el('button'); b.type = 'button';
+    b.appendChild(el('span', '', f.name)); b.appendChild(el('small', '', f.unit + ' · ' + fmt(f.per) + ' ккал'));
+    b.addEventListener('click', function(){ pickFood(f); });
+    box.appendChild(b);
+  });
+}
+function renderCats(){
+  var box = $('lg-cats'), q = $('lg-search').value.trim(); box.textContent = '';
+  CATS.forEach(function(c){
+    var b = el('button', !q && c === pickState.cat ? 'on' : '', c); b.type = 'button';
+    b.addEventListener('click', function(){ pickState.cat = c; $('lg-search').value = ''; renderCats(); renderResults(); });
+    box.appendChild(b);
+  });
+}
+function showFind(on){ $('lg-find').hidden = !on; $('lg-chosen').hidden = on; }
+function pickFood(f){
+  pickState.food = f; pickState.custom = false;
+  $('lg-pickname').textContent = f.name;
+  $('lg-custom').hidden = true; $('lg-unitbox').hidden = false;
+  var u = $('lg-unit'); u.textContent = '';
+  var o1 = el('option', '', f.unit); o1.value = 'unit'; var o2 = el('option', '', 'грамм'); o2.value = 'g';
+  u.appendChild(o1); u.appendChild(o2); u.value = 'unit';
+  $('lg-qty').value = '1'; $('lg-err').textContent = '';
+  showFind(false); logHint();
+}
+function pickOwn(){
+  pickState.food = null; pickState.custom = true;
+  $('lg-pickname').textContent = 'Өөр хоол';
+  $('lg-custom').hidden = false; $('lg-unitbox').hidden = true;
+  $('lg-qty').value = '1'; $('lg-err').textContent = '';
+  showFind(false); logHint();
+}
+function unpick(){ pickState.food = null; pickState.custom = false; showFind(true); $('lg-err').textContent = ''; }
+function logKcal(){
+  var f = pickState.food, q = +$('lg-qty').value;
+  if (!f || !(q > 0)) return 0;
+  return $('lg-unit').value === 'g' ? f.k * q / 100 : f.per * q;
+}
+function logHint(){
+  var h = $('lg-hint');
+  if (pickState.custom) { h.textContent = 'Калориа өөрөө оруулна. Савны шошго дээрх тоо хамгийн найдвартай.'; return; }
+  h.textContent = fmt(logKcal()) + ' ккал · ойролцоо тоо';
+}
+
+$('lg-search').addEventListener('input', function(){ renderCats(); renderResults(); });
+$('lg-unpick').addEventListener('click', unpick);
+$('lg-own').addEventListener('click', pickOwn);
+$('lg-unit').addEventListener('change', function(){ $('lg-qty').value = this.value === 'g' ? '100' : '1'; logHint(); });
+$('lg-qty').addEventListener('input', logHint);
+
+var hr = new Date().getHours();
+$('lg-slot').selectedIndex = hr < 11 ? 0 : hr < 15 ? 1 : hr < 21 ? 2 : 3;
+
+$('lg-form').addEventListener('submit', function(ev){
+  ev.preventDefault();
+  var err = $('lg-err'); err.textContent = '';
+  if (!pickState.food && !pickState.custom) {   // Enter дарвал хайлтын эхний хоолыг сонгоно
+    var first = foodMatches()[0];
+    if (first && $('lg-search').value.trim()) pickFood(first); else err.textContent = 'Эхлээд хоолоо сонгоно уу.';
+    return;
+  }
+  var slot = $('lg-slot').value, qty = +$('lg-qty').value, it;
+  if (logState.items.length >= LOG_MAX) { err.textContent = 'Нэг өдөрт ' + LOG_MAX + ' хүртэл мөр нэмнэ. Хэрэггүйг нь устгана уу.'; return; }
+  if (pickState.custom) {
+    var nm = $('lg-cname').value.trim().slice(0, 40), kc = +$('lg-ckcal').value;
+    if (!(qty >= 0.5 && qty <= 20)) { err.textContent = 'Хэмжээг 0.5 аас 20 хооронд оруулна уу.'; return; }
+    if (!nm) { err.textContent = 'Хоолны нэрээ бичнэ үү.'; return; }
+    if (!(kc >= 1 && kc <= 3000)) { err.textContent = 'Калорийг 1 ээс 3000 хооронд оруулна уу.'; return; }
+    it = { slot: slot, name: nm, kcal: Math.round(kc * qty), note: qty !== 1 ? qty + ' × ' + kc + ' ккал' : '' };
+    $('lg-cname').value = ''; $('lg-ckcal').value = '';
+  } else {
+    var f = pickState.food, grams = $('lg-unit').value === 'g';
+    if (grams ? !(qty >= 5 && qty <= 3000) : !(qty >= 0.5 && qty <= 20)) { err.textContent = grams ? 'Граммыг 5 аас 3000 хооронд оруулна уу.' : 'Хэмжээг 0.5 аас 20 хооронд оруулна уу.'; return; }
+    it = { slot: slot, name: f.name, kcal: Math.max(1, Math.round(logKcal())), note: grams ? qty + ' г' : (qty !== 1 ? qty + ' × ' + f.unit : f.unit) };
+  }
+  logState.items.push(it);
+  $('lg-search').value = ''; unpick(); renderCats(); renderResults();
+  logSave(); logRender();
+});
+
+$('lg-target').addEventListener('change', function(){
+  var raw = +this.value, v = clampTarget(raw), e = $('lg-terr');
+  e.textContent = raw > 0 && v !== Math.round(raw) ? 'Зорилтыг 1,200-4,000 ккал хооронд тавина.' : '';
+  setLogTarget(v);
+});
+
+var clearTimer = null;
+$('lg-clear').addEventListener('click', function(){
+  var b = this;
+  if (!b.dataset.sure) {
+    b.dataset.sure = '1'; b.textContent = 'Баталгаажуулах: цэвэрлэх';
+    clearTimer = setTimeout(function(){ delete b.dataset.sure; b.textContent = 'Өнөөдрийг цэвэрлэх'; }, 4000);
+    return;
+  }
+  clearTimeout(clearTimer); delete b.dataset.sure; b.textContent = 'Өнөөдрийг цэвэрлэх';
+  logState.items = []; logSave(); logRender();
+});
+
+logLoad();
+$('lg-target').value = logState.target || '';
+renderCats(); renderResults();
+logRender();
+
+/* ---------- Challenge: өдрийн 3 цагираг (утсан дээрээ л хадгална) ---------- */
+var RINGS = [
+  { k: 'meal',  name: 'Хоол',      unit: 'хоол',   goal: 5,  step: 1,  color: '#f28c28', r: 80, cls: 'd-meal' },
+  { k: 'water', name: 'Ус',        unit: 'аяга',   goal: 8,  step: 1,  color: '#3a8fd0', r: 62, cls: 'd-water' },
+  { k: 'move',  name: 'Хөдөлгөөн', unit: 'минут',  goal: 30, step: 10, color: '#1f6f5c', r: 44, cls: 'd-move' }
+];
+var RG_KEY = 'dw_rings_v1', RG_JOIN_RE = /^https:\/\/(m\.me|www\.facebook\.com|facebook\.com|t\.me)\//;
+var rgState = { day: '', v: { meal: 0, water: 0, move: 0 }, hist: [] };
+var rgFile = null;
+
+function dateKey(d){ return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+function rgLoad(){
+  try {
+    var o = JSON.parse(window.localStorage.getItem(RG_KEY) || 'null');
+    if (o && typeof o === 'object') {
+      if (Array.isArray(o.hist)) rgState.hist = o.hist.filter(function(s){ return typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s); }).slice(-60);
+      if (o.day === dateKey(new Date()) && o.v && typeof o.v === 'object') {
+        RINGS.forEach(function(r){ rgState.v[r.k] = Math.min(r.goal, Math.max(0, Math.round(+o.v[r.k] || 0))); });
+      }
+    }
+  } catch (e) { /* хадгалалт ашиглах боломжгүй: санах ойд л ажиллана */ }
+  rgState.day = dateKey(new Date());
+}
+function rgSave(){ try { window.localStorage.setItem(RG_KEY, JSON.stringify(rgState)); } catch (e) { /* дараа нь хадгалагдахгүй */ } }
+function rgClosed(){ return RINGS.every(function(r){ return rgState.v[r.k] >= r.goal; }); }
+
+function rgSvg(){
+  var s = '';
+  RINGS.forEach(function(r){
+    var c = 2 * Math.PI * r.r, f = Math.min(1, rgState.v[r.k] / r.goal);
+    s += '<circle cx="100" cy="100" r="' + r.r + '" fill="none" stroke="#efe9dc" stroke-width="14"/>';
+    if (f > 0) s += '<circle cx="100" cy="100" r="' + r.r + '" fill="none" stroke="' + r.color + '" stroke-width="14" stroke-linecap="round" stroke-dasharray="' + (c * f).toFixed(1) + ' ' + c.toFixed(1) + '" transform="rotate(-90 100 100)"/>';
+  });
+  $('rg-svg').innerHTML = s;
+}
+
+function rgRender(){
+  var today = dateKey(new Date());
+  if (rgState.day !== today) { rgState.day = today; rgState.v = { meal: 0, water: 0, move: 0 }; rgSave(); }
+  rgSvg();
+  RINGS.forEach(function(r){
+    $('rg-v-' + r.k).textContent = rgState.v[r.k] + ' / ' + r.goal;
+    $('rg-minus-' + r.k).disabled = rgState.v[r.k] <= 0;
+    $('rg-plus-' + r.k).disabled = rgState.v[r.k] >= r.goal;
+  });
+  $('rg-done').hidden = !rgClosed();
+  var wk = $('rg-week'), n = 0; wk.textContent = '';
+  var now = new Date();
+  for (var i = 6; i >= 0; i--) {
+    var d = new Date(now.getFullYear(), now.getMonth(), now.getDate() - i), on = rgState.hist.indexOf(dateKey(d)) >= 0;
+    if (on) n++;
+    var cell = el('div', (on ? 'on ' : '') + (i === 0 ? 'today' : ''), WD[(d.getDay() + 6) % 7]);
+    cell.appendChild(el('b', '', on ? '✓' : '·'));
+    cell.setAttribute('aria-label', dateKey(d) + (on ? ', дүүрсэн' : ', дүүрээгүй'));
+    wk.appendChild(cell);
+  }
+  $('rg-count').textContent = n + ' / 7';
+}
+
+function rgChange(r, dir){
+  var v = Math.min(r.goal, Math.max(0, rgState.v[r.k] + dir * r.step));
+  if (v === rgState.v[r.k]) return;
+  rgState.v[r.k] = v;
+  var t = dateKey(new Date()), at = rgState.hist.indexOf(t);
+  if (rgClosed()) { if (at < 0) rgState.hist.push(t); }
+  else if (at >= 0) rgState.hist.splice(at, 1);
+  rgFile = null; $('rg-img').hidden = true; $('rg-send').hidden = true; $('rg-dl').hidden = true; $('rg-msg').textContent = '';
+  rgSave(); rgRender();
+}
+
+function rgCard(){
+  var W = 1080, H = 1350, c = document.createElement('canvas'); c.width = W; c.height = H;
+  var x = c.getContext('2d'), F = 'system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif', d = new Date();
+  x.fillStyle = '#fbfaf7'; x.fillRect(0, 0, W, H);
+  x.textAlign = 'center'; x.fillStyle = '#15352d'; x.font = '700 68px ' + F; x.fillText('Daywell challenge', W / 2, 130);
+  x.fillStyle = '#5b6b66'; x.font = '500 42px ' + F; x.fillText((d.getMonth() + 1) + '-р сарын ' + d.getDate() + ', ' + WDF[d.getDay()], W / 2, 200);
+  var k = 4.5, cx = W / 2, cy = 640;
+  x.lineWidth = 14 * k;
+  RINGS.forEach(function(r){
+    var f = Math.min(1, rgState.v[r.k] / r.goal);
+    x.lineCap = 'round'; x.strokeStyle = '#efe9dc'; x.beginPath(); x.arc(cx, cy, r.r * k, 0, Math.PI * 2); x.stroke();
+    if (f > 0) { x.strokeStyle = r.color; x.beginPath(); x.arc(cx, cy, r.r * k, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * f); x.stroke(); }
+  });
+  x.textAlign = 'left'; x.font = '600 46px ' + F;
+  RINGS.forEach(function(r, i){
+    var y = 1080 + i * 72;
+    x.fillStyle = r.color; x.beginPath(); x.arc(250, y - 16, 16, 0, Math.PI * 2); x.fill();
+    x.fillStyle = '#1c1c1c'; x.fillText(r.name + ' · ' + rgState.v[r.k] + ' / ' + r.goal + ' ' + r.unit, 290, y);
+  });
+  var n = 0; for (var i = 0; i < 7; i++) { if (rgState.hist.indexOf(dateKey(new Date(d.getFullYear(), d.getMonth(), d.getDate() - i))) >= 0) n++; }
+  x.textAlign = 'center'; x.fillStyle = '#15352d'; x.font = '600 42px ' + F; x.fillText('Сүүлийн 7 хоногт ' + n + ' өдөр цагираг дүүрсэн', W / 2, 1294);
+  return c;
+}
+
+function rgMake(){
+  var cv = rgCard(), url = cv.toDataURL('image/png');
+  var im = $('rg-img'); im.src = url; im.hidden = false;
+  var dl = $('rg-dl'); dl.href = url; dl.hidden = false;
+  $('rg-msg').textContent = 'Зураг бэлэн боллоо. «Бүлэгт илгээх» эсвэл «Зураг хадгалах» товчийг дараарай, эсвэл зураг дээр удаан дараад хадгална уу.';
+  $('rg-send').hidden = true; rgFile = null;
+  if (cv.toBlob) cv.toBlob(function(b){
+    if (!b) return;
+    try {
+      var f = new File([b], 'daywell-challenge.png', { type: 'image/png' });
+      if (navigator.canShare && navigator.canShare({ files: [f] })) { rgFile = f; $('rg-send').hidden = false; }
+    } catch (e) { /* хуваалцах боломжгүй: хадгалах товч л үлдэнэ */ }
+  }, 'image/png');
+}
+
+(function(){
+  var rows = $('rg-rows');
+  RINGS.forEach(function(r){
+    var row = el('div', 'rg-row'), nm = el('span', '', r.name), vl = el('span', 'vl', '');
+    vl.id = 'rg-v-' + r.k;
+    var mi = el('button', 'rg-b', '−'), pl = el('button', 'rg-b', '+');
+    mi.type = 'button'; pl.type = 'button'; mi.id = 'rg-minus-' + r.k; pl.id = 'rg-plus-' + r.k;
+    mi.setAttribute('aria-label', r.name + ' хасах'); pl.setAttribute('aria-label', r.name + ' нэмэх');
+    mi.addEventListener('click', function(){ rgChange(r, -1); });
+    pl.addEventListener('click', function(){ rgChange(r, 1); });
+    row.appendChild(el('span', 'd ' + r.cls)); row.appendChild(nm); row.appendChild(vl); row.appendChild(mi); row.appendChild(pl);
+    rows.appendChild(row);
+  });
+})();
+$('rg-make').addEventListener('click', rgMake);
+$('rg-send').addEventListener('click', function(){
+  if (!rgFile) return;
+  navigator.share({ files: [rgFile], title: 'Daywell challenge' }).catch(function(){ /* цуцалсан */ });
+});
+
+var joinUrl = String(CONFIG.MESSENGER || '');
+if (RG_JOIN_RE.test(joinUrl)) { $('rg-join').href = joinUrl; $('rg-join').hidden = false; }
+else if (CONFIG.PROTOTYPE) { $('rg-join-note').hidden = false; }
+
+rgLoad();
+rgRender();
+
+/* ---------- Үнэгүй жор ба худалдан авах жагсаалт ---------- */
+var RC_GROUPS = ['Мах, өндөг', 'Үр тариа, талх', 'Ногоо', 'Жимс', 'Сүү, самар, тос'];
+var RC_KEY = 'dw_shop_v1', RC_LEVEL_KEY = 'dw_level_v1';
+var RC_LVL_NOTE = {
+  1200: 'Бага биетэй, хөдөлгөөн багатай эмэгтэйд жишээ. Хамгийн бага хэмжээ тул диетологоор заавал батлуулна.',
+  1500: 'Дунд биетэй эмэгтэйд, жин хасахад жишээ.',
+  1800: 'Өндөр биетэй эмэгтэй эсвэл бага биетэй эрэгтэйд жишээ.',
+  2100: 'Өндөр биетэй эсвэл идэвхтэй эрэгтэйд, жин барихад жишээ.'
+};
+var rcCur = (new Date().getDay() + 6) % 7, rcChecked = {}, rcLevel = BASE_LEVEL;
+
+function rcAmt(id, g){
+  var i = ING[id];
+  if (i[3]) return (Math.round(g / i[4] * 2) / 2) + ' ' + i[3];
+  return Math.round(g) + ' г';
+}
+function rcBuy(id, g){
+  var i = ING[id];
+  if (i[3]) return Math.ceil(g / i[4] - 0.001) + ' ' + i[3];
+  if (g >= 1000) return (Math.ceil(g / 100) / 10) + ' кг';
+  return (Math.ceil(g / 10) * 10) + ' г';
+}
+function rcShopTotals(){
+  var t = {};
+  for (var d = 0; d < 7; d++) for (var s = 0; s < 5; s++) mealAt(d, s, rcLevel).ing.forEach(function(p){ t[p[0]] = (t[p[0]] || 0) + p[1]; });
+  return t;
+}
+function rcLoad(){
+  try {
+    var o = JSON.parse(window.localStorage.getItem(RC_KEY) || 'null');
+    if (o && typeof o === 'object') Object.keys(o).forEach(function(k){ if (ING[k] && o[k]) rcChecked[k] = 1; });
+    var L = +window.localStorage.getItem(RC_LEVEL_KEY);
+    if (LEVELS.indexOf(L) >= 0) rcLevel = L;
+  } catch (e) { /* хадгалалт ашиглах боломжгүй */ }
+}
+function rcSaveChecked(){ try { window.localStorage.setItem(RC_KEY, JSON.stringify(rcChecked)); } catch (e) { /* дараа нь хадгалагдахгүй */ } }
+
+function setRcLevel(L){
+  if (LEVELS.indexOf(L) < 0) return;
+  rcLevel = L;
+  try { window.localStorage.setItem(RC_LEVEL_KEY, String(L)); } catch (e) { /* дараа нь хадгалагдахгүй */ }
+  rcRender(); rcShopRender();
+}
+
+function rcRender(){
+  var lv = $('rc-levels'); lv.textContent = '';
+  LEVELS.forEach(function(L){
+    var b = el('button', L === rcLevel ? 'on' : '', fmt(L)); b.type = 'button';
+    b.setAttribute('aria-pressed', L === rcLevel ? 'true' : 'false');
+    b.addEventListener('click', function(){ setRcLevel(L); });
+    lv.appendChild(b);
+  });
+  $('rc-lvl-note').textContent = RC_LVL_NOTE[rcLevel];
+  var chips = $('rc-days'); chips.textContent = '';
+  DAYS.forEach(function(d, i){
+    var b = el('button', i === rcCur ? 'on' : '', d[0]); b.type = 'button';
+    b.addEventListener('click', function(){ rcCur = i; rcRender(); track('ViewContent', { content_name: 'recipe-day', content_category: 'recipes' }, true, true); });
+    chips.appendChild(b);
+  });
+  var box = $('rc-meals'), tot = 0; box.textContent = '';
+  DAYS[rcCur][1].forEach(function(m, s){
+    var r = REC[RMAP[rcCur][s]], a = mealAt(rcCur, s, rcLevel), kc = Math.round(a.kcal / 5) * 5; tot += kc;
+    var det = el('details', 'rc-meal'), sm = el('summary');
+    sm.appendChild(el('span', '', m[0] + ' · ' + m[1])); sm.appendChild(el('b', '', '~' + fmt(kc) + ' ккал'));
+    det.appendChild(sm);
+    det.appendChild(el('h5', '', 'Орц (1 хүнд)'));
+    var ul = el('ul'); a.ing.forEach(function(p){ ul.appendChild(el('li', '', ING[p[0]][0] + ': ' + rcAmt(p[0], p[1]))); }); det.appendChild(ul);
+    det.appendChild(el('h5', '', 'Хийх арга'));
+    var ol = el('ol'); r.steps.forEach(function(t){ ol.appendChild(el('li', '', t)); }); det.appendChild(ol);
+    box.appendChild(det);
+  });
+  $('rc-total').textContent = 'Өдрийн нийт ~' + fmt(tot) + ' ккал';
+}
+
+function rcShopRender(){
+  var tot = rcShopTotals(), box = $('rc-shop'); box.textContent = '';
+  RC_GROUPS.forEach(function(g){
+    var ids = Object.keys(tot).filter(function(id){ return ING[id][2] === g; });
+    if (!ids.length) return;
+    var sec = el('div', 'rc-grp'); sec.appendChild(el('h4', '', g));
+    ids.forEach(function(id){
+      var lab = el('label', 'rc-it'), cb = el('input'); cb.type = 'checkbox'; cb.checked = !!rcChecked[id];
+      lab.classList.toggle('done', cb.checked);
+      cb.addEventListener('change', function(){
+        if (cb.checked) rcChecked[id] = 1; else delete rcChecked[id];
+        lab.classList.toggle('done', cb.checked); rcSaveChecked();
+      });
+      lab.appendChild(cb); lab.appendChild(el('span', '', ING[id][0])); lab.appendChild(el('b', '', rcBuy(id, tot[id])));
+      sec.appendChild(lab);
+    });
+    box.appendChild(sec);
+  });
+}
+
+function rcText(){
+  var tot = rcShopTotals(), out = ['Daywell 7 хоногийн худалдан авах жагсаалт (1 хүнд, өдөрт ~' + fmt(rcLevel) + ' ккал)'];
+  RC_GROUPS.forEach(function(g){
+    var ids = Object.keys(tot).filter(function(id){ return ING[id][2] === g; });
+    if (!ids.length) return;
+    out.push('', g);
+    ids.forEach(function(id){ out.push('- ' + ING[id][0] + ': ' + rcBuy(id, tot[id])); });
+  });
+  return out.join('\n');
+}
+function rcFallbackCopy(text){
+  try {
+    var ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', ''); ta.className = 'rc-ta';
+    document.body.appendChild(ta); ta.select();
+    var ok = document.execCommand('copy'); document.body.removeChild(ta); return !!ok;
+  } catch (e) { return false; }
+}
+$('rc-copy').addEventListener('click', function(){
+  var text = rcText(), msg = $('rc-copymsg');
+  function done(ok){ msg.textContent = ok ? 'Жагсаалтыг хууллаа.' : 'Хуулах боломжгүй байна. Жагсаалтыг гараар сонгож хуулна уу.'; }
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ done(rcFallbackCopy(text)); });
+  else done(rcFallbackCopy(text));
+});
+
+if (RG_JOIN_RE.test(joinUrl)) { $('rc-join').href = joinUrl; $('rc-join').hidden = false; }
+$('rc-join').addEventListener('click', function(){ track('Lead', { content_name: 'messenger-recipes' }, true, true); });
+$('rg-join').addEventListener('click', function(){ track('Lead', { content_name: 'messenger-challenge' }, true, true); });
+rcLoad();
+rcRender();
+rcShopRender();
+
+/* ---------- Захиалгын маягт ---------- */
+var form = $('form'), oState = { plan: 'trial', start: null, slot: '' };
+var WD_SHORT = ['Ня', 'Да', 'Мя', 'Лх', 'Пү', 'Ба', 'Бя'];
+function planById(id){ for (var i = 0; i < CONFIG.PLANS.length; i++) if (CONFIG.PLANS[i].id === id) return CONFIG.PLANS[i]; return CONFIG.PLANS[0]; }
+function planPrice(p){ return p.price || CONFIG.PRICE_DAY * p.days; }
+function money(n){ return fmt(n) + '₮'; }
+function isoD(d){ return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+function parseIso(s){ var p = String(s).split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
+function addD(d, n){ return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); }
+function longDate(d){ return (d.getMonth() + 1) + '-р сарын ' + d.getDate(); }
+function isDelivery(d){ return CONFIG.DELIVERY_WEEKDAYS.indexOf(d.getDay()) >= 0 && CONFIG.CLOSED_DAYS.indexOf(isoD(d)) < 0; }
+function weekdaysText(){
+  var w = CONFIG.DELIVERY_WEEKDAYS.slice().sort();
+  if (w.join() === '1,2,3,4,5') return 'Даваагаас Баасан гараг хүртэл';
+  if (w.length === 7) return 'долоо хоногийн бүх өдөр';
+  return w.map(function(i){ return WDF[i]; }).join(', ');
+}
+function deliveryDates(start, n){
+  var out = [], d = start, guard = 0;
+  while (out.length < n && guard++ < 400) { if (isDelivery(d)) out.push(d); d = addD(d, 1); }
+  return out;
+}
+function earliestStart(){
+  var t = new Date(); t = new Date(t.getFullYear(), t.getMonth(), t.getDate());
+  var e = addD(t, CONFIG.LEAD_DAYS), f = parseIso(CONFIG.FIRST_DAY);
+  return e < f ? f : e;
+}
+function datesList(ds){
+  var out = [], m = -1;
+  ds.forEach(function(d){ out.push(d.getMonth() === m ? String(d.getDate()) : longDate(d)); m = d.getMonth(); });
+  return out.join(', ');
+}
+function slotLabel(id){ for (var i = 0; i < CONFIG.SLOTS.length; i++) if (CONFIG.SLOTS[i].id === id) return CONFIG.SLOTS[i].label; return ''; }
+
+/* багц */
+CONFIG.PLANS.forEach(function(p){
+  var lab = el('label', 'plan'), r = el('input'); r.type = 'radio'; r.name = 'plan'; r.value = p.id;
+  r.addEventListener('change', function(){ setPlan(p.id); });
+  lab.appendChild(r);
+  lab.appendChild(el('b', '', p.name));
+  lab.appendChild(el('span', '', p.days + ' өдөр'));
+  lab.appendChild(el('em', '', money(planPrice(p))));
+  $('plans').appendChild(lab);
+});
+function setPlan(id){
+  oState.plan = planById(id).id;
+  Array.prototype.forEach.call(form.querySelectorAll('input[name=plan]'), function(r){ r.checked = r.value === oState.plan; r.parentNode.classList.toggle('on', r.checked); });
+  updateOrder();
+}
+
+/* эхлэх өдөр: хүргэлттэй өдрүүдээс сонгоно */
+(function(){
+  var box = $('dates'), d = earliestStart(), n = 0, guard = 0;
+  while (n < CONFIG.SHOW_DATES && guard++ < 160) {
+    if (isDelivery(d)) {
+      (function(day){
+        var b = el('button'); b.type = 'button'; b.setAttribute('aria-pressed', 'false'); b.dataset.day = isoD(day);
+        b.setAttribute('aria-label', longDate(day) + ', ' + WDF[day.getDay()]);
+        b.appendChild(el('small', '', WD_SHORT[day.getDay()]));
+        b.appendChild(el('b', '', String(day.getDate())));
+        b.appendChild(el('small', '', (day.getMonth() + 1) + '-р сар'));
+        b.addEventListener('click', function(){ oState.start = isoD(day); markDates(); updateOrder(); setErr('e-date', null, ''); box.classList.remove('bad'); });
+        box.appendChild(b);
+      })(d);
+      n++;
+    }
+    d = addD(d, 1);
+  }
+})();
+function markDates(){ Array.prototype.forEach.call($('dates').children, function(b){ b.setAttribute('aria-pressed', b.dataset.day === oState.start ? 'true' : 'false'); }); }
+
+/* хүргэлтийн цаг, хэмжээ, дүүрэг */
+CONFIG.SLOTS.forEach(function(s){
+  var lab = el('label', 'slot'), r = el('input'); r.type = 'radio'; r.name = 'slot'; r.value = s.id;
+  r.addEventListener('change', function(){ oState.slot = s.id; setErr('e-slot', null, ''); });
+  lab.appendChild(r);
+  var t = el('span', '', s.label.replace(/(\d)-(\d)/g, '$1\u2011$2'));
+  if (s.hint) t.appendChild(el('small', '', s.hint));
+  lab.appendChild(t);
+  $('slots').appendChild(lab);
+});
+(function(){
+  var k = $('f-kcal');
+  LEVELS.forEach(function(L){ var o = el('option', '', fmt(L) + ' ккал'); o.value = L; k.appendChild(o); });
+  k.value = String(BASE_LEVEL);
+  k.addEventListener('change', kcalHint); kcalHint();
+  var sel = $('f-district'), o0 = el('option', '', 'Дүүргээ сонгоно уу'); o0.value = ''; sel.appendChild(o0);
+  CONFIG.DISTRICTS.forEach(function(x){ var o = el('option', '', x); o.value = x; sel.appendChild(o); });
+})();
+function kcalHint(){
+  var h = $('kcal-hint'); h.textContent = (RC_LVL_NOTE[+$('f-kcal').value] || '') + ' ';
+  var a = el('a', '', 'Тооцоолуураас олох'); a.href = '#calc'; h.appendChild(a);
+}
+function setOrderKcal(k){ if (k > 0) { $('f-kcal').value = String(nearestLevel(k)); kcalHint(); } }
+$('calc-next').addEventListener('click', function(){ var w = $('wi-kcal'); if (w) setOrderKcal(+w.value); });
+
+function currentDates(){ return oState.start ? deliveryDates(parseIso(oState.start), planById(oState.plan).days) : []; }
+function updateOrder(){
+  var p = planById(oState.plan), ds = currentDates(), sum = $('dsum');
+  $('t-amt').textContent = money(planPrice(p));
+  $('t-label').textContent = 'Төлөх дүн · ' + p.name;
+  if (!ds.length) { sum.hidden = true; return; }
+  sum.hidden = false;
+  if (ds.length <= 5) sum.textContent = 'Хүргэх өдрүүд: ' + datesList(ds) + '.';
+  else sum.textContent = 'Эхлэх: ' + longDate(ds[0]) + ', ' + WDF[ds[0].getDay()] + '. Сүүлийн өдөр: ' + longDate(ds[ds.length - 1]) + ', ' + WDF[ds[ds.length - 1].getDay()] + '. Нийт ' + ds.length + ' өдөр.';
+}
+Array.prototype.forEach.call(document.querySelectorAll('a[data-plan]'), function(a){
+  a.addEventListener('click', function(){ setPlan(a.getAttribute('data-plan')); });
+});
+
+function setErr(id, inputId, msg){
+  $(id).textContent = msg || '';
+  var i = inputId && $(inputId); if (i) i.setAttribute('aria-invalid', msg ? 'true' : 'false');
+  return !msg;
+}
+function normPhone(v){ var d = String(v).replace(/\D/g, ''); if (d.length === 11 && d.indexOf('976') === 0) d = d.slice(3); return d; }
+
+function validate(){
+  var first = null;
+  function chk(ok, id, inputId, msg, focusEl){ if (!setErr(id, inputId, ok ? '' : msg) && !first) first = focusEl || $(inputId); }
+  chk(!!oState.start, 'e-date', null, 'Эхлэх өдрөө сонгоно уу.', $('dates').firstChild);
+  $('dates').classList.toggle('bad', !oState.start);
+  chk(!!oState.slot, 'e-slot', null, 'Хүргэлтийн цагаа сонгоно уу.', $('slots').querySelector('input'));
+  chk($('f-name').value.trim().length >= 2, 'e-name', 'f-name', 'Нэрээ бичнэ үү.');
+  chk(/^\d{8}$/.test(normPhone($('f-phone').value)), 'e-phone', 'f-phone', 'Утасны дугаар 8 оронтой байх ёстой.');
+  chk(!!$('f-district').value, 'e-district', 'f-district', 'Дүүргээ сонгоно уу.');
+  chk($('f-addr').value.trim().length >= 10, 'e-addr', 'f-addr', 'Хаягаа дэлгэрэнгүй бичнэ үү: хороо, байр, орц, тоот.');
+  chk(!!$('f-heard').value, 'e-heard', 'f-heard', 'Хаанаас сонссоноо сонгоно уу.');
+  chk($('f-ok').checked, 'e-ok', 'f-ok', 'Зөвшөөрлөө тэмдэглэнэ үү.');
+  return first;
+}
+
+function utm(){
+  var out = {};
+  try {
+    var q = new URLSearchParams(location.search);
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(function(k){ var v = q.get(k); if (v) out[k] = v.slice(0, 80); });
+    if (q.get('fbclid')) out.fbclid = '1';
+  } catch (e) { /* хуучин хөтөч */ }
+  return out;
+}
+
+function copyText(text, label){
+  var msg = $('d-copied');
+  function ok(){ msg.textContent = label + ' хууллаа.'; }
+  function bad(){ msg.textContent = 'Хуулах боломжгүй байна. Гараар бичнэ үү.'; }
+  function legacy(){ return rcFallbackCopy(text); }
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(ok, function(){ legacy() ? ok() : bad(); });
+  else if (legacy()) ok(); else bad();
+}
+function payRow(box, label, value, copyLabel){
+  var r = el('div', 'prow'), left = el('div');
+  left.appendChild(el('small', '', label)); left.appendChild(el('b', '', value));
+  r.appendChild(left);
+  if (copyLabel) { var b = el('button', '', 'Хуулах'); b.type = 'button'; b.setAttribute('aria-label', copyLabel + ' хуулах'); b.addEventListener('click', function(){ copyText(value, copyLabel); }); r.appendChild(b); }
+  box.appendChild(r);
+}
+
+var BANK = CONFIG.BANK || {}, hasBank = !!(BANK.bank && BANK.account && BANK.holder);
+$('bankline').textContent = hasBank
+  ? 'Данс: ' + BANK.bank + ', ' + BANK.account + ', ' + BANK.holder + '. Гүйлгээний утгад захиалгын дугаар, утсаа заавал бичээрэй.'
+  : 'Дансны мэдээлэл захиалга илгээсний дараа гарна.';
+
+function showDone(num, data, amount, demo){
+  var p = planById(data.plan), ds = currentDates();
+  $('d-num').textContent = 'Захиалга ' + num;
+  $('done-demo').hidden = !demo;
+  var dl = $('done-sum'); dl.textContent = '';
+  [['Багц', p.name], ['Хүргэх өдөр', ds.length <= 5 ? datesList(ds) : longDate(ds[0]) + ' эхэлнэ, ' + ds.length + ' өдөр'],
+   ['Хүргэлтийн цаг', slotLabel(data.slot)], ['Өдрийн хэмжээ', fmt(data.kcal) + ' ккал'],
+   ['Хаяг', data.district + ', ' + data.address]].forEach(function(r){ dl.appendChild(el('dt', '', r[0])); dl.appendChild(el('dd', '', r[1])); });
+  var box = $('d-pay'); box.textContent = '';
+  payRow(box, 'Төлөх дүн', money(amount), null);
+  if (hasBank) {
+    payRow(box, 'Банк', BANK.bank, null);
+    payRow(box, 'Дансны дугаар', BANK.account, 'Дансны дугаар');
+    if (BANK.iban) payRow(box, 'IBAN', BANK.iban, 'IBAN');
+    payRow(box, 'Хүлээн авагч', BANK.holder, null);
+  } else {
+    payRow(box, 'Данс', demo ? 'Тохируулаагүй байна' : 'Бид утсаар илгээнэ', null);
+  }
+  payRow(box, 'Гүйлгээний утга', num + ' ' + data.phone, 'Гүйлгээний утга');
+  $('d-copied').textContent = '';
+  form.style.display = 'none';
+  var d = $('done'); d.classList.add('on'); d.focus();
+  d.scrollIntoView({ block: 'start' });
+}
+
+form.addEventListener('submit', function(ev){
+  ev.preventDefault();
+  var st = $('f-status'); st.textContent = '';
+  var bad = validate();
+  if (bad) { if (bad.focus) bad.focus(); return; }
+  var p = planById(oState.plan), ds = currentDates();
+  var data = {
+    source: CONFIG.PROTOTYPE ? 'daywell-preview' : 'daywell-site',
+    plan: p.id, days: p.days, amount: planPrice(p),
+    start: oState.start, dates: ds.map(isoD), slot: oState.slot, kcal: +$('f-kcal').value,
+    name: $('f-name').value.trim(), phone: normPhone($('f-phone').value),
+    district: $('f-district').value, address: $('f-addr').value.trim(),
+    allergies: $('f-allergy').value.trim(), heard: $('f-heard').value,
+    consent: true, website: $('f-web').value, utm: utm()
+  };
+  if (data.website) return;                                   // спам хавх
+  track('InitiateCheckout', { content_name: p.id, value: data.amount, currency: 'MNT', heard: data.heard }, true, false);   // зөвхөн багц, дүн
+  if (!CONFIG.ORDER_URL) {
+    /* урьдчилсан хувилбарт л жишээ дэлгэц (ил тэмдэглэгээтэй). Нээлтийн горимд хуурамч амжилт ХЭЗЭЭ Ч үзүүлэхгүй. */
+    if (CONFIG.PROTOTYPE) { showDone('DW-0000', data, data.amount, true); return; }
+    st.textContent = 'Захиалга одоогоор хүлээн авагдахгүй байна.' + (phone ? ' Утсаар захиална уу: ' + phone + '.' : '');
+    return;
+  }
+  var btn = $('f-send'); btn.disabled = true; btn.textContent = 'Илгээж байна...';
+  var ctl = new AbortController(), timer = setTimeout(function(){ ctl.abort(); }, 12000);
+  fetch(CONFIG.ORDER_URL, { method: 'POST', signal: ctl.signal,
+    headers: { 'Content-Type': 'application/json', 'Prefer': 'params=single-object' }, body: JSON.stringify(data) })
+    .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(x){ return { ok: r.ok, x: x || {} }; }); })
+    .then(function(res){
+      var x = res.x;
+      /* дугаар ирээгүй бол амжилт БИШ */
+      if (!res.ok || x.ok !== true || !x.number) throw new Error(res.ok && x.ok === false && x.reason ? x.reason : 'Захиалга бүртгэгдсэнгүй.');
+      showDone(x.number, data, x.amount || data.amount, false);
+    })
+    .catch(function(e){
+      var why = e.name === 'AbortError' ? 'Холболт удааширлаа.' : e instanceof TypeError ? 'Интернэт холболтоо шалгана уу.' : e.message;
+      st.textContent = why + ' Дахин оролдоно уу.' + (phone ? ' Эсвэл утсаар: ' + phone + '.' : '');
+    })
+    .then(function(){ clearTimeout(timer); btn.disabled = false; btn.textContent = 'Захиалах'; });
+});
+
+$('done-again').addEventListener('click', function(){
+  form.reset(); form.style.display = ''; oState.start = null; oState.slot = ''; markDates(); setPlan(oState.plan);
+  $('f-kcal').value = String(BASE_LEVEL); kcalHint();
+  ['e-date', 'e-slot', 'e-name', 'e-phone', 'e-district', 'e-addr', 'e-heard', 'e-ok'].forEach(function(id){ $(id).textContent = ''; });
+  $('done').classList.remove('on'); $('f-name').focus();
+});
+
+setPlan('trial');
+/* захиалга нээгдээгүй үед маягтыг нууж ил тайлбар (чимээгүй унах захиалга байхгүй) */
+if (!CONFIG.ORDERS_OPEN && !CONFIG.PROTOTYPE) {
+  form.style.display = 'none';
+  $('soon').hidden = false;
+  var fd0 = parseIso(CONFIG.FIRST_DAY);
+  $('soon-t').textContent = 'Эхний хүргэлт ' + longDate(fd0) + '-нд эхэлнэ. Захиалга авч эхлэхэд энд нээгдэнэ.';
+  var sc = $('soon-c'), links = [];
+  if (phone) { var a1 = el('a', '', phone); a1.href = 'tel:+976' + phone; links.push(a1); }
+  if (/^https:\/\//.test(CONFIG.MESSENGER)) { var a2 = el('a', '', 'Messenger'); a2.href = CONFIG.MESSENGER; a2.target = '_blank'; a2.rel = 'noopener'; links.push(a2); }
+  else if (/^https:\/\//.test(CONFIG.FACEBOOK)) { var a3 = el('a', '', 'Facebook'); a3.href = CONFIG.FACEBOOK; a3.target = '_blank'; a3.rel = 'noopener'; links.push(a3); }
+  if (links.length) { sc.appendChild(document.createTextNode('Одоохондоо чатаар бүртгүүлээрэй: ')); links.forEach(function(a, i){ if (i) sc.appendChild(document.createTextNode(' · ')); sc.appendChild(a); }); }
+  else sc.hidden = true;
+}
+
+/* утасны доод товч: захиалгын хэсэг дэлгэцэнд байхад нуугдана (маягт, төлбөрийн мэдээллийг дарахгүй) */
+if ('IntersectionObserver' in window) {
+  var mbar = document.querySelector('.mbar');
+  new IntersectionObserver(function(e){ mbar.classList.toggle('off', e[0].isIntersecting); }, { rootMargin: '0px 0px -20% 0px' }).observe($('signup'));
+}
+
+/* FAQ, хүргэлтийн бүс */
+$('faq-time').textContent = 'Захиалахдаа хүргэлтийн цагаа сонгоно: ' + CONFIG.SLOTS.map(function(s){ return s.label; }).join(', ') + '. Өдрийн 5 хоол нэг цүнхэнд, нэг удаа ирнэ. Маргаашийн цэсийг өмнөх орой мессежээр илгээнэ.';
+$('faq-area').textContent = 'Улаанбаатарын ' + CONFIG.DISTRICTS.length + ' дүүрэгт: ' + CONFIG.DISTRICTS.join(', ') + '.';
+$('faq-days').textContent = 'Одоогоор ' + weekdaysText() + ' хүргэнэ. Багцын өдрүүд хүргэлттэй өдрөөр тоологдоно.';
+$('side-area').textContent = 'Хүргэлт: ' + CONFIG.DISTRICTS.join(', ') + ' дүүрэг. ' + weekdaysText().charAt(0).toUpperCase() + weekdaysText().slice(1) + '.';
+})();
+</script>
+
+</body></html>
