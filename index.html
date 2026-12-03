@@ -421,6 +421,9 @@ section[style*="background:#fff"]{background:var(--card)!important}
 .tabs button,.lg-cats button{border-radius:4px}
 .signup{background:var(--green-soft)}
 footer{border-top:0}
+/* баталгаажаагүй үед хоосон шим тэжээлийн зураасыг нуух */
+.nomacro .macros,.nomacro .sumcard .mnote,.nomacro .nv>div:has(#sh-macros){display:none}
+.nomacro .panel .nv{grid-template-columns:auto;justify-items:center}
 /* hero доорх хоолны зургийн мөр */
 .hero-meals{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:36px 0 0;padding:0;list-style:none}
 .hero-meals li{margin:0}
@@ -1099,6 +1102,7 @@ if (!showMenu) {
   $('plan-wrap').hidden = true; $('ring-wrap').hidden = false; $('nav-menu').hidden = true; $('faq-kcal').hidden = true;
 } else {
   $('menu-draft').hidden = !!CONFIG.MENU_VERIFIED;
+  if (!CONFIG.MENU_VERIFIED) document.body.classList.add('nomacro');
   $('sc-macros').innerHTML = MACRO_HTML;
   $('sh-macros').innerHTML = MACRO_HTML;
   var now = new Date(), jsDay = now.getDay(), toMon = jsDay === 0 ? -6 : 1 - jsDay;
