@@ -373,7 +373,65 @@ fieldset.fs:first-of-type legend{margin-top:0}
 .soon h3{font-size:22px;color:var(--green-dk);margin-bottom:8px}
 .soon p{margin:8px 0 0;color:var(--muted)}
 .copied{font-size:13.5px;color:var(--green);margin:4px 0 0;min-height:1.3em}
+/* ===== Дүр төрх: «AI загвар» биш, хоолны сэтгүүл маягийн (2026-12-03) ===== */
+@font-face{font-family:"Golos";font-style:normal;font-weight:400 900;font-display:swap;src:url(fonts/golos-cyr.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Golos";font-style:normal;font-weight:400 900;font-display:swap;src:url(fonts/golos-cyr-ext.woff2) format("woff2");unicode-range:U+0460-052F,U+1C80-1C88,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
+@font-face{font-family:"Golos";font-style:normal;font-weight:400 900;font-display:swap;src:url(fonts/golos-lat.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{--bg:#f6f1e7;--card:#fffdf8;--line:#ddd4c3;--r:6px;--shadow:none;--serif:"Golos",system-ui,sans-serif}
+body{background:var(--bg);font-family:"Golos",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+h1,h2,.hero h1,.price .amt,.big,.total b,.rc-total,.done h3,.soon h3,.panel h3{font-family:var(--serif);font-weight:700;letter-spacing:-.02em}
+h2{font-size:clamp(24px,4.6vw,32px);margin-bottom:8px}
+section{padding:64px 0;border-top:1px solid var(--line)}
+section[style*="background:#fff"]{background:var(--card)!important}
+.hero{background:none;padding:36px 0 56px;border-top:0}
+.hero .wrap{align-items:start}
+.hero h1{font-size:clamp(34px,7.6vw,52px);line-height:1.08;font-weight:700;letter-spacing:-.03em}
+.eyebrow{background:none;padding:0 0 0 34px;border-radius:0;position:relative;color:var(--green-dk);font-weight:600;letter-spacing:.02em;margin-bottom:18px}
+.eyebrow::before{content:"";position:absolute;left:0;top:50%;width:24px;height:1px;background:currentColor}
+.btn{border-radius:4px;font-weight:600}
+.btn.sm{border-radius:4px}
+.card,.step,.mcard,.sumcard,.paybox,.whatif,.mxp,.rc-meal,.meal,.lg-results,.plan,.slot,.dates button,input,select,textarea,.rg-b,.prow button,.kv div,.daysum,.dsum,.lg-pick{border-radius:var(--r)}
+.card,.step,.mcard,.sumcard{box-shadow:none}
+.card{border-color:var(--line);background:var(--card)}
+/* алхам: дугуй тэмдэг биш, том тоо, дээд зураас */
+.steps{gap:0 28px}
+.step{background:none;border:0;border-top:2px solid var(--green-dk);border-radius:0;padding:16px 0 8px}
+.step .n{width:auto;height:auto;border-radius:0;background:none;color:var(--sun);font:700 15px/1 var(--serif);letter-spacing:.06em;justify-content:flex-start;margin-bottom:10px}
+.step h3{font-size:19px}
+/* жагсаалтын улбар шар бөөрөнхий цэг → нимгэн зураас */
+.points li::before{top:20px;width:14px;height:2px;border-radius:0;background:var(--green)}
+/* «Ноорог» ягаан хайрцаг → энгийн жижиг тайлбар */
+.draft{background:none;border:0;border-left:2px solid var(--warn-line);border-radius:0;color:var(--muted);font-size:13px;padding:2px 0 2px 10px}
+/* хөтөлбөрийн урьдчилан харалт: гялгар утасны хүрээ, градиент биш */
+.phone{border:1px solid var(--line);border-radius:10px;box-shadow:0 1px 0 var(--line)}
+@media (max-width:859px){.phone{border-radius:10px;border-width:1px;box-shadow:none}}
+.ph-head{background:var(--green-dk)}
+.days button{border-radius:4px;background:transparent;border-color:rgba(255,255,255,.28)}
+.days button[aria-pressed=true]{background:#fff;border-color:#fff;color:var(--green-dk)}
+.mcard .mimg .chip,.chip{border-radius:3px}
+.mcard .kc{border-radius:3px}
+/* үнэ */
+.price.hl{border:1px solid var(--green-dk);box-shadow:inset 0 4px 0 var(--green-dk)}
+.price .tag{border-radius:3px;background:var(--green-dk);color:#fff;font-weight:700}
+.price .amt{font-size:34px;font-weight:700;letter-spacing:-.02em}
+/* асуулт: хайрцаг биш, зураасаар тусгаарласан */
+#faq details{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;margin:0}
+#faq summary{padding:18px 0;font-size:17px;font-weight:600}
+#faq details p{padding:0 0 18px}
+.tabs button,.lg-cats button{border-radius:4px}
+.signup{background:var(--green-soft)}
+footer{border-top:0}
+/* баталгаажаагүй үед хоосон шим тэжээлийн зураасыг нуух */
+.nomacro .macros,.nomacro .sumcard .mnote,.nomacro .nv>div:has(#sh-macros){display:none}
+.nomacro .panel .nv{grid-template-columns:auto;justify-items:center}
+/* hero доорх хоолны зургийн мөр */
+.hero-meals{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:36px 0 0;padding:0;list-style:none}
+.hero-meals li{margin:0}
+.hero-meals img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:3px;background:var(--green-soft)}
+.hero-meals span{display:block;font-size:12.5px;color:var(--muted);margin-top:6px;line-height:1.3}
+@media (max-width:859px){.hero-meals{display:none}}
 </style>
+<link rel="preload" href="fonts/golos-cyr.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
 
@@ -412,6 +470,13 @@ fieldset.fs:first-of-type legend{margin-top:0}
         <a class="btn ghost" href="#calc">Калори тооцоолох</a>
       </div>
       <p class="fine"><span id="hero-price"></span></p>
+      <ul class="hero-meals" aria-label="Өдрийн 5 хоол">
+        <li><img src="img/meal-1.webp" alt="" loading="lazy" width="300" height="400"><span>Смүүти</span></li>
+        <li><img src="img/meal-2.webp" alt="" loading="lazy" width="300" height="400"><span>Өглөөний хоол</span></li>
+        <li><img src="img/meal-3.webp" alt="" loading="lazy" width="300" height="400"><span>Үдийн хоол</span></li>
+        <li><img src="img/meal-4.webp" alt="" loading="lazy" width="300" height="400"><span>Зууш</span></li>
+        <li><img src="img/meal-5.webp" alt="" loading="lazy" width="300" height="400"><span>Оройн хоол</span></li>
+      </ul>
     </div>
     <div>
       <div id="ring-wrap" hidden>
@@ -1037,6 +1102,7 @@ if (!showMenu) {
   $('plan-wrap').hidden = true; $('ring-wrap').hidden = false; $('nav-menu').hidden = true; $('faq-kcal').hidden = true;
 } else {
   $('menu-draft').hidden = !!CONFIG.MENU_VERIFIED;
+  if (!CONFIG.MENU_VERIFIED) document.body.classList.add('nomacro');
   $('sc-macros').innerHTML = MACRO_HTML;
   $('sh-macros').innerHTML = MACRO_HTML;
   var now = new Date(), jsDay = now.getDay(), toMon = jsDay === 0 ? -6 : 1 - jsDay;
