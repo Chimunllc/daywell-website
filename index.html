@@ -69,6 +69,7 @@ select:disabled{opacity:.55}
 .loc:hover{background:var(--soft)}
 .loc:disabled{opacity:.6;cursor:default}
 .locs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-bottom:6px}
+.locs.one{grid-template-columns:minmax(0,1fr)}
 .locs .loc{margin:0;padding:8px 10px}
 /* газрын зургийн цонх: хуудсан дээр давхарлаж нээгдэнэ, тиймээс хуудас гүйлгэхэд саад болохгүй */
 #mapbox{touch-action:none;position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;background:rgba(21,53,45,.6)}
@@ -93,8 +94,17 @@ select:disabled{opacity:.55}
 @media(min-width:700px){.sheet{width:min(760px,92vw);height:min(680px,90vh);border-radius:6px;overflow:hidden}}
 .hint{margin:0 0 12px;font-size:15px;line-height:1.4;color:var(--muted)}
 .hint.ok{color:var(--green);font-weight:500}
-.hint button{padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.hint button{white-space:nowrap;padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .find{position:relative}
+#bld{margin:4px 0 12px}
+#bld p{margin:0 0 8px;font-weight:600;color:var(--deep)}
+#bld div{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px;max-height:218px;overflow-y:auto;overscroll-behavior:contain;padding:2px}
+#bld div button{min-height:46px;padding:6px 4px;background:#fff;border:1px solid #b9b1a1;border-radius:4px;color:var(--deep);font:600 17px/1.2 "Golos",sans-serif;cursor:pointer;overflow-wrap:anywhere}
+#bld div button.long{grid-column:1/-1}
+#bld div button:hover{background:var(--soft)}
+#bld .plain{margin-top:4px}
+.unit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin:10px 0 0}
+.unit label{display:block;margin-bottom:4px;font-size:15px;color:var(--muted)}
 #found{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:20;margin:0;padding:0;list-style:none;background:#fff;border:1px solid #b9b1a1;border-radius:4px;box-shadow:0 10px 24px rgba(21,53,45,.18);max-height:336px;overflow-y:auto;overscroll-behavior:contain}
 #found li{padding:9px 13px;line-height:1.3;border-top:1px solid var(--line)}
 #found li:first-child{border-top:0}
@@ -176,12 +186,17 @@ footer a{color:#fff}
         <div class="f" role="group" aria-labelledby="l-addr">
           <p class="lab" id="l-addr">Хүргүүлэх хаяг</p>
           <div class="find">
-            <label class="sr" for="f-addr">Хотхон, байр эсвэл гудамж, орц, тоот</label>
-            <input id="f-addr" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="120" placeholder="Хотхон, байр, орц, тоот" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="found" aria-describedby="loc-hint e-addr">
+            <label class="sr" for="f-addr">Хотхон, байр эсвэл гудамж</label>
+            <input id="f-addr" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="120" placeholder="Хотхон, байр эсвэл гудамж" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="found" aria-describedby="loc-hint e-addr">
             <ul id="found" role="listbox" aria-label="Олдсон хотхон, байр" hidden></ul>
           </div>
           <p class="err" id="e-addr"></p>
           <p class="hint" id="loc-hint" role="status" style="margin-top:8px"></p>
+          <div id="bld" role="group" aria-labelledby="bld-t" hidden><p id="bld-t"></p><div id="bld-list"></div><button class="plain" id="bld-no" type="button">Миний байр алга</button></div>
+          <div class="unit" style="margin-bottom:14px">
+            <div><label for="f-orts">Орц</label><input id="f-orts" inputmode="numeric" autocomplete="off" maxlength="6"></div>
+            <div><label for="f-toot">Тоот</label><input id="f-toot" autocomplete="off" maxlength="10"></div>
+          </div>
           <div class="locs" style="margin-bottom:10px"><button class="loc" id="loc" type="button">Миний байршил</button><button class="loc" id="open-map" type="button" aria-haspopup="dialog">Газрын зураг</button></div>
           <div class="two" style="margin-bottom:0">
             <div><label class="sr" for="f-dist">Дүүрэг</label><select id="f-dist" aria-describedby="e-dist"></select></div>
@@ -363,7 +378,7 @@ function badDist(msg){
 
 /* ---------- Байршил, газрын зураг: хоёулаа зөвхөн товч дарахад ажиллана. Хороог энэ төхөөрөмж дээр бодно ---------- */
 var HINT = 'Жишээ: happy residence 878. Гарч ирсэн байраа сонговол дүүрэг, хороо өөрөө бөглөгдөнө.';
-var TAP = 'Хүргүүлэх газраа олоод дарж зоогоорой.';
+var TAP = 'Хүргүүлэх газраа олоод дарж зоогоорой.', tip = TAP;     // tip = цэггүй үед зурган дээрх заавар
 function hint(text, ok){ var h = $('loc-hint'); h.textContent = text; h.className = 'hint' + (ok ? ' ok' : ''); return h; }
 function say(text, ok){ $('map-say').textContent = text; $('map-say').className = ok ? 'ok' : ''; }
 hint(HINT);
@@ -389,7 +404,8 @@ function loadKhoroo(){
     .then(function(x){ return (window.KHOROO = x); }).catch(function(e){ khWait = null; throw e; });
 }
 function locBusy(on){ ['loc', 'map-loc'].forEach(function(id){ $(id).disabled = on; $(id).textContent = on ? 'Хайж байна' : 'Миний байршил'; }); }
-function clearLoc(){ loc = null; if (pin) { pin.remove(); pin = null; } hint(HINT); say(TAP); $('open-map').textContent = 'Газрын зураг'; $('map-ok').disabled = true; }
+function clearLoc(){ loc = null; $('bld').hidden = true; if (pin) { pin.remove(); pin = null; } hint(HINT); say(tip = TAP); spot(false); }
+function spot(on){ $('open-map').hidden = on; $('open-map').parentNode.classList.toggle('one', on); $('map-ok').disabled = !on; }   // цэгтэй бол «Газрын зураг» товч хэрэггүй
 function attached(text){                                       // цэг байгаа үед хасах товч үргэлж харагдана
   var h = hint(text, true), x = el('button', '', 'Цэг хасах'); x.type = 'button';
   x.addEventListener('click', function(){ clearLoc(); $('loc').focus(); });
@@ -398,7 +414,7 @@ function attached(text){                                       // цэг бай�
 /* acc = null: хүн өөрөө зоосон. Дүүрэг, хороог бөглөнө, хүн дараа нь засаж болно */
 function gotLoc(lat, lng, acc, demo){
   var me = loc = { lat: lat.toFixed(5), lng: lng.toFixed(5), acc: acc == null ? null : Math.round(acc) };
-  $('open-map').textContent = 'Цэгээ харах'; $('map-ok').disabled = false; locBusy(false);
+  spot(true); locBusy(false);
   function done(hit){
     if (loc !== me) return;                                   // энэ хооронд цэгээ зөөсөн
     if (hit) { dist.value = hit[0]; fillKhoroo(); kho.value = hit[1]; badDist(''); }
@@ -410,27 +426,43 @@ function gotLoc(lat, lng, acc, demo){
       var n = loc === me && nearest(lat, lng); if (!n) return;
       say(where + '. Хамгийн ойр: ' + n.text, true);
       h.firstChild.data = 'Цэг хавсарлаа. Хамгийн ойр: ' + n.text + '. Зөв эсэхийг шалгаарай. ';
-      if (acc == null && n.m <= 30 && (!adr.value.trim() || adr.value === auto)) { adr.value = auto = n.name + ', '; bad('addr', ''); }
+      if (acc == null && n.m <= 30 && (!adr.value.trim() || adr.value === auto)) { adr.value = auto = n.name; bad('addr', ''); }
     }).catch(function(){});
   }
   if (acc > 1000) { done(null); return; }                     // хэт бүдүүн байршлаар хороо таахгүй
   loadKhoroo().then(function(list){ done(findKhoroo(list, lat, lng)); }).catch(function(){ done(null); });
 }
+/* Дармагц газрын зураг нээгдэнэ: зөвшөөрөл өгөөгүй, олдоогүй ч хүн хоосон хүлээхгүй, шууд зооно */
 function locate(){
-  function fail(){
-    if (CONFIG.DRAFT) { gotLoc(47.91722, 106.90630, 20, true); openMap(); return; }   // ноорогийн цонх байршил өгдөггүй: жишээ цэг
-    locBusy(false);
-    if (loc) { attached('Байршил авч чадсангүй. Зоосон цэг хэвээрээ. '); say('Байршил авч чадсангүй. Зоосон цэг хэвээрээ.'); return; }
-    hint('Байршил авч чадсангүй. Газрын зураг дээр зоох эсвэл дүүрэг, хороогоо сонгоорой.'); say('Байршил авч чадсангүй. Газраа олоод дарж зоогоорой.');
+  var was = loc, timer;
+  function set(lat, lng, acc, demo){
+    clearTimeout(timer); locBusy(false);
+    if (loc !== was) return;                                  // энэ хооронд өөрөө зоосон, сонгосон бол тэр нь үлдэнэ
+    gotLoc(lat, lng, acc, demo); if (map && !$('mapbox').hidden) showSpot();
   }
+  function fail(e){
+    if (CONFIG.DRAFT && !loc) { set(47.91722, 106.90630, 20, true); return; }   // ноорогийн цонх байршил өгдөггүй: жишээ цэг
+    clearTimeout(timer); locBusy(false);
+    if (loc !== was) return;
+    var why = CONFIG.DRAFT ? 'Ноорог дээр таны байршил гарахгүй. ' : e && e.code === 1 ? 'Байршлын зөвшөөрөл хаалттай байна. ' : 'Байршил олдсонгүй. ';
+    if (loc) { attached(why + 'Өмнөх цэг хэвээрээ. '); say(why + 'Өмнөх цэг хэвээрээ, чирж зөөж болно.'); return; }
+    hint(why + 'Газрын зураг дээр зоох эсвэл дүүрэг, хороогоо сонгоорой.'); say(tip = why + TAP);
+  }
+  function ok(p){ set(p.coords.latitude, p.coords.longitude, p.coords.accuracy); }
+  tip = 'Байршлыг тань хайж байна. Зөвшөөрөл асуувал зөвшөөрөөрэй.';
+  if ($('mapbox').hidden) openMap($('loc'));
+  locBusy(true); say(tip);
   if (!navigator.geolocation) { fail(); return; }
-  locBusy(true);
-  navigator.geolocation.getCurrentPosition(function(p){ gotLoc(p.coords.latitude, p.coords.longitude, p.coords.accuracy); if (!/INPUT|SELECT/.test(document.activeElement.tagName)) openMap(); }, fail, { enableHighAccuracy: true, timeout: 12000, maximumAge: 60000 });
+  timer = setTimeout(fail, 20000);                            // зөвшөөрлийн асуултад хариулаагүй бол хүлээлгэхгүй, хожим зөвшөөрвөл цэг нь орно
+  navigator.geolocation.getCurrentPosition(ok, function(e){
+    if (e.code === 1) { fail(e); return; }
+    navigator.geolocation.getCurrentPosition(ok, fail, { enableHighAccuracy: false, timeout: 8000, maximumAge: 300000 });   // компьютер нарийн байршил өгдөггүй: бүдүүнээр дахин асууна
+  }, { enableHighAccuracy: true, timeout: 9000, maximumAge: 60000 });
 }
 $('loc').addEventListener('click', locate); $('map-loc').addEventListener('click', locate);
 
 /* ---------- Хотхон, байраар хайх: жагсаалт утсан дээр татагдаж, хайлт эндээ хийгдэнэ ----------
-   places.json: c = хотхон [нэр, өөр нэр, Y, X, k], b = байр [нэр, Y, X, k]; Y = (өргөрөг-47)*1e4, X = (уртраг-106)*1e4, k = хорооны дугаарлалт */
+   places.json: c = хотхон [нэр, өөр нэр, Y, X, k, байруудын дугаарлалт], b = байр [нэр, Y, X, k]; Y = (өргөрөг-47)*1e4, X = (уртраг-106)*1e4, k = хорооны дугаарлалт */
 var CY = { а:'a',б:'b',в:'v',г:'g',д:'d',е:'e',ё:'io',ж:'j',з:'s',и:'i',й:'i',к:'k',л:'l',м:'m',н:'n',о:'o',ө:'o',п:'p',р:'r',с:'s',т:'t',у:'u',ү:'u',ф:'f',х:'h',ц:'ts',ч:'ch',ш:'sh',щ:'sh',ъ:'',ы:'i',ь:'',э:'e',ю:'iu',я:'ia' };
 var GEN = {}; 'bair bairni bairand hothon hothoni ksotkson horolol horololin apartment residens taun gudamj blok'.split(' ').forEach(function(x){ GEN[x] = 1; });
 var SHORT = { 'худ': 4, 'бзд': 1, 'сбд': 3, 'схд': 2, 'бгд': 0, 'чд': 5, 'нд': 6 }, places = null, plWait = null, auto = null, opts = [], at = -1;
@@ -452,19 +484,23 @@ function loadPlaces(){
   return plWait = plWait || (window.PLACES ? Promise.resolve(window.PLACES) : fetch(CONFIG.PLACES_URL).then(function(r){ if (!r.ok) throw new Error('places'); return r.json(); })).then(function(d){
     var kh = [], num = [], named = [];
     CONFIG.DISTRICTS.forEach(function(x, i){ for (var n = 1; n <= x[1]; n++) kh.push([i, n]); });
-    function put(name, alt, y, x, k, full){ named.push({ name: name, y: y, x: x, k: kh[k], full: full, sets: [name].concat(alt ? alt.split('|') : []).map(function(s){ var w = words(s); return w.concat(w.filter(function(z){ return !isNum(z); }).join('')); }) }); }
-    d.c.forEach(function(c){ put(c[0], c[1], c[2], c[3], c[4], false); });
-    d.b.forEach(function(b){ if (/^\d/.test(b[0]) || b[0].length < 4) num.push({ n: words(b[0])[0], name: bairLabel(b[0]), y: b[1], x: b[2], k: kh[b[3]] }); else put(b[0], '', b[1], b[2], b[3], true); });
+    function put(name, alt, y, x, k, full){ var o; named.push(o = { name: name, y: y, x: x, k: kh[k], full: full, sets: [name].concat(alt ? alt.split('|') : []).map(function(s){ var w = words(s); return w.concat(w.filter(function(z){ return !isNum(z); }).join('')); }) }); return o; }
+    var all = [];
+    d.b.forEach(function(b){ if (/^\d/.test(b[0]) || b[0].length < 4) { num.push({ n: words(b[0])[0], name: bairLabel(b[0]), short: b[0], y: b[1], x: b[2], k: kh[b[3]] }); all.push(num[num.length - 1]); } else { all.push(put(b[0], '', b[1], b[2], b[3], true)); } });
+    d.c.forEach(function(c){ var o = put(c[0], c[1], c[2], c[3], c[4], false); o.has = (c[5] || []).map(function(i){ all[i].of = o; return all[i]; }); });
     places = { num: num, named: named };
   }).catch(function(e){ plWait = null; throw e; });
 }
+function within(c, b){ return b.full ? b.name : c.name + ', ' + b.name; }
 function around(o, max){                                      // ойр байгаа хотхоны нэр
+  if (o.of) return o.of;
   var best = null, d = max; places.named.forEach(function(c){ if (c.full) return; var m = meters(o.y, o.x, c.y, c.x); if (m < d) { d = m; best = c; } }); return best;
 }
 function nearest(lat, lng){
   var y = (lat - 47) * 1e4 - .5, x = (lng - 106) * 1e4 - .5, b = null, d = 60;
   places.num.concat(places.named.filter(function(c){ return c.full; })).forEach(function(o){ var m = meters(y, x, o.y, o.x); if (m < d) { d = m; b = o; } });
   if (!b) return null;
+  if (b.of) return { name: within(b.of, b), text: within(b.of, b), m: d };
   var c = around(b, 150); return { name: b.name, text: b.name + (c ? ', ' + c.name + ' орчим' : ''), m: d };
 }
 function lev(a, b){ var p = [], i, j, q, c; for (j = 0; j <= b.length; j++) p[j] = j; for (i = 1; i <= a.length; i++) { q = p[0]; p[0] = i; for (j = 1; j <= b.length; j++) { c = p[j]; p[j] = Math.min(p[j] + 1, p[j - 1] + 1, q + (a[i - 1] === b[j - 1] ? 0 : 1)); q = c; } } return p[b.length]; }
@@ -501,15 +537,15 @@ function find(text, loose){
     if (dist.value !== '' && +dist.value === o.k[0]) s -= .3;
     t = (extra ? extra + '. ' : '') + t;
     var r = out.filter(function(z){ return z.name === name && z.sub === t; })[0];
-    if (!r) out.push(r = { name: name, sub: t, y: o.y, x: o.x, k: o.k, s: s, whole: o.full !== false, far: false, tail: tail });
+    if (!r) out.push(r = { name: name, sub: t, y: o.y, x: o.x, k: o.k, s: s, whole: o.full !== false, far: false, tail: tail, has: o.has || [] });
     return r;
   }
   if (q.length && (q[0].length > 1 || isNum(q[0]))) {
     places.named.forEach(function(c){
       if (!ok(c)) return; var r = matchName(c, q); if (!r) return;
-      if (!r.rest.length) { add(c, c.name, r.s); return; }
+      if (!r.rest.length) { add(c, c.name, r.s, c.has && c.has.length ? c.has.length + ' байр' : ''); return; }
       if (c.full) return;
-      var n = r.rest[0], near = places.num.map(function(b){ return { b: b, m: meters(b.y, b.x, c.y, c.x) }; }).filter(function(z){ return z.m < (/хороолол/.test(c.name) ? 700 : 350); }).sort(function(a, b){ return a.m - b.m; });
+      var n = r.rest[0], near = places.num.map(function(b){ return { b: b, m: b.of === c ? 0 : meters(b.y, b.x, c.y, c.x) }; }).filter(function(z){ return z.b.of === c || (!z.b.of && z.m < (/хороолол/.test(c.name) ? 700 : 350)); }).sort(function(a, b){ return a.m - b.m; });
       var hit = near.filter(function(z){ return z.b.n === n; }).filter(function(z, i, l){ return i < 2 && z.m <= l[0].m * 2 + 50; }), part = hit.length ? [] : near.filter(function(z){ return z.b.n.indexOf(n) === 0; }).slice(0, 4);
       hit.concat(part).forEach(function(z, i){ add(z.b, c.name + ', ' + z.b.name, r.s + (hit.length ? 0 : 1) + i * .2 + z.m / 1000); });
       if (!hit.length) { var a = add(c, c.name + ', ' + bairLabel(n.toUpperCase().replace(/[A-Z]/g, function(l){ return { A: 'А', B: 'Б', V: 'В', G: 'Г', D: 'Д' }[l] || l; })), r.s + 3, 'Байр нь жагсаалтад алга, хотхоноор нь тэмдэглэнэ'); a.far = true; }
@@ -518,7 +554,7 @@ function find(text, loose){
     if (nums.length === 1 && !sure) {
       var ex = places.num.filter(function(b){ return ok(b) && b.n === nums[0]; });
       if (!ex.length && !plain.length) ex = places.num.filter(function(b){ return ok(b) && b.n.indexOf(nums[0]) === 0; });
-      if (!plain.length || ex.length < 4) ex.forEach(function(b){ var c = around(b, 150); add(b, b.name, plain.length ? 2 : c ? 0 : .1, c ? c.name + ' орчим' : ''); });
+      if (!plain.length || ex.length < 4) ex.forEach(function(b){ var c = around(b, 150); add(b, b.of ? within(b.of, b) : b.name, plain.length ? 2 : c ? 0 : .1, c && !b.of ? c.name + ' орчим' : ''); });
     }
   }
   out.sort(function(a, b){ return a.s - b.s; });
@@ -544,16 +580,40 @@ function suggest(){
   ul.hidden = false; ul.scrollTop = 0; adr.setAttribute('aria-expanded', 'true'); adr.removeAttribute('aria-activedescendant');
   if (was && innerWidth < 900 && adr.scrollIntoView) adr.scrollIntoView({ block: 'start', behavior: 'smooth' });   // гарны дээр жагсаалт багтана
 }
+var orts = $('f-orts'), toot = $('f-toot');
+function split(tail){                                         // «2-р орц 45 тоот» гэж хамт бичсэн бол тусдаа нүдэнд нь хийнэ
+  [[orts, 'орц|orts'], [toot, 'тоот|toot']].forEach(function(f){
+    var m = new RegExp('(\\d+[а-яa-z]?)\\s*(?:-?\\s*[рr])?\\s*(?:' + f[1] + ')', 'i').exec(tail) || new RegExp('(?:' + f[1] + ')\\s*(\\d+[а-яa-z]?)', 'i').exec(tail);
+    if (m) { f[0].value = m[1]; tail = tail.replace(m[0], ' '); }
+  });
+  return tail.replace(/^[\s,.]+|[\s,.]+$/g, '').replace(/\s+/g, ' ');
+}
 function pick(o){
   clearLoc(); shut(); auto = null;
-  adr.value = o.name + ', ' + o.tail; bad('addr', '');
+  var rest = split(o.tail);
+  adr.value = o.name + (rest ? ', ' + rest : ''); bad('addr', '');
   loc = { lat: (47 + (o.y + .5) / 1e4).toFixed(5), lng: (106 + (o.x + .5) / 1e4).toFixed(5), acc: null, by: o.name, whole: o.whole || o.far, far: o.far };
   dist.value = o.k[0]; fillKhoroo(); kho.value = o.k[1]; badDist('');
-  $('open-map').textContent = 'Цэгээ харах'; $('map-ok').disabled = false;
-  attached(o.far ? 'Энэ байр жагсаалтад алга, хотхоны төвөөр тэмдэглэлээ. Орц, тоотоо нэмээрэй. ' : o.whole ? 'Дүүрэг, хороо бөглөгдлөө, шалгаарай. Одоо орц, тоотоо нэмж бичнэ. ' : 'Дүүрэг, хороо бөглөгдлөө, шалгаарай. Одоо байр, орц, тоотоо нэмж бичнэ. ');
+  spot(true);
+  attached('Дүүрэг, хороо бөглөгдлөө, шалгаарай. ' + (o.far ? 'Энэ байр жагсаалтад алга, хотхоны төвөөр тэмдэглэлээ. ' : o.whole || o.has.length ? '' : 'Байрны дугаараа нэрийн ард нэмж бичнэ. '));
   say(CONFIG.DISTRICTS[o.k[0]][0] + ' дүүрэг, ' + o.k[1] + '-р хороо. ' + o.name, true);
-  adr.focus(); adr.setSelectionRange(adr.value.length, adr.value.length);
+  if (o.whole || o.far) { (orts.value ? toot : orts).focus(); return; }
+  if (!o.has.length) { adr.value = o.name + ', ' + rest; adr.focus(); adr.setSelectionRange(o.name.length + 2, o.name.length + 2); return; }
+  buildings(o, rest);
 }
+/* хотхон сонгосон: байруудыг нь дугаараар нь гаргана */
+function buildings(c, rest){
+  var list = $('bld-list'), seen = {}; list.textContent = ''; $('bld-t').textContent = c.name + ': байраа сонгоорой';
+  c.has.forEach(function(b){
+    var label = b.full ? b.name : b.short; if (seen[label]) return; seen[label] = 1;
+    var x = el('button', label.length > 8 ? 'long' : '', label); x.type = 'button'; x.setAttribute('aria-label', b.name);
+    x.addEventListener('click', function(){ pick({ name: within(c, b), y: b.y, x: b.x, k: b.k, whole: true, far: false, tail: rest, has: [] }); });
+    list.appendChild(x);
+  });
+  $('bld').hidden = false; adr.blur(); list.scrollTop = 0; list.firstChild.focus({ preventScroll: true });
+  if ($('bld').scrollIntoView) $('bld').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+}
+$('bld-no').addEventListener('click', function(){ $('bld').hidden = true; adr.value = adr.value.replace(/[,\s]+$/, '') + ', '; adr.focus(); adr.setSelectionRange(adr.value.length, adr.value.length); });
 adr.addEventListener('focus', function(){ loadPlaces().then(suggest).catch(function(){}); });
 adr.addEventListener('input', function(){
   if (loc && loc.by && adr.value.indexOf(loc.by) !== 0) clearLoc();   // сонгосон байраа сольж бичвэл хуучин цэг үлдэхгүй
@@ -606,7 +666,7 @@ function makeMap(){
 function draftMap(){
   function far(){ $('map').classList.toggle('far', map.getZoom() < 14); }
   map.on('zoomend', far); far();
-  $('map').before(el('p', 'draftbar', 'Ноорог: гудамж, байшин энд харагдахгүй, зөвхөн хорооны хил. Амьд сайт дээр бүрэн газрын зураг гарна.'));
+  $('map').before(el('p', 'draftbar', 'Ноорог: таны байршил, гудамж, байшин энд харагдахгүй. daywell.mn дээр бүрэн газрын зураг гарна.'));
   loadKhoroo().then(function(list){ list.forEach(function(k){ L.polygon(rings(k), { color: '#fff', weight: 2, fillColor: ['#cfe0d6', '#e6d9bd', '#d6d9e6', '#e8cfc4', '#cfdfe6'][k[0] % 5], fillOpacity: 1, interactive: false }).addTo(map).bindTooltip(CONFIG.DISTRICTS[k[0]][0] + ' ' + k[1], { permanent: true, direction: 'center', className: 'kh' }); }); });
 }
 function showSpot(){                                          // цэг, эсвэл сонгосон хороо, дүүрэг рүү очно
@@ -618,25 +678,25 @@ function showSpot(){                                          // цэг, эсв�
     if (b.length && !loc) map.fitBounds([].concat.apply([], b));
   }).catch(function(){});
 }
-function openMap(){
+function openMap(from){
   var box = $('mapbox');
   if (box.hidden) {
-    opener = document.activeElement; box.hidden = false; document.documentElement.style.overflow = 'hidden';
+    opener = from; box.hidden = false; document.documentElement.style.overflow = 'hidden';
     rest.forEach(function(e){ e.inert = true; }); $('map-x').focus();
     if (!CONFIG.DRAFT) history.pushState({ map: 1 }, '');     // утасны «буцах» товч хуудсыг биш, зөвхөн зургийг хаана
   }
-  if (!loc) { say(window.L ? TAP : 'Газрын зураг нээж байна'); $('map-ok').disabled = true; }
-  loadMap().then(function(){ if (box.hidden) return; if (!map) makeMap(); if (!loc) say(TAP); showSpot(); })
+  if (!loc) { say(window.L ? tip : 'Газрын зураг нээж байна'); $('map-ok').disabled = true; }
+  loadMap().then(function(){ if (box.hidden) return; if (!map) makeMap(); if (!loc) say(tip); showSpot(); })
     .catch(function(){ say('Газрын зураг нээгдсэнгүй. Хаагаад дүүрэг, хороогоо сонгоорой.'); });
 }
 function hideMap(){
   if ($('mapbox').hidden) return;
   $('mapbox').hidden = true; document.documentElement.style.overflow = ''; rest.forEach(function(e){ e.inert = false; });
-  if (opener && opener.focus) opener.focus();
+  if (opener) (opener.hidden ? $('loc') : opener).focus();
 }
 function closeMap(){ if (!CONFIG.DRAFT && history.state && history.state.map) history.back(); else hideMap(); }
 window.addEventListener('popstate', hideMap);
-$('open-map').addEventListener('click', openMap);
+$('open-map').addEventListener('click', function(){ tip = TAP; openMap(this); });
 $('map-x').addEventListener('click', closeMap); $('map-ok').addEventListener('click', closeMap);
 $('mapbox').addEventListener('click', function(e){ if (e.target === this) closeMap(); });
 document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !$('mapbox').hidden) closeMap(); });
@@ -646,10 +706,14 @@ function validate(){
   $('e-items').textContent = none ? 'Хэдэн кг авахаа сонгоно уу.' : '';
   var p = bad('phone', normPhone($('f-phone').value).length === 8 ? '' : 'Утасны дугаараа 8 оронгоор бичнэ үү.');
   var d = badDist(dist.value === '' ? 'Дүүргээ сонгоно уу.' : !kho.value ? 'Хороогоо сонгоно уу.' : '');
-  var h = bad('addr', a.length >= 2 ? '' : 'Хотхон, байр эсвэл гудамж, тоотоо бичнэ үү.');
+  var h = bad('addr', a.length >= 2 ? '' : 'Хотхон, байр эсвэл гудамжаа бичнэ үү.');
   return (none ? $('q-' + CONFIG.PRODUCTS[0].id) : null) || p || h || d;
 }
 ['phone', 'addr'].forEach(function(id){ $('f-' + id).addEventListener('input', function(){ if ($('e-' + id).textContent) bad(id, ''); }); });
+function unit(){                                               // «, 2-р орц, 45 тоот»
+  var a = orts.value.trim(), b = toot.value.trim();
+  return (a ? ', ' + a + (/орц/i.test(a) ? '' : /\d$/.test(a) ? '-р орц' : ' орц') : '') + (b ? ', ' + b + (/тоот/i.test(b) ? '' : ' тоот') : '');
+}
 function showDone(num, items, ph, addr, hasLoc){
   $('d-num').textContent = 'Дугаар: ' + num;
   $('d-what').textContent = items;
@@ -666,7 +730,7 @@ form.addEventListener('submit', function(ev){
   if (b) { b.focus(); return; }
   if ($('f-web').value) return;                              // спам хавх
   var items = chosen().map(function(p){ return p.name + ' ' + kg(p) + ' кг'; }).join(', ');
-  var ph = normPhone($('f-phone').value), addr = CONFIG.DISTRICTS[+dist.value][0] + ' дүүрэг, ' + kho.value + '-р хороо, ' + adr.value.replace(/\s+/g, ' ').replace(/[,\s]+$/, '').trim();
+  var ph = normPhone($('f-phone').value), addr = CONFIG.DISTRICTS[+dist.value][0] + ' дүүрэг, ' + kho.value + '-р хороо, ' + adr.value.replace(/\s+/g, ' ').replace(/[,\s]+$/, '').trim() + unit();
   var map = loc ? ' Байршил: https://www.google.com/maps?q=' + loc.lat + ',' + loc.lng + (loc.by ? ' (жагсаалтаас сонгосон: ' + loc.by + (loc.far ? ', хотхоны төв' : '') + ')' : loc.acc == null ? ' (газрын зураг дээр зоосон)' : ' (' + loc.acc + ' м орчим нарийвчлалтай)') : '';
   if (CONFIG.DRAFT) { showDone('жишээ', items, ph, addr, !!loc); return; }
   /* сервер 15 минутын дотор ижил утас + ижил жагсаалтыг нэг захиалга гэж үздэг: хаягаа зассан бол шинээр бүртгүүлнэ */
