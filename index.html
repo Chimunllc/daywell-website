@@ -10,6 +10,11 @@
 <meta property="og:title" content="Daywell · Хөлдөөсөн бууз, банш, хуушуур, котлет">
 <meta property="og:description" content="Хэдэн кг авахаа сонгоод, утас, хаягаа бичээд захиална.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://daywell.mn/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Хөлдөөсөн бууз, банш, хуушуур, котлет, Daywell">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f6f1e7">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -124,8 +129,22 @@ input:focus,select:focus,textarea:focus{border-color:var(--green)}
 .row .pic img{object-fit:cover}
 .row b{display:block;font-weight:600;font-size:18px;line-height:1.3}
 .row small{display:block;color:var(--muted);font-size:15px;line-height:1.35}
-@media(max-width:359px){.row{grid-template-columns:minmax(0,1fr) 140px}.row .pic{display:none}}
+@media(max-width:359px){.row{grid-template-columns:minmax(0,1fr) 140px}.row .pic{display:none}.head{display:block}}
 .qty{display:grid;grid-template-columns:46px 48px 46px}
+/* багцтай бүтээгдэхүүн: нэг товшоод сонгоно */
+.row.wide{display:block}
+.head{display:grid;grid-template-columns:68px minmax(0,1fr);gap:12px;align-items:center;margin-bottom:9px}
+.packs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.packs button{min-height:78px;padding:9px 2px 8px;background:#fff;border:1px solid #b9b1a1;border-radius:4px;color:var(--ink);font:500 16px/1.3 "Golos",sans-serif;cursor:pointer;touch-action:manipulation}
+.packs b{font-size:19px}
+.packs span,.packs small{display:block;white-space:nowrap}
+.packs small{font-size:13px}
+.packs button:hover{background:var(--soft)}
+.packs button[aria-pressed=true]{background:var(--green);border-color:var(--green)}
+.packs button[aria-pressed=true],.packs button[aria-pressed=true] *{color:#fff}
+.more .plain{margin:0;min-height:40px}
+.other{display:grid;grid-template-columns:140px minmax(0,1fr);gap:12px;align-items:center;padding-bottom:4px}
+.other p{font-size:15px;line-height:1.4;color:var(--muted)}
 .qty button{height:46px;border:1px solid #b9b1a1;background:#fff;color:var(--deep);font-size:24px;line-height:1;font-family:inherit;cursor:pointer;touch-action:manipulation;padding:0}
 .qty button:first-child{border-radius:4px 0 0 4px}
 .qty button:last-child{border-radius:0 4px 4px 0}
@@ -178,7 +197,7 @@ footer a{color:#fff}
     <div class="card">
       <form id="form" novalidate>
         <div role="group" aria-labelledby="l-items">
-          <p class="lab" id="l-items">Хэдэн кг авах вэ?</p>
+          <p class="lab" id="l-items">Юу, хэдэн кг авах вэ?</p>
           <div id="rows"></div>
           <p class="err" id="e-items" role="alert"></p>
         </div>
@@ -208,7 +227,7 @@ footer a{color:#fff}
         <p id="sum" role="status"></p>
         <button class="btn" id="send" type="submit">Захиалах</button>
         <p class="err" id="e-send" role="alert"></p>
-        <p class="fine">Бид залгаж үнэ, хүргэх өдрийг хэлнэ. Захиалах дарснаар утас, хаяг, байршлаа энэ захиалгад ашиглахыг зөвшөөрнө.</p>
+        <p class="fine">Бид залгаж захиалгыг батлаад, хүргэлтийн нөхцөл, өдрийг хэлнэ. Захиалах дарснаар утас, хаяг, байршлаа энэ захиалгад ашиглахыг зөвшөөрнө.</p>
       </form>
       <div id="done" tabindex="-1" hidden>
         <p id="d-draft" hidden><span class="need">Ноорог: захиалга хаашаа ч илгээгдээгүй. Амьд сайт дээр ингэж харагдана.</span></p>
@@ -280,9 +299,11 @@ var CONFIG = {
   TILES: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
   TILES_BY: '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>',
   /* шинэ бүтээгдэхүүн нэмэх: доор нэг мөр нэмнэ. art = зургийн нэр (#a-…), photo = 'img/….webp' байвал гар зургийн оронд гарна.
-     price = 1 кг-ийн үнэ (₮). unsure: true = үнэ батлагдаагүй, амьд сайтад гарахгүй. */
+     price = 1 кг-ийн үнэ (₮). unsure: true = үнэ батлагдаагүй, амьд сайтад гарахгүй.
+     packs = нэг товшоод сонгох багц [кг, үнэ], багаас их рүү. Өөр хэмжээ авбал хүрсэн багцынхаа 1 кг-ийн үнээр бодно:
+     5 кг-аас 34,000₮, 10 кг-аас 33,000₮. Тиймээс их авсан хүн хэзээ ч багцаасаа үнэтэй авахгүй. */
   PRODUCTS: [
-    { id: 'buuz', name: 'Бууз', price: null, unsure: false, photo: '' },
+    { id: 'buuz', name: 'Бууз', price: 35000, packs: [[3, 105000], [5, 170000], [10, 330000]], unsure: false, photo: '' },
     { id: 'bansh', name: 'Банш', price: null, unsure: false, photo: '' },
     { id: 'huushuur', name: 'Хуушуур', price: null, unsure: false, photo: '' },
     { id: 'kotlet', name: 'Котлет', price: null, unsure: false, photo: '' }
@@ -296,6 +317,9 @@ function el(tag, cls, text){ var e = document.createElement(tag); if (cls) e.cla
 function money(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',') + '₮'; }
 function priced(p){ return p.price != null && (CONFIG.DRAFT || !p.unsure); }
 function kg(p){ var n = Math.round(+$('q-' + p.id).value); return n > 0 ? Math.min(n, 5000) : 0; }
+function rate(p, k){ return (p.packs || []).reduce(function(v, x){ return k >= x[0] ? x[1] / x[0] : v; }, p.price); }
+function cost(p){ return kg(p) * rate(p, kg(p)); }
+function isPack(p){ return (p.packs || []).some(function(x){ return x[0] === kg(p); }); }
 function chosen(){ return CONFIG.PRODUCTS.filter(function(p){ return kg(p) > 0; }); }
 function normPhone(v){ var d = v.replace(/\D/g, ''); return d.length === 11 && d.indexOf('976') === 0 ? d.slice(3) : d; }
 
@@ -304,7 +328,7 @@ CONFIG.PRODUCTS.forEach(function(p){
   var r = el('div', 'row'), pic = el('div', 'pic'), l = el('label'), q = el('div', 'qty'), inp = el('input'), m = el('button', '', '\u2212'), n = el('button', '', '+'), pr = el('small');
   if (p.photo) { var im = el('img'); im.src = p.photo; im.alt = ''; pic.appendChild(im); } else pic.innerHTML = ART[p.id];
   l.htmlFor = inp.id = 'q-' + p.id; l.appendChild(el('b', '', p.name));
-  if (priced(p)) pr.textContent = money(p.price) + ' / кг';
+  if (priced(p) && !p.packs) pr.textContent = money(p.price) + ' / кг';
   if (CONFIG.DRAFT && (p.price == null || p.unsure)) { if (pr.textContent) pr.appendChild(document.createTextNode(' ')); pr.appendChild(el('span', 'need', p.price == null ? 'үнэ бөглөөгүй' : 'батлаагүй')); }
   if (pr.childNodes.length) l.appendChild(pr);
   inp.type = 'number'; inp.inputMode = 'numeric'; inp.min = 0; inp.max = 5000; inp.step = 1; inp.value = 0;
@@ -313,12 +337,41 @@ CONFIG.PRODUCTS.forEach(function(p){
   m.addEventListener('click', function(){ step(-1); }); n.addEventListener('click', function(){ step(1); });
   inp.addEventListener('input', total); inp.addEventListener('focus', function(){ inp.select(); });
   inp.addEventListener('blur', function(){ inp.value = kg(p); });
-  q.append(m, inp, n); r.append(pic, l, q); $('rows').appendChild(r);
+  q.append(m, inp, n);
+  if (p.packs) packRow(p, r, pic, l, q, inp); else r.append(pic, l, q);
+  $('rows').appendChild(r);
 });
+/* үнэ нь тавигдаагүй бүтээгдэхүүнийг нэг мөрөөр хэлнэ */
+(function(){ var n = CONFIG.PRODUCTS.filter(function(p){ return !priced(p); }).map(function(p){ return p.name; }).join(', '); if (n) $('rows').after(el('p', 'fine', n.charAt(0) + n.slice(1).toLowerCase() + ': үнийг залгаж хэлнэ.')); })();
+function packRow(p, r, pic, l, q, inp){
+  var head = el('div', 'head'), box = el('div', 'packs'), more = el('div', 'more'), b = el('button', 'plain', 'Өөр хэмжээ'), o = el('div', 'other'), say = el('p');
+  l.removeAttribute('for'); inp.setAttribute('aria-label', p.name + ', кг');
+  box.setAttribute('role', 'group'); box.setAttribute('aria-label', p.name + ' багц'); say.setAttribute('role', 'status');
+  p.packs.forEach(function(x){
+    var a = el('button'); a.type = 'button';
+    a.append(el('b', '', x[0] + ' кг'), ' ', el('span', '', money(x[1])), ' ', el('small', '', money(x[1] / x[0]) + ' / кг'));
+    a.addEventListener('click', function(){ inp.value = kg(p) === x[0] && o.hidden ? 0 : x[0]; o.hidden = true; b.hidden = false; total(); });
+    box.append(a);
+  });
+  b.type = 'button'; o.hidden = true;
+  b.addEventListener('click', function(){ o.hidden = false; b.hidden = true; if (!kg(p)) inp.value = 1; total(); inp.previousSibling.focus({ preventScroll: true }); });
+  p.paint = function(){
+    p.packs.forEach(function(x, i){ box.children[i].setAttribute('aria-pressed', o.hidden && kg(p) === x[0]); });
+    say.textContent = kg(p) ? money(cost(p)) + ' (' + money(rate(p, kg(p))) + ' / кг)' : '';
+  };
+  o.append(q, say); more.append(b, o); head.append(pic, l); r.className = 'row wide'; r.append(head, box, more);
+}
+function sumText(){                                            // «Нийт 5 кг, 170,000₮». Үнэгүй бүтээгдэхүүн орвол зөвхөн мэдэгдэж буй дүнг хэлнэ
+  var c = chosen(), k = c.reduce(function(s, p){ return s + kg(p); }, 0), pr = c.filter(priced);
+  if (!k) return '';
+  if (!pr.length) return 'Нийт ' + k + ' кг. Үнийг залгаж хэлнэ.';
+  var m = money(pr.reduce(function(s, p){ return s + cost(p); }, 0));
+  return pr.length === c.length ? 'Нийт ' + k + ' кг, ' + m : 'Нийт ' + k + ' кг. ' + pr.map(function(p){ return p.name; }).join(', ') + ' ' + m + ', бусдын үнийг залгаж хэлнэ.';
+}
 function total(){
-  var c = chosen(), k = c.reduce(function(s, p){ return s + kg(p); }, 0);
-  var all = c.length > 0 && c.every(priced);
-  $('sum').textContent = !k ? '' : 'Нийт ' + k + ' кг' + (all ? ', ' + money(c.reduce(function(s, p){ return s + kg(p) * p.price; }, 0)) : '');
+  var k = chosen().length;
+  CONFIG.PRODUCTS.forEach(function(p){ if (p.paint) p.paint(); });
+  $('sum').textContent = sumText();
   if (k) $('e-items').textContent = '';
 }
 
@@ -329,7 +382,7 @@ function total(){
   ['Орц', 'Бууз: 100% үхрийн мах, гараар хэрчсэн.', 'банш, хуушуур, котлет бөглөөгүй'],
   ['Хүргэлт', CONFIG.DELIVERY, 'үнэ, өдөр бөглөөгүй'],
   ['Төлбөр', 'Дансаар төлнө. Дансны дугаарыг захиалга батлахдаа өгнө.'],
-  ['Ресторан, байгууллага', 'Их хэмжээний захиалга мөн авна. Хэрэгтэй кг-аа тоогоор бичээд захиалаарай.'],
+  ['Ресторан, байгууллага', 'Их хэмжээний захиалга мөн авна. Бууз бол «Өөр хэмжээ» дээр дараад кг-аа тоогоор бичээрэй.'],
   ['Харшил', 'Бууз, банш, хуушуур гурилтай. Харшилтай бол бидэнд залгахад нь эсвэл чатаар хэлээрэй.']
 ].forEach(function(x){
   if (!x[1] && !CONFIG.DRAFT) return;
@@ -707,7 +760,7 @@ function validate(){
   var p = bad('phone', normPhone($('f-phone').value).length === 8 ? '' : 'Утасны дугаараа 8 оронгоор бичнэ үү.');
   var d = badDist(dist.value === '' ? 'Дүүргээ сонгоно уу.' : !kho.value ? 'Хороогоо сонгоно уу.' : '');
   var h = bad('addr', a.length >= 2 ? '' : 'Хотхон, байр эсвэл гудамжаа бичнэ үү.');
-  return (none ? $('q-' + CONFIG.PRODUCTS[0].id) : null) || p || h || d;
+  return (none ? $('rows').querySelector('.packs button, input') : null) || p || h || d;
 }
 ['phone', 'addr'].forEach(function(id){ $('f-' + id).addEventListener('input', function(){ if ($('e-' + id).textContent) bad(id, ''); }); });
 function unit(){                                               // «, 2-р орц, 45 тоот»
@@ -716,9 +769,9 @@ function unit(){                                               // «, 2-р ор�
 }
 function showDone(num, items, ph, addr, hasLoc){
   $('d-num').textContent = 'Дугаар: ' + num;
-  $('d-what').textContent = items;
+  $('d-what').textContent = items + '.';
   $('d-addr').textContent = addr + (hasLoc ? ' (байршилтай)' : '');
-  $('d-next').textContent = 'Бид ' + ph + ' дугаар руу залгаж үнэ, хүргэх өдрийг хэлнэ.';
+  $('d-next').textContent = 'Бид ' + ph + ' дугаар руу залгаж захиалгыг батлаад, хүргэх өдрийг хэлнэ.';
   $('d-draft').hidden = !CONFIG.DRAFT;
   form.hidden = true; $('done').hidden = false; $('done').focus({ preventScroll: true });
   $('done').scrollIntoView({ block: 'center' });
@@ -729,7 +782,7 @@ form.addEventListener('submit', function(ev){
   var b = validate();
   if (b) { b.focus(); return; }
   if ($('f-web').value) return;                              // спам хавх
-  var items = chosen().map(function(p){ return p.name + ' ' + kg(p) + ' кг'; }).join(', ');
+  var items = chosen().map(function(p){ return p.name + ' ' + kg(p) + ' кг' + (isPack(p) ? ' багц' : '') + (priced(p) ? ', ' + money(cost(p)) : ''); }).join('; '), sum = sumText();
   var ph = normPhone($('f-phone').value), addr = CONFIG.DISTRICTS[+dist.value][0] + ' дүүрэг, ' + kho.value + '-р хороо, ' + adr.value.replace(/\s+/g, ' ').replace(/[,\s]+$/, '').trim() + unit();
   var map = loc ? ' Байршил: https://www.google.com/maps?q=' + loc.lat + ',' + loc.lng + (loc.by ? ' (жагсаалтаас сонгосон: ' + loc.by + (loc.far ? ', хотхоны төв' : '') + ')' : loc.acc == null ? ' (газрын зураг дээр зоосон)' : ' (' + loc.acc + ' м орчим нарийвчлалтай)') : '';
   if (CONFIG.DRAFT) { showDone('жишээ', items, ph, addr, !!loc); return; }
@@ -738,7 +791,7 @@ form.addEventListener('submit', function(ev){
   if (last && last.ph === ph && last.items === items && last.addr !== addr + map) pack = 'Хаяг зассан: ' + items;
   /* 120 тэмдэгтээс урт жагсаалт тайрагдахгүйн тулд тайлбарт бүтнээр нь давхар явна */
   var data = { source: 'maestro-site', name: 'Daywell захиалга', phone: ph, lineName: 'Daywell', packageName: pack, venue: addr,
-    note: 'daywell.mn сайтаас.' + map + (pack.length > 120 ? ' ' + items : ''), website: '' };
+    note: 'daywell.mn сайтаас. ' + sum.replace(/\.?$/, '.') + map + (pack.length > 120 ? ' ' + items : ''), website: '' };
   var btn = $('send'); btn.disabled = true; btn.textContent = 'Илгээж байна';
   var ctl = new AbortController(), timer = setTimeout(function(){ ctl.abort(); }, 15000);
   fetch(CONFIG.ORDER_URL, { method: 'POST', signal: ctl.signal, headers: { 'Content-Type': 'application/json', 'Prefer': 'params=single-object' }, body: JSON.stringify(data) })
@@ -759,7 +812,8 @@ form.addEventListener('submit', function(ev){
     .then(function(){ clearTimeout(timer); btn.disabled = false; btn.textContent = 'Захиалах'; });
 });
 $('again').addEventListener('click', function(){
-  CONFIG.PRODUCTS.forEach(function(p){ $('q-' + p.id).value = 0; }); total();
+  CONFIG.PRODUCTS.forEach(function(p){ $('q-' + p.id).value = 0; });
+  document.querySelectorAll('.other').forEach(function(o){ o.hidden = true; o.previousSibling.hidden = false; }); total();
   $('done').hidden = true; form.hidden = false; form.scrollIntoView({ block: 'center' });
 });
 
