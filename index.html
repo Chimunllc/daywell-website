@@ -33,7 +33,7 @@ p{margin:0}
 .wrap{max-width:1120px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
 section{padding:48px 0}
 :focus-visible{outline:3px solid var(--sun);outline-offset:2px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;border:2px solid var(--green);border-radius:4px;background:var(--green);color:#fff;font:600 17px/1.2 inherit;font-family:inherit;text-align:center;text-decoration:none;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;border:2px solid var(--green);border-radius:4px;background:var(--green);color:#fff;font-size:17px;line-height:1.2;font-weight:600;font-family:inherit;text-align:center;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--deep);border-color:var(--deep)}
 
 /* бөглөөгүй хэсгийн тэмдэг: зөвхөн ноорогт */
@@ -61,9 +61,18 @@ section{padding:48px 0}
 }
 .lab{display:block;margin:0 0 7px;font-weight:600;color:var(--deep)}
 .f{margin-top:16px}
-input,textarea{width:100%;min-height:50px;padding:11px 13px;font:inherit;color:var(--ink);background:#fff;border:1px solid #b9b1a1;border-radius:4px}
-textarea{height:76px;resize:vertical;display:block}
-input:focus,textarea:focus{border-color:var(--green)}
+input,select,textarea{width:100%;min-height:50px;padding:11px 13px;font:inherit;color:var(--ink);background:#fff;border:1px solid #b9b1a1;border-radius:4px}
+select{appearance:none;-webkit-appearance:none;padding-right:34px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231f6f5c' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 13px center;text-overflow:ellipsis}
+select:disabled{opacity:.55}
+.two{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:10px;margin-bottom:10px}
+.loc{display:block;width:100%;min-height:50px;margin-bottom:6px;padding:10px 14px;background:transparent;border:2px solid var(--green);border-radius:4px;color:var(--green);font-family:inherit;font-size:17px;font-weight:600;line-height:1.25;cursor:pointer}
+.loc:hover{background:var(--soft)}
+.loc:disabled{opacity:.6;cursor:default}
+.hint{margin:0 0 12px;font-size:15px;line-height:1.4;color:var(--muted)}
+.hint.ok{color:var(--green);font-weight:500}
+.hint button{padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+input:focus,select:focus,textarea:focus{border-color:var(--green)}
 [aria-invalid=true]{border-color:var(--bad)}
 .err{color:var(--bad);font-size:16px;margin-top:6px}
 .err:empty{display:none}
@@ -133,18 +142,31 @@ footer a{color:#fff}
           <p class="err" id="e-items" role="alert"></p>
         </div>
         <div class="f"><label class="lab" for="f-phone">Утас</label><input id="f-phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="16" placeholder="8 оронтой дугаар" aria-describedby="e-phone"><p class="err" id="e-phone"></p></div>
-        <div class="f"><label class="lab" for="f-addr">Хаяг</label><textarea id="f-addr" autocomplete="street-address" maxlength="200" placeholder="Дүүрэг, хороо, байр, орц, тоот" aria-describedby="e-addr"></textarea><p class="err" id="e-addr"></p></div>
+        <div class="f" role="group" aria-labelledby="l-addr">
+          <p class="lab" id="l-addr">Хүргүүлэх хаяг</p>
+          <button class="loc" id="loc" type="button">Байршлаар бөглөх</button>
+          <p class="hint" id="loc-hint" role="status"></p>
+          <div class="two">
+            <div><label class="sr" for="f-dist">Дүүрэг</label><select id="f-dist" aria-describedby="e-dist"></select></div>
+            <div><label class="sr" for="f-khoroo">Хороо</label><select id="f-khoroo" aria-describedby="e-dist"></select></div>
+          </div>
+          <p class="err" id="e-dist" style="margin:0 0 10px"></p>
+          <label class="sr" for="f-addr">Байр эсвэл гудамж, орц, тоот</label>
+          <input id="f-addr" autocomplete="address-line1" maxlength="120" placeholder="Байр эсвэл гудамж, орц, тоот" aria-describedby="e-addr">
+          <p class="err" id="e-addr"></p>
+        </div>
         <div class="hp" aria-hidden="true"><label for="f-web">Вэбсайт</label><input id="f-web" tabindex="-1" autocomplete="off"></div>
         <p id="sum" role="status"></p>
         <button class="btn" id="send" type="submit">Захиалах</button>
         <p class="err" id="e-send" role="alert"></p>
-        <p class="fine">Бид залгаж үнэ, хүргэх өдрийг хэлнэ. Захиалах дарснаар утас, хаягаа энэ захиалгад ашиглахыг зөвшөөрнө.</p>
+        <p class="fine">Бид залгаж үнэ, хүргэх өдрийг хэлнэ. Захиалах дарснаар утас, хаяг, байршлаа энэ захиалгад ашиглахыг зөвшөөрнө.</p>
       </form>
       <div id="done" tabindex="-1" hidden>
         <p id="d-draft" hidden><span class="need">Ноорог: захиалга хаашаа ч илгээгдээгүй. Амьд сайт дээр ингэж харагдана.</span></p>
         <h2>Захиалга бүртгэгдлээ</h2>
         <p class="num" id="d-num"></p>
         <p id="d-what"></p>
+        <p id="d-addr"></p>
         <p id="d-next"></p>
         <p>Захиалга төлбөр төлөгдсөнөөр баталгаажна.</p>
         <button class="plain" id="again" type="button">Дахин захиалах</button>
@@ -166,7 +188,7 @@ footer a{color:#fff}
     <div class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -185 952 255" role="img" aria-label="Daywell"><g fill="none" stroke-width="24" stroke-linecap="round"><path d="M116.48 -150.17A83 83 0 0 1 151.61 -130.7" stroke="#F7A84F"/><path d="M174.37 -94.27A83 83 0 0 1 163.54 -23.19" stroke="#FFFFFF"/><path d="M130.95 4.81A83 83 0 0 1 59.05 4.81" stroke="#FFFFFF"/><path d="M26.46 -23.19A83 83 0 0 1 12.51 -60.84" stroke="#FFFFFF"/><path d="M18.98 -103.32A83 83 0 0 1 73.52 -150.17" stroke="#FFFFFF"/></g><g transform="translate(228 0)"><g fill="none" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" stroke="#FFFFFF"><circle cx="50" cy="-50" r="39"/><path d="M89 -154V-11"/><circle cx="164" cy="-50" r="39"/><path d="M203 -89V-11"/><path d="M235 -89L282 -10M313 -89L263 39"/></g><g fill="none" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" stroke="#BFE3D3"><path d="M351 -89L383 -11L415 -72L447 -11L479 -89"/><path d="M511 -50H589A39 39 0 1 0 579.88 -24.93"/><path d="M625 -154V-11"/><path d="M673 -154V-11"/></g></g></svg></div>
     <p id="contact"></p>
     <p>Зургууд гар зураг, бүтээгдэхүүний гэрэл зураг биш.</p>
-    <p id="track" hidden>Сайт Facebook, Google-ийн хэмжилт ашигладаг: хэдэн хүн орж, аль товчийг дарсныг тоолно. Таны утас, хаяг тэдэнд очихгүй.</p>
+    <p id="track" hidden>Сайт Facebook, Google-ийн хэмжилт ашигладаг: хэдэн хүн орж, аль товчийг дарсныг тоолно. Таны утас, хаяг, байршил тэдэнд очихгүй.</p>
     <p>© 2026 Daywell, Чимун ХХК</p>
   </div>
 </footer>
@@ -187,6 +209,9 @@ var CONFIG = {
   GA4_ID: 'G-78Q6LEDXHL',
   STORE: null,                               // хадгалах хугацаа, жишээ '-18 хэмд 3 сар'
   DELIVERY: null,                            // хүргэлтийн үнэ, өдөр
+  /* дүүрэг, хорооны тоо. ҮСХ-ны кодын жагсаалт (2025): 9 дүүрэг, 204 хороо. Дараалал нь khoroo.json-той ижил байх ёстой. */
+  DISTRICTS: [['Баянгол', 34], ['Баянзүрх', 43], ['Сонгинохайрхан', 43], ['Сүхбаатар', 20], ['Хан-Уул', 25], ['Чингэлтэй', 24], ['Налайх', 8], ['Багануур', 5], ['Багахангай', 2]],
+  KHOROO_URL: 'khoroo.json',                 // хорооны хил: зөвхөн «Байршлаар бөглөх» дарахад татна
   /* шинэ бүтээгдэхүүн нэмэх: доор нэг мөр нэмнэ. art = зургийн нэр (#a-…), photo = 'img/….webp' байвал гар зургийн оронд гарна.
      price = 1 кг-ийн үнэ (₮). unsure: true = үнэ батлагдаагүй, амьд сайтад гарахгүй. */
   PRODUCTS: [
@@ -266,18 +291,81 @@ function track(name, std, params){ try { if (window.fbq) window.fbq(std ? 'track
 
 /* ---------- Захиалга ---------- */
 var form = $('form'), last = null;
+var dist = $('f-dist'), kho = $('f-khoroo'), loc = null;      // loc = {lat, lng, acc}
+dist.append(new Option('Дүүрэг', ''));
+CONFIG.DISTRICTS.forEach(function(x, i){ dist.append(new Option(x[0], i)); });
+function fillKhoroo(){
+  kho.textContent = ''; kho.append(new Option('Хороо', ''));
+  var n = dist.value === '' ? 0 : CONFIG.DISTRICTS[+dist.value][1];
+  for (var i = 1; i <= n; i++) kho.append(new Option(i + '-р хороо', i));
+  kho.disabled = !n;
+}
+fillKhoroo();
+dist.addEventListener('change', function(){ fillKhoroo(); badDist(''); });
+kho.addEventListener('change', function(){ badDist(''); });
+function badDist(msg){
+  $('e-dist').textContent = msg;
+  [dist, kho].forEach(function(f){ if (msg && !f.value) f.setAttribute('aria-invalid', 'true'); else f.removeAttribute('aria-invalid'); });
+  return msg ? (dist.value === '' ? dist : kho) : null;
+}
+
+/* ---------- Байршил: зөвхөн товч дарахад асууна. Хороог энэ төхөөрөмж дээр бодно, гадны үйлчилгээ рүү явахгүй ---------- */
+var HINT = 'Хүргүүлэх газраа байгаа бол дараарай. Байршил захиалгад хавсарна.';
+function hint(text, ok){ var h = $('loc-hint'); h.textContent = text; h.className = 'hint' + (ok ? ' ok' : ''); return h; }
+hint(HINT);
+function findKhoroo(list, lat, lng){
+  var X = (lng - 106) * 1e5, Y = (lat - 47) * 1e5;
+  for (var k = 0; k < list.length; k++) {
+    var rings = list[k][2], inside = false;
+    for (var r = 0; r < rings.length; r++) {
+      var q = rings[r], pts = [], x = 0, y = 0, i, j;
+      for (i = 0; i < q.length; i += 2) { x += q[i]; y += q[i + 1]; pts.push([x, y]); }
+      for (i = 0, j = pts.length - 1; i < pts.length; j = i++) {
+        if ((pts[i][1] > Y) !== (pts[j][1] > Y) && X < (pts[j][0] - pts[i][0]) * (Y - pts[i][1]) / (pts[j][1] - pts[i][1]) + pts[i][0]) inside = !inside;
+      }
+    }
+    if (inside) return [list[k][0], list[k][1]];
+  }
+  return null;
+}
+function loadKhoroo(){ return window.KHOROO ? Promise.resolve(window.KHOROO) : fetch(CONFIG.KHOROO_URL).then(function(r){ if (!r.ok) throw new Error('khoroo'); return r.json(); }).then(function(x){ return (window.KHOROO = x); }); }
+function locBusy(on){ $('loc').disabled = on; $('loc').textContent = on ? 'Байршил тодорхойлж байна' : 'Байршлаар бөглөх'; }
+function gotLoc(lat, lng, acc, demo){
+  loc = { lat: lat.toFixed(5), lng: lng.toFixed(5), acc: Math.round(acc) };
+  function done(hit){
+    if (hit) { dist.value = hit[0]; fillKhoroo(); kho.value = hit[1]; badDist(''); }
+    var h = hint((hit ? 'Байршил хавсарлаа. Дүүрэг, хороо зөв эсэхийг шалгаарай. ' : 'Байршил хавсарлаа. Дүүрэг, хороогоо сонгоорой. '), true);
+    if (demo) h.append(el('span', 'need', 'жишээ байршил'), ' ');
+    var x = el('button', '', 'Байршил хасах'); x.type = 'button';
+    x.addEventListener('click', function(){ loc = null; hint(HINT); $('loc').focus(); });
+    h.append(x); locBusy(false);
+  }
+  if (acc > 1000) { done(null); return; }                     // хэт бүдүүн байршлаар хороо таахгүй
+  loadKhoroo().then(function(list){ done(findKhoroo(list, lat, lng)); }).catch(function(){ done(null); });
+}
+$('loc').addEventListener('click', function(){
+  function fail(){
+    if (CONFIG.DRAFT) { gotLoc(47.91722, 106.90630, 20, true); return; }   // ноорогийн цонх байршил өгдөггүй: жишээ цэг
+    locBusy(false); hint('Байршил авч чадсангүй. Дүүрэг, хороогоо сонгоорой.');
+  }
+  if (!navigator.geolocation) { fail(); return; }
+  locBusy(true);
+  navigator.geolocation.getCurrentPosition(function(p){ gotLoc(p.coords.latitude, p.coords.longitude, p.coords.accuracy); }, fail, { enableHighAccuracy: true, timeout: 12000, maximumAge: 60000 });
+});
 function bad(id, msg){ var f = $('f-' + id); $('e-' + id).textContent = msg; if (msg) f.setAttribute('aria-invalid', 'true'); else f.removeAttribute('aria-invalid'); return msg ? f : null; }
 function validate(){
   var none = !chosen().length, a = $('f-addr').value.trim();
   $('e-items').textContent = none ? 'Хэдэн кг авахаа сонгоно уу.' : '';
   var p = bad('phone', normPhone($('f-phone').value).length === 8 ? '' : 'Утасны дугаараа 8 оронгоор бичнэ үү.');
-  var h = bad('addr', a.length >= 5 ? '' : 'Хаягаа бичнэ үү.');
-  return (none ? $('q-' + CONFIG.PRODUCTS[0].id) : null) || p || h;
+  var d = badDist(dist.value === '' ? 'Дүүргээ сонгоно уу.' : !kho.value ? 'Хороогоо сонгоно уу.' : '');
+  var h = bad('addr', a.length >= 2 ? '' : 'Байр эсвэл гудамж, тоотоо бичнэ үү.');
+  return (none ? $('q-' + CONFIG.PRODUCTS[0].id) : null) || p || d || h;
 }
 ['phone', 'addr'].forEach(function(id){ $('f-' + id).addEventListener('input', function(){ if ($('e-' + id).textContent) bad(id, ''); }); });
-function showDone(num, items, ph){
+function showDone(num, items, ph, addr, hasLoc){
   $('d-num').textContent = 'Дугаар: ' + num;
   $('d-what').textContent = items;
+  $('d-addr').textContent = addr + (hasLoc ? ' (байршилтай)' : '');
   $('d-next').textContent = 'Бид ' + ph + ' дугаар руу залгаж үнэ, хүргэх өдрийг хэлнэ.';
   $('d-draft').hidden = !CONFIG.DRAFT;
   form.hidden = true; $('done').hidden = false; $('done').focus({ preventScroll: true });
@@ -290,14 +378,15 @@ form.addEventListener('submit', function(ev){
   if (b) { b.focus(); return; }
   if ($('f-web').value) return;                              // спам хавх
   var items = chosen().map(function(p){ return p.name + ' ' + kg(p) + ' кг'; }).join(', ');
-  var ph = normPhone($('f-phone').value), addr = $('f-addr').value.replace(/\s+/g, ' ').trim();
-  if (CONFIG.DRAFT) { showDone('жишээ', items, ph); return; }
+  var ph = normPhone($('f-phone').value), addr = CONFIG.DISTRICTS[+dist.value][0] + ' дүүрэг, ' + kho.value + '-р хороо, ' + $('f-addr').value.replace(/\s+/g, ' ').trim();
+  var map = loc ? ' Байршил: https://www.google.com/maps?q=' + loc.lat + ',' + loc.lng + ' (' + loc.acc + ' м орчим нарийвчлалтай)' : '';
+  if (CONFIG.DRAFT) { showDone('жишээ', items, ph, addr, !!loc); return; }
   /* сервер 15 минутын дотор ижил утас + ижил жагсаалтыг нэг захиалга гэж үздэг: хаягаа зассан бол шинээр бүртгүүлнэ */
   var pack = items;
-  if (last && last.ph === ph && last.items === items && last.addr !== addr) pack = 'Хаяг зассан: ' + items;
+  if (last && last.ph === ph && last.items === items && last.addr !== addr + map) pack = 'Хаяг зассан: ' + items;
   /* 120 тэмдэгтээс урт жагсаалт тайрагдахгүйн тулд тайлбарт бүтнээр нь давхар явна */
   var data = { source: 'maestro-site', name: 'Daywell захиалга', phone: ph, lineName: 'Daywell', packageName: pack, venue: addr,
-    note: 'daywell.mn сайтаас.' + (pack.length > 120 ? ' ' + items : ''), website: '' };
+    note: 'daywell.mn сайтаас.' + map + (pack.length > 120 ? ' ' + items : ''), website: '' };
   var btn = $('send'); btn.disabled = true; btn.textContent = 'Илгээж байна';
   var ctl = new AbortController(), timer = setTimeout(function(){ ctl.abort(); }, 15000);
   fetch(CONFIG.ORDER_URL, { method: 'POST', signal: ctl.signal, headers: { 'Content-Type': 'application/json', 'Prefer': 'params=single-object' }, body: JSON.stringify(data) })
@@ -306,9 +395,9 @@ form.addEventListener('submit', function(ev){
       var x = res.x;
       /* ⛔ серверээс дугаар ирээгүй бол «бүртгэгдлээ» гэж ХЭЗЭЭ Ч хэлэхгүй */
       if (!res.ok || x.ok !== true || !x.number) { var e = new Error('no'); e.why = res.ok && x.ok === false && x.reason ? x.reason : ''; throw e; }
-      last = { ph: ph, items: items, addr: addr };
+      last = { ph: ph, items: items, addr: addr + map };
       track('Lead', true, { content_name: 'order' });
-      showDone(x.number, items, ph);
+      showDone(x.number, items, ph, addr, !!loc);
     })
     .catch(function(e){
       var box = $('e-send');
