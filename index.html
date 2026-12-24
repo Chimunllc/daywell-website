@@ -97,8 +97,8 @@ select:disabled{opacity:.55}
 .hint button{white-space:nowrap;padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .find{position:relative}
 #bld{margin:4px 0 12px}
-#bld p{margin:0 0 8px;font-weight:600;color:var(--deep)}
-#bld div{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px;max-height:218px;overflow-y:auto;overscroll-behavior:contain;padding:2px}
+#bld p{margin:0 0 8px;outline:0;font-weight:600;color:var(--deep)}
+#bld div{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px;max-height:218px;overflow-y:auto;overscroll-behavior:contain;padding:5px;margin:0 -5px}
 #bld div button{min-height:46px;padding:6px 4px;background:#fff;border:1px solid #b9b1a1;border-radius:4px;color:var(--deep);font:600 17px/1.2 "Golos",sans-serif;cursor:pointer;overflow-wrap:anywhere}
 #bld div button.long{grid-column:1/-1}
 #bld div button:hover{background:var(--soft)}
@@ -192,7 +192,7 @@ footer a{color:#fff}
           </div>
           <p class="err" id="e-addr"></p>
           <p class="hint" id="loc-hint" role="status" style="margin-top:8px"></p>
-          <div id="bld" role="group" aria-labelledby="bld-t" hidden><p id="bld-t"></p><div id="bld-list"></div><button class="plain" id="bld-no" type="button">Миний байр алга</button></div>
+          <div id="bld" role="group" aria-labelledby="bld-t" hidden><p id="bld-t" tabindex="-1"></p><div id="bld-list"></div><button class="plain" id="bld-no" type="button">Миний байр алга</button></div>
           <div class="unit" style="margin-bottom:14px">
             <div><label for="f-orts">Орц</label><input id="f-orts" inputmode="numeric" autocomplete="off" maxlength="6"></div>
             <div><label for="f-toot">Тоот</label><input id="f-toot" autocomplete="off" maxlength="10"></div>
@@ -610,7 +610,7 @@ function buildings(c, rest){
     x.addEventListener('click', function(){ pick({ name: within(c, b), y: b.y, x: b.x, k: b.k, whole: true, far: false, tail: rest, has: [] }); });
     list.appendChild(x);
   });
-  $('bld').hidden = false; adr.blur(); list.scrollTop = 0; list.firstChild.focus({ preventScroll: true });
+  $('bld').hidden = false; adr.blur(); list.scrollTop = 0; $('bld-t').focus({ preventScroll: true });     // товч дээр биш: эхний байр сонгогдсон мэт харагдана
   if ($('bld').scrollIntoView) $('bld').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
 }
 $('bld-no').addEventListener('click', function(){ $('bld').hidden = true; adr.value = adr.value.replace(/[,\s]+$/, '') + ', '; adr.focus(); adr.setSelectionRange(adr.value.length, adr.value.length); });
