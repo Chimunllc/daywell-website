@@ -143,7 +143,8 @@ input:focus,select:focus,textarea:focus{border-color:var(--green)}
 .packs button[aria-pressed=true]{background:var(--green);border-color:var(--green)}
 .packs button[aria-pressed=true],.packs button[aria-pressed=true] *{color:#fff}
 .more .plain{margin:0;min-height:40px}
-.other{display:grid;grid-template-columns:140px minmax(0,1fr);gap:12px;align-items:center;padding-bottom:4px}
+.other{display:grid;grid-template-columns:140px minmax(0,1fr);gap:12px;align-items:center;margin-top:12px;padding-bottom:6px}
+.other .cap{grid-column:1/3;margin-bottom:-6px}
 .other p{font-size:15px;line-height:1.4;color:var(--muted)}
 .qty button{height:46px;border:1px solid #b9b1a1;background:#fff;color:var(--deep);font-size:24px;line-height:1;font-family:inherit;cursor:pointer;touch-action:manipulation;padding:0}
 .qty button:first-child{border-radius:4px 0 0 4px}
@@ -356,10 +357,10 @@ function packRow(p, r, pic, l, q, inp){
   b.type = 'button'; o.hidden = true;
   b.addEventListener('click', function(){ o.hidden = false; b.hidden = true; if (!kg(p)) inp.value = 1; total(); inp.previousSibling.focus({ preventScroll: true }); });
   p.paint = function(){
-    p.packs.forEach(function(x, i){ box.children[i].setAttribute('aria-pressed', o.hidden && kg(p) === x[0]); });
+    p.packs.forEach(function(x, i){ box.children[i].setAttribute('aria-pressed', kg(p) === x[0]); });
     say.textContent = kg(p) ? money(cost(p)) + ' (' + money(rate(p, kg(p))) + ' / кг)' : '';
   };
-  o.append(q, say); more.append(b, o); head.append(pic, l); r.className = 'row wide'; r.append(head, box, more);
+  o.append(el('p', 'cap', 'Өөр хэмжээ, кг-аар'), q, say); more.append(b, o); head.append(pic, l); r.className = 'row wide'; r.append(head, box, more);
 }
 function sumText(){                                            // «Нийт 5 кг, 170,000₮». Үнэгүй бүтээгдэхүүн орвол зөвхөн мэдэгдэж буй дүнг хэлнэ
   var c = chosen(), k = c.reduce(function(s, p){ return s + kg(p); }, 0), pr = c.filter(priced);
@@ -379,7 +380,7 @@ function total(){
 [
   ['Болгох', 'Хөлдүүгээр нь болгоно. Буузыг жигнэнэ, баншийг чанана, хуушуурыг тосонд, котлетыг хайруулын тавганд шарна. Дотор мах нь бүрэн болсныг шалгаарай.'],
   ['Хадгалах', 'Хөлдөөгчид хадгална.' + (CONFIG.STORE ? ' ' + CONFIG.STORE + '.' : ''), CONFIG.STORE ? '' : 'хугацаа бөглөөгүй'],
-  ['Орц', 'Бууз: 100% үхрийн мах, гараар хэрчсэн.', 'банш, хуушуур, котлет бөглөөгүй'],
+  ['Найрлага', 'Бууз: 100% үхрийн мах, гараар хэрчсэн.', 'банш, хуушуур, котлет бөглөөгүй'],
   ['Хүргэлт', CONFIG.DELIVERY, 'үнэ, өдөр бөглөөгүй'],
   ['Төлбөр', 'Дансаар төлнө. Дансны дугаарыг захиалга батлахдаа өгнө.'],
   ['Ресторан, байгууллага', 'Их хэмжээний захиалга мөн авна. Бууз бол «Өөр хэмжээ» дээр дараад кг-аа тоогоор бичээрэй.'],
